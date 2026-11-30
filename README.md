@@ -53,6 +53,11 @@
 - [REVAH-AFT-KIZUZH — הרווח אחרי הקיזוז ודירת מגורים](content/824-revah-aft-kizuzh.md)
 - [BAHUZ / IAHUZ / MAHUZ-MEMUZA — ממוצע משוקלל של הפטור משבח](content/825-ahuz-memuza.md)
 - [PRISAT-HON — פריסת רווח הון ומס לפי שנים קודמות](content/826-prisat-hon.md)
+- [SIKUMHACH-SHAHAR + RIKUZREVAHON — כניסה לשלב ההכנות](content/830-sikumhach-shahar.md)
+- [SIKUM-REVAHON — ריכוז רווחי ההון לפי בן זוג ושיעור](content/831-sikum-revahon.md)
+- [EZ-RIKUZHON — הפעלת ההכנות וסכומי ההכנסה](content/832-ez-rikuzhon.md)
+- [HISH-OVDAN-KOSHER — ניכוי ביטוח אובדן כושר עבודה](content/833-hish-ovdan-kosher.md)
+- [HISH-KERENH — ניכוי הפקדה לקרן השתלמות לעצמאי](content/834-hish-kerenh.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

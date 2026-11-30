@@ -18,6 +18,7 @@ VERBS = {'GO','TO','PERFORM','THRU','THROUGH','MOVE','COMPUTE','ADD','SUBTRACT',
          'END-PERFORM','DEPENDING','ON','SET','EVALUATE','END-EVALUATE','RETURN','END-EXEC',
          'OF','GIVING','ELSE','THEN','AND','OR','NOT','SIZE','ERROR','AT','END'}
 FIELD = re.compile(r'\b([A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+)\b')
+VERB_SPLIT = re.compile(r'(?=\b(?:MOVE|ADD|SUBTRACT|COMPUTE|INITIALIZE|MULTIPLY|DIVIDE|IF|ELSE|END-IF|PERFORM|GO|DISPLAY|CALL|SET|SEARCH|WHEN|EVALUATE|END-EVALUATE|NEXT|EXIT|STRING|INSPECT)\b)')
 
 def load(path):
     return Path(path).read_text(encoding='utf-8', errors='replace').split('\n')
@@ -89,17 +90,31 @@ def build(lines):
         for m in goto.finditer(stmt):
             for t in [x for x in m.group(1).split() if x in names]:
                 callees[cur].add(t); callers[t].add(cur); gc[t] += 1
-        wt = set()
-        for mm in re.finditer(r'\bMOVE\b.*?\bTO\b(.+)$', stmt): wt |= set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', mm.group(1)))
-        for mm in re.finditer(r'\bCOMPUTE\s+([A-Z][A-Z0-9-]*)', stmt): wt.add(mm.group(1))
-        for mm in re.finditer(r'\bADD\b.*?\bTO\b(.+)$', stmt): wt |= set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', mm.group(1)))
-        for mm in re.finditer(r'\bSUBTRACT\b.*?\bFROM\b(.+)$', stmt): wt |= set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', mm.group(1)))
-        for mm in re.finditer(r'\bINITIALIZE\b(.+)$', stmt): wt |= set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', mm.group(1)))
-        toks = set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', stmt))
-        for f in toks:
-            if f not in data_names:
+        # a COBOL sentence can hold several statements ("IF … MOVE A TO B ELSE MOVE C TO D");
+        # cut it at every verb so that "after TO" never runs into the next statement
+        wt, rd = set(), set()
+        for seg in VERB_SPLIT.split(stmt):
+            seg = seg.strip()
+            idents = lambda t: set(re.findall(r'\b([A-Z][A-Z0-9-]*)\b', t))
+            m = (re.match(r'(MOVE|ADD)\b(.*?)\bTO\b(.*)$', seg) or re.match(r'(SUBTRACT)\b(.*?)\bFROM\b(.*)$', seg))
+            if m:
+                rd |= idents(m.group(2)); tgt = re.sub(r'\bGIVING\b.*$', '', m.group(3))
+                wt |= idents(tgt)
+                if m.group(1) != 'MOVE':
+                    rd |= idents(tgt)          # ADD/SUBTRACT also read their target
                 continue
-            (writes if f in wt else reads)[f].add(cur)
+            m = re.match(r'COMPUTE\s+([A-Z][A-Z0-9-]*)(.*)$', seg)
+            if m:
+                wt.add(m.group(1)); rd |= idents(m.group(2)); continue
+            m = re.match(r'INITIALIZE\b(.*)$', seg)
+            if m:
+                wt |= idents(m.group(1)); continue
+            rd |= idents(seg)
+        for f in (wt | rd) & data_names:
+            if f in wt:
+                writes[f].add(cur)
+            if f in rd:
+                reads[f].add(cur)
     return proc+1, spans, callers, callees, pc, gc, writes, reads
 
 def main():

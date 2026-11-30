@@ -167,6 +167,6 @@ ADD MAS-PRISA-TAV (I J) TO SACH-MAS-MPRISA-TAV (I).
 
 ---
 
-**הקודם:** [BAHUZ / IAHUZ / MAHUZ-MEMUZA — ממוצע משוקלל של הפטור משבח](825-ahuz-memuza.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [BAHUZ / IAHUZ / MAHUZ-MEMUZA — ממוצע משוקלל של הפטור משבח](825-ahuz-memuza.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [SIKUMHACH-SHAHAR + RIKUZREVAHON — כניסה לשלב ההכנות](830-sikumhach-shahar.md)
 
 <!-- nav:end -->
