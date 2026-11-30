@@ -39,6 +39,7 @@
 - [מדריך שינוי — פסקאות קריטיות](content/73-change-guide.md)
 - [מילון מבני נתונים](content/74-data-structures.md)
 - [כיסוי התיעוד](content/75-coverage.md)
+- [ממצאים — מה נראה שגוי, מת או מפתיע](content/76-findings.md)
 
 **רמה 4 — פסקאות**
 
