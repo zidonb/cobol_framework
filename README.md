@@ -58,6 +58,10 @@
 - [EZ-RIKUZHON — הפעלת ההכנות וסכומי ההכנסה](content/832-ez-rikuzhon.md)
 - [HISH-OVDAN-KOSHER — ניכוי ביטוח אובדן כושר עבודה](content/833-hish-ovdan-kosher.md)
 - [HISH-KERENH — ניכוי הפקדה לקרן השתלמות לעצמאי](content/834-hish-kerenh.md)
+- [HEM-HACHANOT — ריכוז הכנסות ובחירת מסלול ההכנה](content/835-hem-hachanot.md)
+- [HACHANOT-YAHID / NIFRAD / MEUHAD — שלוש הכנות המסלול](content/836-hachanot-maslulim.md)
+- [HIBUR-RECHUSH / SHTILA / SIDUR-SIMUN — שגרות העברת הרכוש](content/837-hibur-rechush.md)
+- [HISHUV-PTORIM — פטורים על ריבית מפקדונות](content/838-hishuv-ptorim.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

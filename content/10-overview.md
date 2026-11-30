@@ -118,7 +118,9 @@ group: רמה 1
 | כניסה להכנות | `SIKUMHACH-SHAHAR` / `RIKUZREVAHON` | 4494–4556 | קיצור דרך לתיקים מיוחדים; איפוס צוברי רווח הון ([830](830-sikumhach-shahar.md)) |
 | ריכוז רווחי הון | `SIKUM-REVAHON` | 13476–13637 | לפי בעלות ומסלול ([831](831-sikum-revahon.md)) |
 | סכומי הכנסה | `EZ-RIKUZHON` | 4557–4691 | מריצה את ההכנות; `BTOTINCOME`/`ITOTINCOME` ([832](832-ez-rikuzhon.md)) |
-| הכנות | `HACHANOT-HISHUV` | 14043–14800 | אובדן כושר ([833](833-hish-ovdan-kosher.md)), קרן השתלמות ([834](834-hish-kerenh.md)), ריכוז ובחירת מסלול |
+| הכנות | `HACHANOT-HISHUV` | 14043–14800 | אובדן כושר ([833](833-hish-ovdan-kosher.md)), קרן השתלמות ([834](834-hish-kerenh.md)), ריכוז ובחירת מסלול ([835](835-hem-hachanot.md)) |
+| הכנות המסלול | `HACHANOT-YAHID/-NIFRAD/-MEUHAD` | 14802–15490 | ייחוס הרכוש לבני הזוג ([836](836-hachanot-maslulim.md), [837](837-hibur-rechush.md)) |
+| פטורים על ריבית | `HISHUV-PTORIM` | 15769–16224 | מעוטי יכולת, גיל, קצבה ([838](838-hishuv-ptorim.md)) |
 | קישור שומה | `LINK-SHNSHUMA` | 17722–17763 | סיום ונקודות זיכוי |
 
 ## 7. שגרות רוחב חשובות

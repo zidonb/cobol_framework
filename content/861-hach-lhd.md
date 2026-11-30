@@ -58,6 +58,6 @@ graph TD
 
 ---
 
-**הקודם:** [HISH-KERENH — ניכוי הפקדה לקרן השתלמות לעצמאי](834-hish-kerenh.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
+**הקודם:** [HISHUV-PTORIM — פטורים על ריבית מפקדונות](838-hishuv-ptorim.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
 
 <!-- nav:end -->

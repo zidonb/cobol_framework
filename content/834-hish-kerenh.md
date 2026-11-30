@@ -122,6 +122,6 @@ IF BESEK150 > 0   … MOVE 150 TO KHD (NIGHD) …                        ← י�
 
 ---
 
-**הקודם:** [HISH-OVDAN-KOSHER — ניכוי ביטוח אובדן כושר עבודה](833-hish-ovdan-kosher.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [HISH-OVDAN-KOSHER — ניכוי ביטוח אובדן כושר עבודה](833-hish-ovdan-kosher.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HEM-HACHANOT — ריכוז הכנסות ובחירת מסלול ההכנה](835-hem-hachanot.md)
 
 <!-- nav:end -->
