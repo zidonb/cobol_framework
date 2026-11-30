@@ -63,7 +63,7 @@ ZIKTOSHAVSF.  EXIT.
 
 | שגרה | מה מחשבת | איך | נוסף ל־ |
 |---|---|---|---|
-| `ZIKALMAN` | ילדים של הורה אלמן/ה (`FALMAN`) | נקודות לפי `HISHUV-NEK-YELED-YAHID-2012` (או `HISHUV-NEK-YELED-MISH-2012` כשיש ילדים במשמורת), לפי חודשי תושבות; כש־`FALMAN = 1`, או 2 עם `SW-HORE-YAHID` — ועוד נקודה (`BYELED-HADHORI`) | `S-WORK-10`, `NEK` |
+| `ZIKALMAN` | ילדים של הורה אלמן/ה (`FALMAN`) | נקודות ([865](865-nek-yeled-2012.md)) לפי `HISHUV-NEK-YELED-YAHID-2012` (או `HISHUV-NEK-YELED-MISH-2012` כשיש ילדים במשמורת), לפי חודשי תושבות; כש־`FALMAN = 1`, או 2 עם `SW-HORE-YAHID` — ועוד נקודה (`BYELED-HADHORI`) | `S-WORK-10`, `NEK` |
 | `ZIKYELED` | ילדים | עם קוד 066: `BYELED` (נקודות ילדים, `HISHUV-NEK-YELED-NIFRD-2012`). בלי 066 ובלי `FALMAN`: רק `BZIKPAOT` (פעוטות) | מאוחר — 846 |
 | `ZIKOVEDET-NES` | אישה (`IN-KOD-MIN-RASHUM = 2`), לא בקיבוץ | `NEKISHA` = 6 → חצי נקודה | `S-WORK-10`, `NEK`, `053` |
 | `ZIKGARUSHI` | `FGARUSHI` (קוד 028) | `NEKWIFE` = 12 → נקודה | `S-WORK-10`, `NEK` |
@@ -79,9 +79,9 @@ ZIKTOSHAVSF.  EXIT.
 | `ZIKHAYAL` | חייל/ת משוחרר/ת | נקודה לחודש בתקופה הזכאית, או שתיים לפי משך השירות ומין | מאוחר — 846 (`BHAYAL`) |
 | `ZIKNAAR` | גיל 16–17, לא בקיבוץ | נקודה, לפי חודשי תושבות — מתווספת ל־`BHAYAL` | מאוחר — 846 |
 | `ZIKBACKWORK` | חזרה לעבודה | **לא פעילה** — ראו (ג) | — |
-| `ZIKTOAR` | תואר אקדמי | `PERFORM CHISHUV-ZIK-BTOAR` (שורה 13313) | בתוך השגרה |
+| `ZIKTOAR` | תואר אקדמי | `PERFORM CHISHUV-ZIK-BTOAR` (שורה 13313) — [864](864-chishuv-zik-btoar.md); שימו לב לערך הישן ב־`AVODA-GV` | בתוך השגרה |
 | `BZIKMISHMAROT` | עבודה במשמרות | 15% מ־`BMISHMAROT`, עם תקרת הכנסה 131,520 ותקרת זיכוי 11,520 | `S-WORK-10` |
-| `HISH-ZIKB` | גמל וקצבה | `PERFORM HEMGEM2` ו־`CHISHUV-ZIK-BGEMEL` (שורה 12702); `ZIK-45` (יומן 836), `BZIK-NOSAF` (887) | `S-WORK-10` |
+| `HISH-ZIKB` | גמל וקצבה | `PERFORM HEMGEM2` ([862](862-gemyahid.md)) ו־`CHISHUV-ZIK-BGEMEL` (שורה 12702, [863](863-chishuv-zik-bgemel.md)); `ZIK-45` (יומן 836), `BZIK-NOSAF` (887) | `S-WORK-10` |
 | `ZIKCX` | תרומות (`BZIKC`) | מעל 190; עד 9,517,000 ועד 30% מההכנסה; 35%. העודף ביומן 837 | `S-WORK-10` |
 | `ZIKCRET` | זיכוי מיוחד (`BZIKSP`, קוד 038) | כמות שהיא; יומן 838 | `S-WORK-10` |
 | `ZIKTRUM143` | הנצחה (קוד 143) | 30% | `S-WORK-10` |

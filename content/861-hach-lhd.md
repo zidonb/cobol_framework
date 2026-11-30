@@ -58,6 +58,6 @@ graph TD
 
 ---
 
-**הקודם:** [KTIVA — כתיבת הפלט וסוף התוכנית (ו־LINK-SHNSHUMA שלא רצה)](853-ktiva.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
+**הקודם:** [KTIVA — כתיבת הפלט וסוף התוכנית (ו־LINK-SHNSHUMA שלא רצה)](853-ktiva.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [GEMYAHID / GEMNIFW — ניכוי גמל ופנסיה](862-gemyahid.md)
 
 <!-- nav:end -->

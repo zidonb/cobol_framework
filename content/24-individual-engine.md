@@ -382,7 +382,7 @@ TKTOH-KIBUZ
 - תרומות;
 - זיכויים ידניים וזיכויים מיוחדים.
 
-לקראת סוף הרצף מופעלות:
+לקראת סוף הרצף מופעלות (פירוט: [תואר — 864](864-chishuv-zik-btoar.md), [גמל — 863](863-chishuv-zik-bgemel.md); נקודות הילדים — [865](865-nek-yeled-2012.md)):
 
 ```cobol
 5622  PERFORM CHISHUV-ZIK-BTOAR

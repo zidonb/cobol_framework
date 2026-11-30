@@ -77,6 +77,10 @@
 - [HACOL — בסיס המקדמות והכנת הפלט](content/852-hacol.md)
 - [KTIVA — כתיבת הפלט וסוף התוכנית (ו־LINK-SHNSHUMA שלא רצה)](content/853-ktiva.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
+- [GEMYAHID / GEMNIFW — ניכוי גמל ופנסיה](content/862-gemyahid.md)
+- [CHISHUV-ZIK-BGEMEL / -IGEMEL — זיכוי על הפקדות לקצבה וביטוח](content/863-chishuv-zik-bgemel.md)
+- [CHISHUV-ZIK-BTOAR / -ITOAR — זיכוי על תואר אקדמי](content/864-chishuv-zik-btoar.md)
+- [HISHUV-NEK-YELED-…-2012 — נקודות זיכוי לילדים לפי גיל](content/865-nek-yeled-2012.md)
 
 **נספחים**
 
