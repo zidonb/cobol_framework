@@ -1,0 +1,173 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>טעינת נתונים · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link active" href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#רמה-2-חלק-1">רמה 2, חלק 1</a></li><li class="h2"><a href="#סיפור-השלב">סיפור השלב</a></li><li class="h2"><a href="#1-חוזה-הקלט">1. חוזה הקלט</a></li><li class="h2"><a href="#2-קביעת-גיל-פרישה">2. קביעת גיל פרישה</a></li><li class="h3"><a href="#מוסכמת-B--I">מוסכמת B / I</a></li><li class="h2"><a href="#3-לולאת-טעינת-השדות--TEINAT-SADE">3. לולאת טעינת השדות — TEINAT-SADE</a></li><li class="h3"><a href="#קוד-לא-מוכר">קוד לא מוכר</a></li><li class="h2"><a href="#4-מה-עושה-Handler-מסוג-Rnnn">4. מה עושה Handler מסוג Rnnn</a></li><li class="h3"><a href="#R255--סימון-טופס-מקוצר">R255 — סימון טופס מקוצר</a></li><li class="h3"><a href="#R135--צבירת-הכנסה-מקצבה">R135 — צבירת הכנסה מקצבה</a></li><li class="h2"><a href="#5-נספח-חו״ל">5. נספח חו״ל</a></li><li class="h2"><a href="#6-סיום-הטעינה--SOF-TEINA">6. סיום הטעינה — SOF-TEINA</a></li><li class="h3"><a href="#א-רישום-הנתונים-המוצהרים-בפירוט-השומה">א. רישום הנתונים המוצהרים בפירוט השומה</a></li><li class="h3"><a href="#ב-התאמת-כיוון-בני-הזוג">ב. התאמת כיוון בני הזוג</a></li><li class="h2"><a href="#7-יומן-הפלט--HACH-LHD">7. יומן הפלט — HACH-LHD</a></li><li class="h2"><a href="#מצב-הנתונים-בסוף-השלב">מצב הנתונים בסוף השלב</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>רמה 2 · חלק 1</span></div><h1>SHSHAZ22 — טעינת נתונים</h1><h2>רמה 2 · חלק 1</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 21-data-loading.md</span></div></header><article class="article"><h1>SHSHAZ22 — טעינת נתונים</h1>
+<h2 id="רמה-2-חלק-1"><a class="h-anchor" href="#רמה-2-חלק-1">#</a>רמה 2, חלק 1</h2>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong><br/>
+שורות פיזיות <strong>2586–4154</strong> בקובץ <code>SHSHAZ22-Karin.TXT</code>. עוגנים: כניסה והכנת גיל, <code>TEINAT-SADE</code>, <code>TEINA-CHUL</code> / <code>C401</code>, ו־<code>SOF-TEINA</code>.</p>
+<p>בשלב זה נקרא הקלט — עדיין לא מחושב מס.</p>
+</blockquote>
+<h2 id="סיפור-השלב"><a class="h-anchor" href="#סיפור-השלב">#</a>סיפור השלב</h2>
+<p>טופס 1301 ונספחיו מגיעים לתוכנית כרשימות שטוחות של זוגות <code>(קוד, ערך)</code>. לדוגמה:</p>
+<pre><code class="language-text">code 018 = 50000
+code 135 = 24000
+code 255 = 137
+code 000          ← סוף הרשימה
+</code></pre>
+<p>המספר לבדו אינו מספיק לחישוב. התוכנית צריכה לדעת מה משמעות הקוד, לאיזה שדה עסקי הוא שייך, ולאיזה בן זוג יש לייחס אותו. לכן תפקיד השלב הוא להפוך קודים מספריים לשדות בעלי שם ומשמעות.</p>
+<p>שלושה דברים נעשים לפני החישוב:</p>
+<ol>
+<li>תרגום כל קוד לשדה המתאים.</li>
+<li>שיוך הסכום לבן הזוג הנכון.</li>
+<li>הכנת נתוני בסיס — במיוחד גיל ומעמד פרישה.</li>
+</ol>
+<p>לאחר רשימת טופס 1301 התהליך חוזר על עצמו עבור נספח חו״ל, ואז הנתונים המוצהרים נרשמים גם בפירוט השומה.</p>
+<h2 id="1-חוזה-הקלט"><a class="h-anchor" href="#1-חוזה-הקלט">#</a>1. חוזה הקלט</h2>
+<p>בתוך <code>DFHCOMMAREA → KOV-ADABAS</code> קיימות שתי רשימות חוזרות:</p>
+<pre><code class="language-cobol">03 IN-NIGRAROT OCCURS 64.
+   04 IN-NIG-SADE PIC 9(13).
+   04 IN-NIG-COD  PIC 999.
+
+03 IN-NIGRAROT-CHUL OCCURS 40.
+   04 IN-NIG-SADE-CHUL PIC 9(13).
+   04 IN-NIG-COD-CHUL  PIC 999.
+</code></pre>
+<p>הרשימה המקומית מכילה עד 64 שדות, ורשימת חו״ל עד 40. קוד <code>000</code> מסמן סוף רשימה.</p>
+<h2 id="2-קביעת-גיל-פרישה"><a class="h-anchor" href="#2-קביעת-גיל-פרישה">#</a>2. קביעת גיל פרישה</h2>
+<p>לפני קריאת הקודים התוכנית קובעת האם כל אחד מבני הזוג הגיע לגיל פרישה ולגיל חובה. החישוב מבוסס על שנת וחודש לידה ועל סף שונה לפי מין.</p>
+<pre><code class="language-cobol">IF ((YYYYMM &lt; BTARPRISHA) AND (YYYYMM &gt; 0) ...)
+   OR ((YYYYMM &lt; ITARPRISHA) AND (YYYYMM &gt; 0) ...)
+   MOVE 1 TO SW-BGIL-PRISHA
+ELSE
+   MOVE 0 TO SW-BGIL-PRISHA
+END-IF.
+</code></pre>
+<p>כך מנועי החישוב יכולים בהמשך לבדוק מתג מוכן במקום לחשב את הגיל מחדש בכל מקום.</p>
+<h3 id="מוסכמת-B--I"><a class="h-anchor" href="#מוסכמת-B--I">#</a>מוסכמת B / I</h3>
+<ul>
+<li>קידומת <code>B...</code> — בן הזוג הרשום.</li>
+<li>קידומת <code>I...</code> — בן/בת הזוג האחר/ת.</li>
+</ul>
+<p>לדוגמה, <code>SW-BGIL-PRISHA</code> הוא מתג גיל הפרישה של בן הזוג הרשום, ו־<code>SW-IGIL-PRISHA</code> של בן/בת הזוג האחר/ת.</p>
+<blockquote>
+<p>אין להסיק את המשמעות העסקית רק מהשם המתועתק. יש לבדוק גם את קוד הטופס ואת מילון השדות.</p>
+</blockquote>
+<h2 id="3-לולאת-טעינת-השדות--TEINAT-SADE"><a class="h-anchor" href="#3-לולאת-טעינת-השדות--TEINAT-SADE">#</a>3. לולאת טעינת השדות — <code>TEINAT-SADE</code></h2>
+<p>הלולאה עוברת על רשימת הקלט, מאתרת את הקוד בטבלת ניתוב ומעבירה שליטה ל־Paragraph המתאים.</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 2705</div><pre><code class="language-cobol">ADD 1 TO J
+IF IN-NIG-COD(J) = 000 OR J &gt; 66
+   GO TO TEINA-CHUL
+SET Q TO 1
+SEARCH COD-TAV
+   WHEN IN-NIG-COD(J) = COD-TAV(Q)
+      GO TO AX
+...
+GO TO R42 R118 R119 ... DEPENDING ON S
+</code></pre></figure>
+<p>המשמעות:</p>
+<ul>
+<li><code>J</code> הוא אינדקס הרשומה הנוכחית.</li>
+<li><code>SEARCH</code> מאתר את קוד הטופס בטבלה.</li>
+<li><code>GO TO ... DEPENDING ON</code> הוא ניתוב מחושב ל־handler המתאים.</li>
+<li>כל handler שומר את הערך וחוזר ללולאה.</li>
+</ul>
+<h3 id="קוד-לא-מוכר"><a class="h-anchor" href="#קוד-לא-מוכר">#</a>קוד לא מוכר</h3>
+<p>קוד שאינו נמצא בטבלה גורם להצגת הודעת שגיאה ולקריאה ל־<code>CBABEND</code>. התוכנית מעדיפה לעצור מאשר להתעלם מסכום שאינה יודעת לפרש.</p>
+<h2 id="4-מה-עושה-Handler-מסוג-Rnnn"><a class="h-anchor" href="#4-מה-עושה-Handler-מסוג-Rnnn">#</a>4. מה עושה Handler מסוג <code>Rnnn</code></h2>
+<p>דוגמה:</p>
+<pre><code class="language-cobol">R150.
+    COMPUTE BHACHKAVIL = BHACHKAVIL + IN-NIG-SADE(J)
+    MOVE IN-NIG-SADE(J) TO BESEK150
+    GO TO TEINAT-SADE.
+</code></pre>
+<p>קוד 150 מתווסף לסך ההכנסה הרלוונטי של בן הזוג הרשום, נשמר גם בשדה הייעודי, ואז ממשיכים לקוד הבא.</p>
+<p>רוב ה־handlers מבצעים שילוב של הפעולות הבאות:</p>
+<table>
+<thead>
+<tr>
+<th>פעולה</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MOVE ... TO &lt;field&gt;</code></td>
+<td>שמירת הערך בשדה בעל שם</td>
+</tr>
+<tr>
+<td><code>COMPUTE total = total + value</code></td>
+<td>צבירה לסך עסקי</td>
+</tr>
+<tr>
+<td><code>MOVE 1 TO SW-...</code></td>
+<td>הפעלת מתג נוכחות / מצב</td>
+</tr>
+<tr>
+<td><code>PERFORM HACH-LHD</code></td>
+<td>הוספת הנתון לפירוט השומה</td>
+</tr>
+</tbody>
+</table>
+<h3 id="R255--סימון-טופס-מקוצר"><a class="h-anchor" href="#R255--סימון-טופס-מקוצר">#</a><code>R255</code> — סימון טופס מקוצר</h3>
+<p>קוד 255 נשמר ב־<code>TOFES-MEKUZAR</code>. כאשר ערכו 137, מנועי החישוב המלאים מדלגים על חלקים כבדים משום שהדוח הוגש במסלול מקוצר.</p>
+<h3 id="R135--צבירת-הכנסה-מקצבה"><a class="h-anchor" href="#R135--צבירת-הכנסה-מקצבה">#</a><code>R135</code> — צבירת הכנסה מקצבה</h3>
+<p>הערך מתווסף למאגרי הקצבה של בן הזוג הרשום ונשמר לשימוש מאוחר יותר בחישובי הפטור והניכוי על קצבה.</p>
+<blockquote>
+<p>גודל Paragraph במפת הקוד עלול להטעות: תווית כמו <code>R232</code> יכולה להופיע לפני רצף ארוך של handlers קטנים. כל handler הוא יחידה עצמאית שאליה מגיעים דרך הניתוב המחושב.</p>
+</blockquote>
+<h2 id="5-נספח-חו״ל"><a class="h-anchor" href="#5-נספח-חו״ל">#</a>5. נספח חו״ל</h2>
+<p>לאחר סיום הרשימה המקומית, <code>TEINA-CHUL</code> מאפס את המונה ועובר על מערך חו״ל:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 2778</div><pre><code class="language-cobol">MOVE 0 TO J
+CHUL. ADD 1 TO J
+IF IN-NIG-COD-CHUL(J) = 000
+   GO TO SOF-TEINA
+SEARCH COD-TAV-CHUL
+...
+GO TO C401 C402 ... C482 DEPENDING ON S
+</code></pre></figure>
+<p>המנגנון זהה, אך משתמש בטבלת ניתוב נפרדת וב־handlers ממשפחת <code>Cnnn</code>. נתוני חו״ל נרשמים לפירוט דרך <code>HACH-LHD-CHUL</code>.</p>
+<p>סדר הטעינה קבוע:</p>
+<ol>
+<li>כל שדות טופס 1301;</li>
+<li>כל שדות נספח חו״ל;</li>
+<li><code>SOF-TEINA</code>.</li>
+</ol>
+<h2 id="6-סיום-הטעינה--SOF-TEINA"><a class="h-anchor" href="#6-סיום-הטעינה--SOF-TEINA">#</a>6. סיום הטעינה — <code>SOF-TEINA</code></h2>
+<p>בסיום מתבצעות שתי פעולות עיקריות.</p>
+<h3 id="א-רישום-הנתונים-המוצהרים-בפירוט-השומה"><a class="h-anchor" href="#א-רישום-הנתונים-המוצהרים-בפירוט-השומה">#</a>א. רישום הנתונים המוצהרים בפירוט השומה</h3>
+<p><code>NETUNEY-MAKOR-LHD</code> עובר על שדות הניכוי והזיכוי שהוטענו ומוסיף לפלט כל סכום שהנישום הצהיר עליו.</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 13944</div><pre><code class="language-cobol">IF BGEMEL &gt; 0
+   ADD 1 TO NIGHD
+   MOVE 31 TO KHD(NIGHD)
+   MOVE BGEMEL TO SHD(NIGHD)
+</code></pre></figure>
+<p>כך השומה כוללת גם את נתוני המקור וגם את תוצאות החישוב.</p>
+<h3 id="ב-התאמת-כיוון-בני-הזוג"><a class="h-anchor" href="#ב-התאמת-כיוון-בני-הזוג">#</a>ב. התאמת כיוון בני הזוג</h3>
+<p>כאשר הנישום הרשום הוא אישה, התוכנית מחליפה בין שדות גיל ופרישה כדי להתאים את הנתונים להנחות של מנועי החישוב בהמשך.</p>
+<pre><code class="language-cobol">IF IN-KOD-MIN-RASHUM = 2
+   MOVE YEARB TO EZ-HISHUV
+   MOVE YEARI TO YEARB
+   MOVE EZ-HISHUV TO YEARI
+   ...
+</code></pre>
+<p>לאחר מכן השליטה עוברת ל־<code>AZMAI-GV</code>, תחילת שלב רווחי ההון.</p>
+<h2 id="7-יומן-הפלט--HACH-LHD"><a class="h-anchor" href="#7-יומן-הפלט--HACH-LHD">#</a>7. יומן הפלט — <code>HACH-LHD</code></h2>
+<p>השגרה מוסיפה שורה חדשה לפירוט השומה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4123</div><pre><code class="language-cobol">ADD 1 TO NIGHD
+MOVE IN-NIG-COD(J)  TO KHD(NIGHD)
+MOVE IN-NIG-SADE(J) TO SHD(NIGHD)
+</code></pre></figure>
+<p><code>KHD</code> ו־<code>SHD</code> הם מערכים מקבילים של קוד וסכום. השגרה היא הנתיב המרכזי שבאמצעותו נתונים מוצהרים ותוצאות מחושבות מגיעים לפלט המפורט.</p>
+<h2 id="מצב-הנתונים-בסוף-השלב"><a class="h-anchor" href="#מצב-הנתונים-בסוף-השלב">#</a>מצב הנתונים בסוף השלב</h2>
+<p>בסיום הטעינה:</p>
+<ul>
+<li>כל קוד הומר לשדה בעל שם;</li>
+<li>כל סכום שויך לבן הזוג המתאים;</li>
+<li>נתוני גיל ופרישה חושבו וסודרו;</li>
+<li>טופס מקוצר סומן;</li>
+<li>נתוני המקור נוספו לפירוט השומה;</li>
+<li>התוכנית מוכנה לעבור לחישובי רווחי הון.</li>
+</ul>
+<nav class="pager"><a href="diagrams.html">→ תרשימי זרימה</a><a href="capital-gains.html">רווחי הון ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

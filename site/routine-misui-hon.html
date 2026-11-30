@@ -1,0 +1,51 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MISUI-HON — מיסוי רווחי הון · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">כרטיסי פסקאות</div><a class="doc-link " href="routine-hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירה ליומן הפלט</div><div class="doc-level">כרטיס פסקה · שירות</div></a><a class="doc-link " href="routine-klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">כרטיס פסקה · ניתוב</div></a><a class="doc-link active" href="routine-misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">כרטיס פסקה · חישוב</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#תפקיד">תפקיד</a></li><li class="h2"><a href="#הקוד-עיקרי">הקוד (עיקרי)</a></li><li class="h2"><a href="#קורא--כותב">קורא / כותב</a></li><li class="h2"><a href="#מה-יישבר-אם-תשנו">מה יישבר אם תשנו</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>כרטיס פסקה · חישוב</span></div><h1>SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</h1><h2>כרטיס פסקה · חישוב</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 82-routine-misui-hon.md</span></div></header><article class="article"><h1>כרטיס פסקה — <code>MISUI-HON</code></h1>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+שורות <strong>13756–13939</strong> · גודל 184 שורות · <strong>נקראת 5 פעמים</strong>.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>סוג</strong></td>
+<td>חישוב (computation)</td>
+</tr>
+<tr>
+<td><strong>נקראת מ־</strong></td>
+<td><code>BEFMAS-SHA-BSF</code>, <code>BEFMAS-SHA-BSF-1</code>, <code>BEFMAS-SHA-WSF</code>, <code>HISHM-38B</code>, <code>HUZHISH-SHAHAR-HEM</code> (שלב הזיכויים/הנחה בכל מנוע)</td>
+</tr>
+<tr>
+<td><strong>קוראת ל־</strong></td>
+<td><code>HEM-MISUI-HON</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="תפקיד"><a class="h-anchor" href="#תפקיד">#</a>תפקיד</h2>
+<p>ממסה את רווחי ההון בשיעורים הקבועים, <strong>מסוננים לפי בעלות</strong>, ומצרפת ל־<code>MASTABB1(J)</code>.</p>
+<h2 id="הקוד-עיקרי"><a class="h-anchor" href="#הקוד-עיקרי">#</a>הקוד (עיקרי)</h2>
+<pre><code class="language-cobol">13757  IF SW-NIFRAD = 1 AND SIMUN-RH-TAV(I) NOT = 0  GO TO EX-MISUI-HON   ← שער בעלות: דלג על רווח שאינו של בן הזוג המחושב
+13759  IF SW-NIFRAD = 2 AND SIMUN-RH-TAV(I) NOT = 3  GO TO EX-MISUI-HON
+13780  ADD MAS-INF-TAV(I) TO MASTABB1(J)                     ← מס אינפלציוני (10%, מחושב מראש)
+13782  IF SW-MAHUTI(I)=1 … REALI-25 * 0.20  ELSE * 0.25      ← מסלול 25%: 20%/25% (בעל מניות מהותי / תאריכים)
+13794  IF SW-MAHUTI(I)=1 … SHINUY * 0.30  ELSE * 0.25        ← מסלול שינוי: 30%/25%
+13803  … REALI-35 * 0.35 ; REALI-15 * 0.15 ; REALI-20 * 0.20 ← מסלולי חו״ל
+13801  ADD MAS-REALI-25-TAV(I) TO MASTABB1(J)  (וכן השאר)    ← צירוף לסך מס רווחי ההון
+</code></pre>
+<h2 id="קורא--כותב"><a class="h-anchor" href="#קורא--כותב">#</a>קורא / כותב</h2>
+<ul>
+<li><strong>קורא:</strong> <code>SW-NIFRAD</code>, <code>SIMUN-RH-TAV(I)</code>, <code>SW-MAHUTI(I)</code>, <code>REALI-25/SHINUY/35/15/20-HMNIK(I)</code>, <code>MAS-INF-TAV(I)</code>.</li>
+<li><strong>כותב:</strong> <code>MAS-REALI-*-TAV/ERC(I)</code>, <code>MASTABB1(J)</code> (צובר מס רווחי ההון).</li>
+</ul>
+<h2 id="מה-יישבר-אם-תשנו"><a class="h-anchor" href="#מה-יישבר-אם-תשנו">#</a>מה יישבר אם תשנו</h2>
+<ul>
+<li><strong>שער הבעלות</strong> (שורות 13757–13763) — שינוי בו מייחס רווחים לבן הזוג <strong>הלא־נכון</strong>, במיוחד בחישוב נפרד.</li>
+<li><strong>השיעורים</strong> (20/25/30/35/15%) — תלויי־חוק; <code>SW-MAHUTI</code> (בעל מניות מהותי) בורר בין המסלולים.</li>
+<li><code>MASTABB1(J)</code> הוא הצובר המשותף למס — שינוי מבנהו משפיע על כל המנועים.</li>
+</ul>
+<p><em>ראו: חלק 4 §5 (מנוע היחיד) · <a class="xref" href="capital-gains.html">חלק 2</a> (שיעורי רווח הון).</em></p>
+<nav class="pager"><a href="routine-klitat-revahon.html">→ KLITAT-REVAHON — קליטת נספח רווח הון</a><a href="appendix-field-codes.html">נספח א׳ — מילון קודי שדות ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

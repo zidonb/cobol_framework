@@ -1,0 +1,166 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>מעקב מספרי — דוגמה מקצה לקצה · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link active" href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#מטרת-המסמך">מטרת המסמך</a></li><li class="h2"><a href="#הקלט-לדוגמה">הקלט לדוגמה</a></li><li class="h2"><a href="#שלב-1--טעינה-חלק-1">שלב 1 — טעינה (חלק 1)</a></li><li class="h2"><a href="#שלב-2--רווחי-הון-חלק-2">שלב 2 — רווחי הון (חלק 2)</a></li><li class="h2"><a href="#שלב-3--הכנות-חלק-3">שלב 3 — הכנות (חלק 3)</a></li><li class="h2"><a href="#שלב-4--מנוע-היחיד-חלק-4">שלב 4 — מנוע היחיד (חלק 4)</a></li><li class="h2"><a href="#שלב-5--הנחה-קנסות-ומס-יסף-חלק-4-המשך">שלב 5 — הנחה, קנסות ומס יסף (חלק 4, המשך)</a></li><li class="h2"><a href="#שלב-6--סיום-חלק-6">שלב 6 — סיום (חלק 6)</a></li><li class="h2"><a href="#סיכום-הזרימה">סיכום הזרימה</a></li><li class="h2"><a href="#ומה-עם-בני-זוג">ומה עם בני זוג?</a></li><li class="h2"><a href="#איפה-להעמיק">איפה להעמיק</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>יסודות · הדגמה</span></div><h1>SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</h1><h2>יסודות · הדגמה</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 16-worked-trace.md</span></div></header><article class="article"><h1>SHSHAZ22 — מעקב מספרי: דוגמה מקצה לקצה</h1>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+מסמך זה אינו מתאר אזור בקוד אלא <strong>מדגים את כל הצינור</strong> על מספרים ממשיים, ומפנה לחלק הרלוונטי בכל שלב. הוא הדרך המהירה ביותר להבין כיצד הנתונים זורמים דרך התוכנית.</p>
+</blockquote>
+<h2 id="מטרת-המסמך"><a class="h-anchor" href="#מטרת-המסמך">#</a>מטרת המסמך</h2>
+<p>הדרך הטובה ביותר להבין תוכנית זו היא לעקוב אחרי מקרה אחד. ניקח <strong>מגיש יחיד</strong> (רווק, או נשוי שלבן/בת זוגו אין הכנסה — שני המקרים מנותבים למנוע היחיד), ונעקוב אחרי המספרים משלב הקלט ועד השומה הסופית. בכל שלב מצוין ה־Paragraph הרלוונטי והחלק בתיעוד להעמקה.</p>
+<blockquote>
+<p><strong>הערה על המספרים:</strong> החישוב נעשה לפי מדרגות המס וערכי 2022 האמיתיים המוטבעים בתוכנית (מאומת מול הקוד: מדרגת 31% עד 247,440 ₪, תקרת מס יסף 663,240 ₪, שווי נקודת זיכוי 2,676 ₪ לשנה). הסכומים נועדו להמחיש את <strong>המנגנון והזרימה</strong>; ריצה אמיתית של התוכנית היא המקור הסמכותי לסכום סופי, בשל עיגולים ופרטי־חוק נוספים.</p>
+</blockquote>
+<h2 id="הקלט-לדוגמה"><a class="h-anchor" href="#הקלט-לדוגמה">#</a>הקלט לדוגמה</h2>
+<p>מגיש יחיד, תושב ישראל, שהצהיר:</p>
+<table>
+<thead>
+<tr>
+<th>שדה בטופס</th>
+<th>קוד</th>
+<th>סכום</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>משכורת (משכר עבודה)</td>
+<td>158</td>
+<td>250,000 ₪</td>
+</tr>
+<tr>
+<td>רווח הון ריאלי מניירות ערך (מסלול 25%)</td>
+<td>(נספח ג׳)</td>
+<td>40,000 ₪</td>
+</tr>
+<tr>
+<td>ניכוי גמל + ביטוח לאומי (סה״כ מפחית הכנסה)</td>
+<td>—</td>
+<td>10,000 ₪</td>
+</tr>
+<tr>
+<td>נקודות זיכוי (תושב)</td>
+<td>—</td>
+<td>2.25 נקודות</td>
+</tr>
+</tbody>
+</table>
+<p>נעקוב אחרי הסכומים האלה דרך ששת השלבים.</p>
+<h2 id="שלב-1--טעינה-חלק-1"><a class="h-anchor" href="#שלב-1--טעינה-חלק-1">#</a>שלב 1 — טעינה (חלק 1)</h2>
+<p>הרשימה השטוחה של זוגות <code>(קוד, ערך)</code> מומרת לשדות בעלי שם. הרלוונטיים כאן:</p>
+<ul>
+<li>קוד 158 → <code>BHACHAVODA = 250000</code> (הכנסת עבודה של בן הזוג הרשום).</li>
+<li>נספח רווח ההון נטען לטבלת הנספחים עם <code>REVAH-REALI-25-TAV = 40000</code> וסימון בעלות <code>SIMUN-RH-TAV = 2</code> (רשום).</li>
+</ul>
+<p>בסוף השלב כל השדות בעלי שם ומשויכים. עדיין לא חושב מס.</p>
+<p><strong>מצב אחרי שלב 1:</strong> <code>BHACHAVODA=250,000</code> · רווח הון (25%) <code>=40,000</code>.</p>
+<h2 id="שלב-2--רווחי-הון-חלק-2"><a class="h-anchor" href="#שלב-2--רווחי-הון-חלק-2">#</a>שלב 2 — רווחי הון (חלק 2)</h2>
+<p>הנספח מעובד: אין הפסדים לקיזוז ואין פריסה, כך שהרווח הריאלי (40,000) נשאר במלואו במסלול ה־25%, והרכיב האינפלציוני (0 בדוגמה) היה ממוסה ב־10%. המס עצמו יחושב בשלב 4 (<code>MISUI-HON</code>).</p>
+<p><strong>מצב אחרי שלב 2:</strong> רווח ריאלי 25% מוכן למיסוי <code>=40,000</code>.</p>
+<h2 id="שלב-3--הכנות-חלק-3"><a class="h-anchor" href="#שלב-3--הכנות-חלק-3">#</a>שלב 3 — הכנות (חלק 3)</h2>
+<p>הרווח מרוכז לבן הזוג הרשום (<code>SACH-25-REALI-RASHUM = 40000</code>), ומתבצע הפיצול המרכזי בין שני סוגי ההכנסה:</p>
+<ul>
+<li><strong>הכנסה מיגיעה אישית</strong> (<code>SIKUM-HACHISHI-RASHUM</code>) = 250,000 (המשכורת).</li>
+<li><strong>הכנסה מרכוש</strong> (<code>SIKUM-RECHUSH-RASHUM</code>) = 40,000 (רווח ההון).</li>
+</ul>
+<p>מאחר שלבן הזוג אין הכנסה, הניתוב הוא למנוע <strong>היחיד</strong>.</p>
+<p><strong>מצב אחרי שלב 3:</strong> יגיעה אישית <code>=250,000</code> · רכוש <code>=40,000</code>.</p>
+<h2 id="שלב-4--מנוע-היחיד-חלק-4"><a class="h-anchor" href="#שלב-4--מנוע-היחיד-חלק-4">#</a>שלב 4 — מנוע היחיד (חלק 4)</h2>
+<p>זה הלב. חמש התנועות:</p>
+<p><strong>(א) ניכויים מפחיתי־הכנסה → <code>NIKMAV</code>.</strong> בדוגמה סך הניכויים (גמל + ביטוח לאומי) = 10,000. ההכנסה החייבת במדרגות:</p>
+<pre><code class="language-text">250,000 − 10,000 = 240,000 ₪  (בסיס למיסוי במדרגות)
+</code></pre>
+<p><strong>(ב) הפרדת ההכנסות.</strong> רווח ההון (40,000) מופרד מבסיס המדרגות — הוא ימוסה בשיעור קבוע, לא במדרגות.</p>
+<p><strong>(ג) מיסוי במדרגות — <code>MASROUT</code>.</strong> ההכנסה החייבת (240,000) עוברת דרך מדרגות 2022:</p>
+<table>
+<thead>
+<tr>
+<th>מדרגה</th>
+<th>שיעור</th>
+<th>חלק ההכנסה</th>
+<th>מס</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>עד 77,400</td>
+<td>10%</td>
+<td>77,400</td>
+<td>7,740.00</td>
+</tr>
+<tr>
+<td>77,401–110,880</td>
+<td>14%</td>
+<td>33,480</td>
+<td>4,687.20</td>
+</tr>
+<tr>
+<td>110,881–178,080</td>
+<td>20%</td>
+<td>67,200</td>
+<td>13,440.00</td>
+</tr>
+<tr>
+<td>178,081–240,000</td>
+<td>31%</td>
+<td>61,920</td>
+<td>19,195.20</td>
+</tr>
+<tr>
+<td><strong>סה״כ מס שולי</strong></td>
+<td></td>
+<td><strong>240,000</strong></td>
+<td><strong>45,062.40</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>(ד) מיסוי רווח ההון — <code>MISUI-HON</code>.</strong> הרווח הריאלי במסלול 25%:</p>
+<pre><code class="language-text">40,000 × 25% = 10,000 ₪
+</code></pre>
+<p><strong>(ה) זיכויים.</strong> שווי נקודת זיכוי 2022 = 2,676 ₪. תושב יחיד ≈ 2.25 נקודות:</p>
+<pre><code class="language-text">2.25 × 2,676 = 6,021 ₪  (זיכוי מהמס)
+</code></pre>
+<p>צירוף רכיבי השלב:</p>
+<pre><code class="language-text">מס שולי         45,062
++ מס רווח הון    10,000
+− זיכויים         6,021
+= מס לפני יסף    49,041 ₪
+</code></pre>
+<h2 id="שלב-5--הנחה-קנסות-ומס-יסף-חלק-4-המשך"><a class="h-anchor" href="#שלב-5--הנחה-קנסות-ומס-יסף-חלק-4-המשך">#</a>שלב 5 — הנחה, קנסות ומס יסף (חלק 4, המשך)</h2>
+<ul>
+<li><strong>הנחת יגיעה אישית / גיל 60:</strong> לא רלוונטית בדוגמה זו (אין עודף מיסוי על הכנסה מיגיעה אישית).</li>
+<li><strong>קנס אי־ניהול ספרים:</strong> אין (ההכנסה משכר).</li>
+<li><strong>מס יסף (3%):</strong> נבדק מול התקרה — ההכנסה (240,000) <strong>נמוכה</strong> מ־663,240, לכן <strong>אין</strong> מס יסף.</li>
+</ul>
+<p><strong>מצב אחרי שלב 5:</strong> מס סופי ≈ <strong>49,041 ₪</strong>.</p>
+<h2 id="שלב-6--סיום-חלק-6"><a class="h-anchor" href="#שלב-6--סיום-חלק-6">#</a>שלב 6 — סיום (חלק 6)</h2>
+<ul>
+<li><strong>בסיס למקדמות</strong> (<code>MHBAS</code>) נגזר מההכנסה החייבת, בתוספת התאמות (למשל החזרת 45% מניכויי עידוד; כאן לא רלוונטי) והפחתה יחסית של מענקי קורונה (אין בדוגמה).</li>
+<li><strong>כתיבת הפלט</strong> (<code>KTIVA</code>): פרטי רווח ההון מועתקים למערך הפלט; יומן <code>KHD/SHD</code> מכיל את כל הרכיבים.</li>
+<li><strong>קישור לשומה</strong> (<code>LINK-SHNSHUMA</code>): התוצאה מועברת למערכת השומה.</li>
+</ul>
+<p><strong>התוצאה הסופית:</strong> שומה עם מס ≈ 49,041 ₪, פירוט מלא של כל רכיב (מס שולי, מס רווח הון, זיכויים), ובסיס מקדמות לשנה הבאה.</p>
+<h2 id="סיכום-הזרימה"><a class="h-anchor" href="#סיכום-הזרימה">#</a>סיכום הזרימה</h2>
+<pre><code class="language-text">קלט:  משכורת 250,000 · רווח הון(25%) 40,000 · ניכויים 10,000 · 2.25 נק׳ זיכוי
+  │
+  ├─ טעינה ──────────→ BHACHAVODA=250,000 ; רווח 25% =40,000
+  ├─ רווחי הון ───────→ ללא קיזוז/פריסה
+  ├─ הכנות ──────────→ יגיעה=250,000 ; רכוש=40,000 ; ניתוב ליחיד
+  ├─ מנוע יחיד:
+  │     240,000 במדרגות → 45,062
+  │     40,000 × 25%    → 10,000
+  │     − זיכויים        →  6,021
+  ├─ יסף: 240,000 &lt; 663,240 → אין
+  └─ סיום ───────────→ מס ≈ 49,041 ₪ + בסיס מקדמות
+</code></pre>
+<h2 id="ומה-עם-בני-זוג"><a class="h-anchor" href="#ומה-עם-בני-זוג">#</a>ומה עם בני זוג?</h2>
+<p>כאשר לשני בני הזוג יש הכנסה, אותו מנוע רץ <strong>פעמיים ומשווה</strong> (<a class="xref" href="separate-joint-engines.html">חלק 5</a>). באופן מנגנוני:</p>
+<ol>
+<li><strong>חישוב נפרד</strong> — מנוע היחיד רץ פעם עבור בן הזוג האחר (שדות <code>I…</code>) ופעם עבור הרשום (שדות <code>B…</code>); שני המסים מסוכמים ל־<code>SAVING-MASNIF</code>.</li>
+<li><strong>חישוב מאוחד</strong> — אותו מנוע רץ על ההכנסה המשולבת, ומפיק <code>BMAS</code>.</li>
+<li><strong>השוואה</strong> (שורה 11595) — התוכנית שומרת את התוצאה הזולה יותר; בתיקו, הנפרד מנצח.</li>
+</ol>
+<blockquote>
+<p><strong>אזהרה חשובה למספרים:</strong> אין להסיק ש"מאוחד = מס על סכום ההכנסות". החוק (סעיף 66) ממשיך לחשב בנפרד את המס על <strong>הכנסת היגיעה האישית</strong> של כל בן זוג גם בחישוב מאוחד; רק הכנסת הרכוש מיוחסת לבן הזוג הרשום. לכן ההפרש בין נפרד למאוחד עדין ותלוי בהרכב ההכנסות. הערכים המדויקים נקבעים בריצת התוכנית עצמה — כאן חשוב להבין את <strong>המנגנון</strong>: מריצים את שני התרחישים, ושומרים את הזול.</p>
+</blockquote>
+<h2 id="איפה-להעמיק"><a class="h-anchor" href="#איפה-להעמיק">#</a>איפה להעמיק</h2>
+<p>כל שלב בדוגמה מפורט בחלק המתאים: <a class="xref" href="data-loading.html">חלק 1</a> (טעינה), חלק 2 (רווחי הון), חלק 3 (הכנות), חלק 4 (מנוע היחיד), חלק 5 (נפרד ומאוחד), חלק 6 (סיום). קודי השדות בנספח א׳.</p>
+<hr/>
+<p><em>הדגמה. מדרגות המס וערכי הזיכוי נלקחו מטבלאות 2022 שבקוד המקור.</em></p>
+<nav class="pager"><a href="cobol-primer.html">→ COBOL למפתח/ת המודרני/ת</a><a href="diagrams.html">תרשימי זרימה ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

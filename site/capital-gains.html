@@ -1,0 +1,355 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>רווחי הון · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link active" href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#רמה-2-חלק-2">רמה 2, חלק 2</a></li><li class="h2"><a href="#הסיפור-של-שלב-זה">הסיפור של שלב זה</a></li><li class="h2"><a href="#1-מודל-הנתונים--נספחים-וסלי-רווח">1. מודל הנתונים — נספחים וסלי רווח</a></li><li class="h2"><a href="#2-AZMAI-GV--מנהל-התהליך">2. AZMAI-GV — מנהל התהליך</a></li><li class="h2"><a href="#3-KLITAT-REVAHON--קליטת-נספח-אחד">3. KLITAT-REVAHON — קליטת נספח אחד</a></li><li class="h2"><a href="#4-הפסדים--ריכוז-ולאחריו-קיזוז">4. הפסדים — ריכוז ולאחריו קיזוז</a></li><li class="h3"><a href="#41-ריכוז-ההפסדים--RIKUZ-HEFSEDIM-HON">4.1 ריכוז ההפסדים — RIKUZ-HEFSEDIM-HON</a></li><li class="h3"><a href="#42-קיזוז-ההפסדים--KIZUZ-HEFSEDIM-HON">4.2 קיזוז ההפסדים — KIZUZ-HEFSEDIM-HON</a></li><li class="h2"><a href="#5-חישוב-הרווח-לאחר-הקיזוז--REVAH-AFT-KIZUZH">5. חישוב הרווח לאחר הקיזוז — REVAH-AFT-KIZUZH</a></li><li class="h3"><a href="#א-צבירת-רווח-ריאלי-שעשוי-להיות-פטור">א. צבירת רווח ריאלי שעשוי להיות פטור</a></li><li class="h3"><a href="#ב-חישוב-הרווח-הכולל-ומס-התקרה">ב. חישוב הרווח הכולל ומס התקרה</a></li><li class="h3"><a href="#ג-מס-על-הרווח-האינפלציוני">ג. מס על הרווח האינפלציוני</a></li><li class="h2"><a href="#6-פטור-ממס-שבח--דירת-מגורים-וממוצע-משוקלל">6. פטור ממס שבח — דירת מגורים וממוצע משוקלל</a></li><li class="h3"><a href="#61-DIRAT-MEGORIM--דירת-מגורים">6.1 DIRAT-MEGORIM — דירת מגורים</a></li><li class="h3"><a href="#62-שגרות-הממוצע--BAHUZ-MEMUZA--IAHUZ-MEMUZA--MAHUZ-MEMUZA">6.2 שגרות הממוצע — BAHUZ-MEMUZA , IAHUZ-MEMUZA , MAHUZ-MEMUZA</a></li><li class="h2"><a href="#7-פריסת-רווח-הון">7. פריסת רווח הון</a></li><li class="h3"><a href="#71-קריאת-הוראות-הפריסה--BDIKAT-PRISA">7.1 קריאת הוראות הפריסה — BDIKAT-PRISA</a></li><li class="h3"><a href="#72-חלוקת-הרווח--PRISAT-HON">7.2 חלוקת הרווח — PRISAT-HON</a></li><li class="h3"><a href="#73-חישוב-המס-לפי-שנת-הפריסה--HISHUV-MAS-PRISA">7.3 חישוב המס לפי שנת הפריסה — HISHUV-MAS-PRISA</a></li><li class="h2"><a href="#מצב-התהליך-בסיום-השלב">מצב התהליך בסיום השלב</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>רמה 2 · חלק 2</span></div><h1>SHSHAZ22 — רווחי הון</h1><h2>רמה 2 · חלק 2</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 22-capital-gains.md</span></div></header><article class="article"><h1>SHSHAZ22 — רווחי הון</h1>
+<h2 id="רמה-2-חלק-2"><a class="h-anchor" href="#רמה-2-חלק-2">#</a>רמה 2, חלק 2</h2>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+שורות פיזיות <strong>4155–4493</strong> בקובץ <code>SHSHAZ22-Karin.TXT</code>. התהליך מנוהל בידי <code>AZMAI-GV</code> בשורה 4155. הוא מפעיל את <code>KLITAT-REVAHON</code> לקליטת כל נספח, את שגרות ההפסדים <code>RIKUZ-HEFSEDIM-HON</code> ו־<code>KIZUZ-HEFSEDIM-HON</code>, את <code>REVAH-AFT-KIZUZH</code> לחישוב הרווח והמס, את שגרות מס השבח <code>DIRAT-MEGORIM</code> ושגרות הממוצע, ואת שרשרת הפריסה <code>BDIKAT-PRISA</code> → <code>PRISAT-HON</code> → <code>HISHUV-MAS-PRISA</code>. בסיום עוברים אל <code>SIKUMHACH-SHAHAR</code>.</p>
+<p><strong>מסמך נלווה:</strong> סכומי רווח ההון מגיעים דרך הנספחים הרגילים ונספחי החוץ. קודי שדות הקלט מפורטים ב<a class="xref" href="appendix-field-codes.html">נספח א׳</a> — מילון קודי השדות.</p>
+</blockquote>
+<hr/>
+<h2 id="הסיפור-של-שלב-זה"><a class="h-anchor" href="#הסיפור-של-שלב-זה">#</a>הסיפור של שלב זה</h2>
+<p>כאשר אדם מוכר נכס הוני — מניות, מגרש, דירה או החזקה בקרן — הרווח הוא <strong>רווח הון</strong>. בישראל רווח כזה אינו ממוסה באותה דרך שבה ממוסים שכר או הכנסה מעסק. אי־אפשר להסתפק בחישוב פשוט של “רווח כפול שיעור מס”, משלוש סיבות עיקריות:</p>
+<ol>
+<li><p><strong>חלק מהרווח משקף אינפלציה בלבד.</strong><br/>
+בתקופה שבה הנכס הוחזק עלו המחירים. החלק ברווח שנובע רק מעליית המדד נקרא <strong>רווח אינפלציוני</strong> והוא ממוסה בשיעור נמוך. היתרה היא <strong>הרווח הריאלי</strong>, שעליו מוחלים שיעורי המס הרלוונטיים לרווח הון.</p>
+</li>
+<li><p><strong>ניתן לקזז הפסדים מול רווחים, אך בסדר מוגדר.</strong><br/>
+הפסד הון אינו מפחית כל רווח באופן חופשי. הדין מגדיר איזה סוג הפסד ניתן לקזז כנגד איזה סוג רווח ובאיזה סדר. לכן התוכנית מחלקת את הרווחים וההפסדים לסלים ומבצעת את הקיזוז לפי רצף קבוע.</p>
+</li>
+<li><p><strong>רווח הון מצטבר לאורך שנים אך נרשם בשנת מכירה אחת.</strong><br/>
+רווח שנבנה במשך שנים עלול להקפיץ את הנישום למדרגת מס גבוהה. מנגנון <strong>הפריסה</strong> מאפשר לחלק את הרווח הריאלי בין שנות ההחזקה, ולמסות כל חלק לפי מדרגות המס של אותה שנה.</p>
+</li>
+</ol>
+<p>בנוסף, מכירת מקרקעין עשויה לכלול <strong>פטור ממס שבח</strong>, ובפרט במכירת דירת מגורים. יש לחשב את שיעור הפטור ולשמור אותו להמשך השומה.</p>
+<p>הנישום מדווח על הנתונים בנספחי רווח הון, למשל טופס 1322 / נספח ג׳. כל נספח מתאר נכס אחד: הרווח, חלוקתו למסלולי מס שונים ושורות פעולה המתארות מכירה, הפסד, פריסה ונתונים נוספים.</p>
+<p>בשלב זה התוכנית:</p>
+<ul>
+<li>קוראת את נספחי רווח ההון;</li>
+<li>משייכת כל נספח לבן הזוג המתאים;</li>
+<li>מרכזת ומקזזת הפסדים;</li>
+<li>מחשבת מס בשיעורים המיוחדים;</li>
+<li>מחשבת מס בפריסה;</li>
+<li>מטפלת ברווח האינפלציוני;</li>
+<li>מחשבת פטור משבח;</li>
+<li>ומשאירה למנועי החישוב את כל רכיבי רווח ההון הדרושים.</li>
+</ul>
+<p>השלב אינו קובע עדיין את המס הסופי. הוא מכין את רכיבי רווח ההון שישולבו בהמשך בחישוב השומה.</p>
+<blockquote>
+<p>לנישום שהגיש טופס מקוצר (<code>TOFES-MEKUZAR = 137</code>) מתבצעת כניסה אל <code>AZMAI-GV</code> ואיפוס של מספר סלים. הנספחים עדיין נסרקים, אך מנועי החישוב הכבדים בהמשך מדולגים.</p>
+</blockquote>
+<hr/>
+<h2 id="1-מודל-הנתונים--נספחים-וסלי-רווח"><a class="h-anchor" href="#1-מודל-הנתונים--נספחים-וסלי-רווח">#</a>1. מודל הנתונים — נספחים וסלי רווח</h2>
+<p>רווחי ההון נשמרים בטבלת <strong>נספחים</strong>, באינדקסים <code>1 … BNISPACHIM</code>. המשתנה <code>BNISPACHIM</code> מכיל את מספר נספחי רווח ההון שהוגשו. רוב השלב בנוי כלולאה על טבלה זו.</p>
+<p>השדות החשובים בכל נספח <code>I</code>:</p>
+<table>
+<thead>
+<tr>
+<th>שדה</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SIMUN-RH-TAV(I)</code></td>
+<td>שיוך הרווח: <code>2</code> = בן הזוג הרשום, <code>3</code> = בן הזוג האחר, <code>0</code> = משותף</td>
+</tr>
+<tr>
+<td><code>ISKA-RH(I)</code></td>
+<td>סוג העסקה; לדוגמה <code>50</code> = דירת מגורים, ו־<code>60–66</code> = סוגים מיוחדים או פטורים</td>
+</tr>
+<tr>
+<td><code>REVAH-REALI-TAV(I)</code></td>
+<td>רווח ריאלי במסלול הרגיל</td>
+</tr>
+<tr>
+<td><code>REVAH-REALI-25-TAV(I)</code></td>
+<td>רווח ריאלי במסלול של 25% או 20%</td>
+</tr>
+<tr>
+<td><code>REVAH-REALI-SHINUY-TAV(I)</code></td>
+<td>רווח ריאלי במסלול “שינוי” — חלוקה לפני ואחרי שינוי שיעורי המס</td>
+</tr>
+<tr>
+<td><code>REVAH-INF-TAV(I)</code></td>
+<td>רווח אינפלציוני, הממוסה בשיעור 10%</td>
+</tr>
+<tr>
+<td><code>REVAH-KOLEL-TAV(I)</code></td>
+<td>הרווח הכולל בנספח</td>
+</tr>
+<tr>
+<td><code>AHUZ-PTOR-SHEV(I)</code></td>
+<td>אחוז הפטור ממס שבח</td>
+</tr>
+<tr>
+<td><code>SHEUR-MAS-GAG-TAV(I)</code></td>
+<td>שיעור מס התקרה לעניין שבח</td>
+</tr>
+<tr>
+<td><code>PEULA-NIG-RH(I,S)</code></td>
+<td>קוד הפעולה של שורה <code>S</code> בתוך הנספח</td>
+</tr>
+</tbody>
+</table>
+<p>הסלים <code>REALI</code>, <code>REALI-25</code>, <code>SHINUY</code> ו־<code>INF</code> נשמרים בנפרד משום שכל אחד מהם ממוסה בשיעור אחר. ההפרדה מאפשרת להחיל את שיעור המס הנכון ולקזז הפסד מול רווח מאותו סוג.</p>
+<hr/>
+<h2 id="2-AZMAI-GV--מנהל-התהליך"><a class="h-anchor" href="#2-AZMAI-GV--מנהל-התהליך">#</a>2. <code>AZMAI-GV</code> — מנהל התהליך</h2>
+<p>הפסקה <code>AZMAI-GV</code> אינה מבצעת את רוב החישובים בעצמה. תפקידה לנהל את השלבים בסדר הנכון:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4155</div><pre><code class="language-cobol">4161  PERFORM HIPUS-HACH-LOKAVIL
+          VARYING J FROM 1 BY 1 UNTIL J &gt; 45
+
+4164  PERFORM KLITAT-REVAHON
+          THRU EX-KLITAT-REVAHON
+          VARYING I-NIS FROM 1 BY 1
+          UNTIL I-NIS &gt; BNISPACHIM
+
+4170  PERFORM REVAH-AFT-KIZUZH
+          THRU EX-REVAH-AFT-KIZUZH
+          VARYING I FROM 1 BY 1
+          UNTIL I &gt; BNISPACHIM
+
+4172  IF BSW-YESH-PTOR-SHEV = 1
+          PERFORM BAHUZ-MEMUZA ...
+
+4176  IF ISW-YESH-PTOR-SHEV = 1
+          PERFORM IAHUZ-MEMUZA ...
+
+4180  IF MSW-YESH-PTOR-SHEV = 1
+          PERFORM MAHUZ-MEMUZA ...
+
+4190  GO TO SIKUMHACH-SHAHAR
+</code></pre></figure>
+<p><code>PERFORM … VARYING</code> הוא מבנה הלולאה של COBOL. במקרה זה, <code>KLITAT-REVAHON</code> ו־<code>REVAH-AFT-KIZUZH</code> מופעלות פעם אחת לכל נספח.</p>
+<p>סדר העבודה הוא:</p>
+<ol>
+<li>איפוס תאי עבודה;</li>
+<li>קליטת כל נספח, ריכוז הפסדים, קיזוז והכנת פריסה;</li>
+<li>חישוב הרווח לאחר הקיזוז והמסים המיוחדים;</li>
+<li>חישוב אחוז פטור משוקלל משבח לכל שיוך זוגי;</li>
+<li>מעבר אל <code>SIKUMHACH-SHAHAR</code>.</li>
+</ol>
+<p>המתגים <code>BSW-YESH-PTOR-SHEV</code>, <code>ISW-YESH-PTOR-SHEV</code> ו־<code>MSW-YESH-PTOR-SHEV</code> מציינים אם נמצא פטור משבח אצל בן הזוג הרשום, בן הזוג האחר או בחלק המשותף.</p>
+<hr/>
+<h2 id="3-KLITAT-REVAHON--קליטת-נספח-אחד"><a class="h-anchor" href="#3-KLITAT-REVAHON--קליטת-נספח-אחד">#</a>3. <code>KLITAT-REVAHON</code> — קליטת נספח אחד</h2>
+<p>השגרה מופעלת פעם אחת לכל נספח. היא קובעת את הבעלות, מאפסת את אזור הפריסה, מרכזת ומקזזת הפסדים ומפעילה את מנגנון הפריסה כאשר הוא נדרש.</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4290</div><pre><code class="language-cobol">4299  MOVE SHAYAHUT-RH(I-NIS)
+          TO SIMUN-RH-TAV(I-NIS)
+
+4300  MOVE HAFKAA-RH(I-NIS)
+          TO KOD-HAFKA-TAV(I-NIS)
+
+4301  PERFORM IPUS-PRISA
+          VARYING J FROM 1 BY 1 UNTIL J &gt; 5
+
+4303  IF ISKA-RH(I-NIS) NOT = 60
+          AND NOT = 61
+          ...
+          AND NOT = 66
+4305      PERFORM RIKUZ-HEFSEDIM-HON ...
+4308      PERFORM KIZUZ-HEFSEDIM-HON ...
+
+4312  IF PRISA-RH(I-NIS) = 0 OR 5
+          GO TO EX-KLITAT-REVAHON
+
+4314  PERFORM BDIKAT-PRISA ...
+
+4317  IF FPRISA-TAV(I) &gt; 0
+          PERFORM PRISAT-HON
+</code></pre></figure>
+<p>הבעלות נקבעת ראשונה, משום שכל יתר הטיפול תלוי בשאלה למי שייך הרווח. סוגי עסקאות <code>60–66</code> אינם עוברים במסלול הקיזוז הרגיל, מאחר שמדובר בקטגוריות מיוחדות.</p>
+<p>כאשר <code>PRISA-RH</code> אינו <code>0</code> או <code>5</code>, התוכנית קוראת את הוראות הפריסה ומחשבת את המס בפריסה.</p>
+<hr/>
+<h2 id="4-הפסדים--ריכוז-ולאחריו-קיזוז"><a class="h-anchor" href="#4-הפסדים--ריכוז-ולאחריו-קיזוז">#</a>4. הפסדים — ריכוז ולאחריו קיזוז</h2>
+<p>הטיפול בהפסדים מתבצע בשני שלבים.</p>
+<h3 id="41-ריכוז-ההפסדים--RIKUZ-HEFSEDIM-HON"><a class="h-anchor" href="#41-ריכוז-ההפסדים--RIKUZ-HEFSEDIM-HON">#</a>4.1 ריכוז ההפסדים — <code>RIKUZ-HEFSEDIM-HON</code></h3>
+<p>התוכנית עוברת על שורות הפעולה של הנספח ומסווגת כל הפסד לסל המתאים לפי קוד הפעולה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4344</div><pre><code class="language-cobol">PEULA 72 / 74 / 76 / 78
+    → HEFSED-REALI
+
+PEULA 85 / 87 / 83 / 80
+    → HEFSED-REALI-25
+
+PEULA 64 / 66 / 68
+    → HEFSED-REALI-SHINUY
+
+PEULA 73 / 77 / 79
+    → HEFSED-INF
+</code></pre></figure>
+<p>לקוד פעולה <code>75</code> יש טיפול מיוחד:</p>
+<pre><code class="language-cobol">COMPUTE HEFSED-INF =
+    HEFSED-INF
+    + SCHUM-NIG-RH(I-NIS,S) * 35 / 10
+</code></pre>
+<p>כלומר, הסכום מוכפל ב־3.5 לפני שהוא מתווסף לסל ההפסד האינפלציוני. זהו מקדם המרה שנועד להביא הפסד מסוג מסוים לבסיס המקביל לסל האינפלציוני.</p>
+<h3 id="42-קיזוז-ההפסדים--KIZUZ-HEFSEDIM-HON"><a class="h-anchor" href="#42-קיזוז-ההפסדים--KIZUZ-HEFSEDIM-HON">#</a>4.2 קיזוז ההפסדים — <code>KIZUZ-HEFSEDIM-HON</code></h3>
+<p>לאחר הריכוז, התוכנית מקזזת כל סל הפסד מול סל הרווח המתאים. הסדר קבוע:</p>
+<ol>
+<li>רווח ריאלי;</li>
+<li>מסלול 25%;</li>
+<li>מסלול שינוי;</li>
+<li>רווח אינפלציוני.</li>
+</ol>
+<p>הדפוס בכל סל זהה:</p>
+<ul>
+<li>אם ההפסד גדול מהרווח או שווה לו — הרווח מתאפס;</li>
+<li>אחרת — ההפסד מופחת מהרווח.</li>
+</ul>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4365</div><pre><code class="language-cobol">IF HEFSED-REALI(I) &gt; REVAH-REALI-TAV(I)
+    MOVE 0 TO REVAH-REALI-TAV(I)
+ELSE
+    COMPUTE REVAH-REALI-TAV(I) =
+        REVAH-REALI-TAV(I) - HEFSED-REALI(I)
+</code></pre></figure>
+<p>כך נשמר קיזוז “מאותו סוג מול אותו סוג”, בהתאם לסדר שנקבע בתוכנית.</p>
+<hr/>
+<h2 id="5-חישוב-הרווח-לאחר-הקיזוז--REVAH-AFT-KIZUZH"><a class="h-anchor" href="#5-חישוב-הרווח-לאחר-הקיזוז--REVAH-AFT-KIZUZH">#</a>5. חישוב הרווח לאחר הקיזוז — <code>REVAH-AFT-KIZUZH</code></h2>
+<p>השגרה מופעלת על כל נספח לאחר שההפסדים קוזזו. היא מבצעת שלושה תפקידים.</p>
+<h3 id="א-צבירת-רווח-ריאלי-שעשוי-להיות-פטור"><a class="h-anchor" href="#א-צבירת-רווח-ריאלי-שעשוי-להיות-פטור">#</a>א. צבירת רווח ריאלי שעשוי להיות פטור</h3>
+<p>כאשר בנספח קיים פטור משבח (<code>AHUZ-PTOR-SHEV &gt; 0</code>) ושיעור התקרה הוא 50%, הרווח הריאלי נצבר בסכום המתאים לבן הזוג הרשום, לבן הזוג האחר או לחלק המשותף.</p>
+<p>באותו זמן מופעל המתג המתאים, כדי שבהמשך תחושב לכל קבוצה רמת הפטור המשוקללת.</p>
+<h3 id="ב-חישוב-הרווח-הכולל-ומס-התקרה"><a class="h-anchor" href="#ב-חישוב-הרווח-הכולל-ומס-התקרה">#</a>ב. חישוב הרווח הכולל ומס התקרה</h3>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4193</div><pre><code class="language-cobol">COMPUTE REVAHON-KOLEL-EZ =
+      REVAH-REALI-TAV(I)
+    + REVAH-INF-TAV(I)
+    + REVAH-REALI-25-TAV(I)
+    + יתר סלי הרווח
+
+IF REVAHON-KOLEL-EZ &gt; REVAH-KOLEL-TAV(I)
+    MOVE REVAHON-KOLEL-EZ
+      TO REVAH-KOLEL-TAV(I)
+
+COMPUTE MAS-GAG-TAV(I) =
+    REVAH-KOLEL-TAV(I)
+    * SHEUR-MAS-GAG-TAV(I)
+    / 100
+</code></pre></figure>
+<p><code>MAS-GAG-TAV</code> הוא מס התקרה: הרווח הכולל כפול שיעור התקרה. הערך נשמר לצורך השוואה או הגבלה בהמשך מנועי החישוב.</p>
+<h3 id="ג-מס-על-הרווח-האינפלציוני"><a class="h-anchor" href="#ג-מס-על-הרווח-האינפלציוני">#</a>ג. מס על הרווח האינפלציוני</h3>
+<pre><code class="language-cobol">COMPUTE MAS-INF-TAV(I) ROUNDED =
+    REVAH-INF-TAV(I) * 0.1
+</code></pre>
+<p>הרווח האינפלציוני מחושב בנפרד וממוסה בשיעור <strong>10%</strong>.</p>
+<hr/>
+<h2 id="6-פטור-ממס-שבח--דירת-מגורים-וממוצע-משוקלל"><a class="h-anchor" href="#6-פטור-ממס-שבח--דירת-מגורים-וממוצע-משוקלל">#</a>6. פטור ממס שבח — דירת מגורים וממוצע משוקלל</h2>
+<h3 id="61-DIRAT-MEGORIM--דירת-מגורים"><a class="h-anchor" href="#61-DIRAT-MEGORIM--דירת-מגורים">#</a>6.1 <code>DIRAT-MEGORIM</code> — דירת מגורים</h3>
+<p>כאשר סוג העסקה הוא <code>ISKA-RH = 50</code> וקיים סימון פטור, התוכנית צוברת את הרווח הריאלי הפטור:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4326</div><pre><code class="language-cobol">COMPUTE SACH-DIRAT-MEGORIM-MESHUT =
+    SACH-DIRAT-MEGORIM-MESHUT
+    + REVAH-KOLEL-TAV(I)
+    - REVAH-INF-TAV(I)
+</code></pre></figure>
+<p>הצבירה מתבצעת לתא המתאים לפי <code>SIMUN-RH-TAV</code>: רשום, בן זוג אחר או משותף.</p>
+<h3 id="62-שגרות-הממוצע--BAHUZ-MEMUZA--IAHUZ-MEMUZA--MAHUZ-MEMUZA"><a class="h-anchor" href="#62-שגרות-הממוצע--BAHUZ-MEMUZA--IAHUZ-MEMUZA--MAHUZ-MEMUZA">#</a>6.2 שגרות הממוצע — <code>BAHUZ-MEMUZA</code>, <code>IAHUZ-MEMUZA</code>, <code>MAHUZ-MEMUZA</code></h3>
+<p>כאשר קיימות כמה עסקאות שבח, לכל עסקה עשוי להיות אחוז פטור שונה. התוכנית מחשבת אחוז פטור משוקלל לכל בן זוג או לחלק המשותף.</p>
+<p>עבור כל נספח כשיר:</p>
+<ol>
+<li>מחשבים מהו חלקו של הרווח הריאלי בנספח מתוך כלל הרווח הריאלי הזכאי לפטור;</li>
+<li>מכפילים את חלקו באחוז הפטור של אותו נספח;</li>
+<li>מצרפים את התוצאה לממוצע הכולל.</li>
+</ol>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4268</div><pre><code class="language-cobol">BAHUZ-HAC-SACH-HAC(I) =
+    (רווח ריאלי בנספח / סך הרווח הריאלי הזכאי)
+    * 100
+
+BAHUZ-MISHKAL(I) =
+    AHUZ-PTOR-SHEV(I)
+    * BAHUZ-HAC-SACH-HAC(I)
+    / 100
+
+BAHUZ-MEMUZA-PTORSHEV =
+    BAHUZ-MEMUZA-PTORSHEV
+    + BAHUZ-MISHKAL(I)
+</code></pre></figure>
+<p>התוצאה היא אחוז פטור משוקלל יחיד לכל שיוך. כך הפטור מתחלק באופן יחסי בין עסקאות השבח ואינו נספר יותר מפעם אחת.</p>
+<hr/>
+<h2 id="7-פריסת-רווח-הון"><a class="h-anchor" href="#7-פריסת-רווח-הון">#</a>7. פריסת רווח הון</h2>
+<p>פריסה מאפשרת לחלק את הרווח הריאלי בין שנות ההחזקה בנכס, עד ארבע שנים ובכללן שנת המכירה. כל חלק ממוסה לפי מדרגות המס של השנה שאליה הוא מיוחס ועל גבי ההכנסה שהייתה באותה שנה.</p>
+<h3 id="71-קריאת-הוראות-הפריסה--BDIKAT-PRISA"><a class="h-anchor" href="#71-קריאת-הוראות-הפריסה--BDIKAT-PRISA">#</a>7.1 קריאת הוראות הפריסה — <code>BDIKAT-PRISA</code></h3>
+<p>קוד פעולה <code>97</code> מגדיר שנת פריסה והכנסה באותה שנה. קוד <code>98</code> מגדיר זיכוי או ניכוי במקור המיוחס לאותה שנה.</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4406</div><pre><code class="language-cobol">IF PEULA-NIG-RH(I-NIS,S) = '97'
+    COMPUTE J = IN-SM - SM-PRISA
+    ADD 1 TO FPRISA-TAV(I)
+    MOVE SCHUM-NIG-RH(I-NIS,S)
+      TO HACH-PRISA-TAV(I,J)
+
+IF PEULA-NIG-RH(I-NIS,S) = '98'
+    MOVE SCHUM-NIG-RH(I-NIS,S)
+      TO ZIK-PRISA-TAV(I,J)
+</code></pre></figure>
+<p><code>J</code> הוא המרחק בין שנת המס הנוכחית לשנת הפריסה.</p>
+<h3 id="72-חלוקת-הרווח--PRISAT-HON"><a class="h-anchor" href="#72-חלוקת-הרווח--PRISAT-HON">#</a>7.2 חלוקת הרווח — <code>PRISAT-HON</code></h3>
+<p>כל סל רווח מחולק במספר שנות הפריסה ועוד שנת המכירה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4421</div><pre><code class="language-cobol">HELEK-REALI-LPRISA-TAV(I) =
+    REVAH-REALI-TAV(I)
+    / (FPRISA-TAV(I) + 1)
+
+HELEK-REALI-25-LPRISA-TAV(I) =
+    REVAH-REALI-25-TAV(I)
+    / (FPRISA-TAV(I) + 1)
+
+HELEK-REALI-SHINUY-LPRISA-TAV(I) =
+    REVAH-REALI-SHINUY-TAV(I)
+    / (FPRISA-TAV(I) + 1)
+</code></pre></figure>
+<h3 id="73-חישוב-המס-לפי-שנת-הפריסה--HISHUV-MAS-PRISA"><a class="h-anchor" href="#73-חישוב-המס-לפי-שנת-הפריסה--HISHUV-MAS-PRISA">#</a>7.3 חישוב המס לפי שנת הפריסה — <code>HISHUV-MAS-PRISA</code></h3>
+<p>עבור כל שנת פריסה נבחרת טבלת מדרגות המס המתאימה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4434</div><pre><code class="language-cobol">IF J = 3
+    MOVE TAVLAT-GOVA-HACH-19 TO TAV-G-HACH
+
+IF J = 2
+    MOVE TAVLAT-GOVA-HACH-20 TO TAV-G-HACH
+
+IF J = 1
+    MOVE TAVLAT-GOVA-HACH-21 TO TAV-G-HACH
+</code></pre></figure>
+<p>לאחר בחירת הטבלה, חלק הרווח הרגיל נשתל מעל הכנסת אותה שנה (<code>HACH-PRISA-TAV</code>) וממוסה לפי מדרגותיה.</p>
+<p>החלקים בעלי שיעור קבוע מחושבים בנפרד:</p>
+<pre><code class="language-cobol">... + HELEK-REALI-25-LPRISA-TAV(I) * 25 / 100
+</code></pre>
+<p>או, במקרים המתאימים:</p>
+<pre><code class="language-cobol">... + HELEK-REALI-25-LPRISA-TAV(I) * 20 / 100
+</code></pre>
+<p>במסלול “שינוי” שיעור המס הוא 30% לבעל מניות מהותי, ואחרת 25%:</p>
+<pre><code class="language-cobol">IF KOD-BAAL-MAHUTI-RH = 1
+    ... * 30 / 100
+ELSE
+    ... * 25 / 100
+</code></pre>
+<p>לאחר מכן מופחת הזיכוי השייך לאותה שנת פריסה:</p>
+<pre><code class="language-cobol">COMPUTE MAS-PRISA-TAV(I,J) =
+    MAS-PRISA-TAV(I,J)
+    - ZIK-PRISA-TAV(I,J)
+
+IF MAS-PRISA-TAV(I,J) &lt; 0
+    MOVE 0 TO MAS-PRISA-TAV(I,J)
+</code></pre>
+<p>המס לעולם אינו נשמר כערך שלילי. לבסוף מסי כל השנים נצברים:</p>
+<pre><code class="language-cobol">ADD MAS-PRISA-TAV(I,J)
+    TO SACH-MAS-MPRISA-TAV(I)
+</code></pre>
+<p><code>SACH-MAS-MPRISA-TAV</code> הוא סך המס בפריסה עבור הנספח. מנועי החישוב יכולים להשתמש בו במקום למסות את כל הרווח בשנת 2022.</p>
+<hr/>
+<h2 id="מצב-התהליך-בסיום-השלב"><a class="h-anchor" href="#מצב-התהליך-בסיום-השלב">#</a>מצב התהליך בסיום השלב</h2>
+<p>בסוף שלב רווחי ההון:</p>
+<ul>
+<li>כל נספח שויך לבן הזוג המתאים;</li>
+<li>ההפסדים סווגו וקוזזו;</li>
+<li>הרווח חולק לסלי שיעורי מס;</li>
+<li>הרווח האינפלציוני תומחר ב־10%;</li>
+<li>חושבו מס תקרה ומס בפריסה;</li>
+<li>פטור השבח חושב ושוקלל לפי שיוך;</li>
+<li>וכל התוצאות נשמרו עם סימון הבעלות <code>SIMUN-RH-TAV</code>.</li>
+</ul>
+<p><code>AZMAI-GV</code> מעבירה את השליטה אל <code>SIKUMHACH-SHAHAR</code> בשורה 4494. השלב הבא מרכז את רווחי ההון עם יתר ההכנסות ומכין אותם למנועי חישוב המס.</p>
+<hr/>
+<p><em>סוף רמה 2, חלק 2.</em></p>
+<nav class="pager"><a href="data-loading.html">→ טעינת נתונים</a><a href="preparation.html">הכנות לחישוב ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

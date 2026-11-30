@@ -1,0 +1,343 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>חישוב נפרד ומאוחד · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link active" href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#רמה-2-חלק-5">רמה 2, חלק 5</a></li><li class="h2"><a href="#הסיפור-של-השלב">הסיפור של השלב</a></li><li class="h3"><a href="#חישוב-נפרד">חישוב נפרד</a></li><li class="h3"><a href="#חישוב-מאוחד">חישוב מאוחד</a></li><li class="h2"><a href="#1-הניתוב--מי-מחושב-ובאיזו-דרך">1. הניתוב — מי מחושב ובאיזו דרך</a></li><li class="h2"><a href="#2-מנוע-החישוב-הנפרד--HISHNIF-SHAHAR">2. מנוע החישוב הנפרד — HISHNIF-SHAHAR</a></li><li class="h3"><a href="#21-בן-הזוג-האחר--NIKWIFE-SHA">2.1 בן הזוג האחר — NIKWIFE-SHA</a></li><li class="h3"><a href="#22-בן-הזוג-הרשום--HISHNIF-BAAL">2.2 בן הזוג הרשום — HISHNIF-BAAL</a></li><li class="h3"><a href="#23-המתג-SW-NIFRAD">2.3 המתג SW-NIFRAD</a></li><li class="h2"><a href="#3-שמירת-תוצאת-החישוב-הנפרד">3. שמירת תוצאת החישוב הנפרד</a></li><li class="h2"><a href="#4-מנוע-החישוב-המאוחד--HISHMESH-SHAHAR">4. מנוע החישוב המאוחד — HISHMESH-SHAHAR</a></li><li class="h3"><a href="#מה-שונה-ממנוע-היחיד">מה שונה ממנוע היחיד?</a></li><li class="h2"><a href="#5-ההשוואה--בחירת-התוצאה-הזולה-יותר">5. ההשוואה — בחירת התוצאה הזולה יותר</a></li><li class="h3"><a href="#כלל-השוויון">כלל השוויון</a></li><li class="h3"><a href="#מקרים-שבהם-החישוב-הנפרד-נשמר-ללא-קשר-לסכומים">מקרים שבהם החישוב הנפרד נשמר ללא קשר לסכומים</a></li><li class="h2"><a href="#6-כאשר-החישוב-המאוחד-זול-יותר">6. כאשר החישוב המאוחד זול יותר</a></li><li class="h2"><a href="#טבלת-החלטה-מסכמת">טבלת החלטה מסכמת</a></li><li class="h2"><a href="#מצב-התהליך-בסיום-השלב">מצב התהליך בסיום השלב</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>רמה 2 · חלק 5</span></div><h1>SHSHAZ22 — חישוב נפרד ומאוחד</h1><h2>רמה 2 · חלק 5</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 25-separate-joint-engines.md</span></div></header><article class="article"><h1>SHSHAZ22 — מנועי החישוב הנפרד והמאוחד</h1>
+<h2 id="רמה-2-חלק-5"><a class="h-anchor" href="#רמה-2-חלק-5">#</a>רמה 2, חלק 5</h2>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+ניתוב החישוב ב־<code>EX-SIKUMHACH</code> בשורות <strong>4699–4714</strong>; מנוע החישוב הנפרד <code>HISHNIF-SHAHAR</code> בשורות <strong>7006–9659</strong>, שמחשב תחילה את בן הזוג האחר (<code>NIKWIFE-SHA</code>, שורה 7012), לאחר מכן את בן הזוג הרשום (<code>HISHNIF-BAAL</code>, שורה 8313), ושומר את התוצאה הכוללת בשורות 9635–9639; מנוע החישוב המאוחד <code>HISHMESH-SHAHAR</code> בשורות <strong>9660–כ־11594</strong>; וההשוואה בין התוצאות בשורות <strong>11595–11609</strong>.</p>
+<p><strong>מבוסס על <a class="xref" href="individual-engine.html">חלק 4</a>:</strong> שני המנועים משתמשים באותו רצף בן חמישה שלבים של מנוע היחיד: ניכויים → הפרדת הכנסות לפי שיעורי מס → חישוב מדרגות → מס רווחי הון → זיכויים, הנחות וקנסות. חלק זה מתמקד רק במה ששונה: של מי ההכנסה בכל הרצה, וכיצד משווים בין התוצאות.</p>
+</blockquote>
+<hr/>
+<h2 id="הסיפור-של-השלב"><a class="h-anchor" href="#הסיפור-של-השלב">#</a>הסיפור של השלב</h2>
+<p>זוג נשוי יכול להיות ממוסה בשתי דרכים, וההבדל ביניהן עשוי להיות משמעותי מאוד.</p>
+<h3 id="חישוב-נפרד"><a class="h-anchor" href="#חישוב-נפרד">#</a>חישוב נפרד</h3>
+<p>כל אחד מבני הזוג ממוסה על הכנסתו שלו ובמדרגות המס שלו. כאשר שני בני הזוג עובדים, חישוב נפרד הוא לעיתים קרובות עדיף, משום שכל אחד מהם נהנה בנפרד מהמדרגות הנמוכות.</p>
+<h3 id="חישוב-מאוחד"><a class="h-anchor" href="#חישוב-מאוחד">#</a>חישוב מאוחד</h3>
+<p>הכנסות בני הזוג מאוחדות ונרשמות במסגרת השומה של בן הזוג הרשום. שילוב ההכנסות עשוי לדחוף חלק גדול יותר מההכנסה למדרגות מס גבוהות, אך במקרים מסוימים החישוב המאוחד עדיין עשוי להיות זול יותר — ובחלק מהמקרים הוא אף חובה.</p>
+<p>שני כללים משפיעים במיוחד על הבחירה:</p>
+<ol>
+<li><p><strong>הכנסה מרכוש או הכנסה פסיבית מיוחסת לבן הזוג הרשום.</strong><br/>
+ניתן לפצל הכנסה מיגיעה אישית בין בני הזוג, אך לא תמיד ניתן לפצל שכירות, ריבית, דיבידנד וכדומה.</p>
+</li>
+<li><p><strong>מקור הכנסה משותף עשוי לחייב חישוב מאוחד.</strong><br/>
+כאשר עבודתו של אחד מבני הזוג תלויה בעסק של האחר, הדין עשוי שלא לאפשר חישוב נפרד.</p>
+</li>
+</ol>
+<p>לכן, כאשר החוק מאפשר בחירה, התוכנית:</p>
+<ol>
+<li>מחשבת תחילה את המס בחישוב נפרד;</li>
+<li>שומרת את כל תוצאת החישוב;</li>
+<li>מחשבת את המס בחישוב מאוחד;</li>
+<li>משווה בין הסכומים;</li>
+<li>ומשאירה את האפשרות הזולה יותר.</li>
+</ol>
+<p>כאשר חישוב מאוחד הוא חובה, התוכנית מחשבת רק אותו.</p>
+<p>המנגנון פשוט ויעיל: התוצאה הנפרדת נשמרת, התוצאה המאוחדת נבנית מעליה, ולבסוף תנאי אחד קובע איזו שומה תישאר.</p>
+<hr/>
+<h2 id="1-הניתוב--מי-מחושב-ובאיזו-דרך"><a class="h-anchor" href="#1-הניתוב--מי-מחושב-ובאיזו-דרך">#</a>1. הניתוב — מי מחושב ובאיזו דרך</h2>
+<p>לאחר שלב ההכנות, <code>EX-SIKUMHACH</code> מנתבת את התיק למסלול המתאים:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4692</div><pre><code class="language-cobol">4702  IF EZ-HISHUV = 2 OR 7
+          GO TO HISHMESH-SHAHAR
+
+4703  IF EZ-HISHUV = 1 OR 6 OR 9
+          AND FWIFE &gt; 0
+          GO TO HISHNIF-SHAHAR
+
+4707  IF EZ-HISHUV = 1 OR 6 OR 9
+          AND FWIFE = 0
+          GO TO HISHYAHID-SHAHAR
+
+4709  IF EZ-HISHUV = 3 OR 8
+          GO TO HUZHISH
+
+4710  IF MAKOR = 'BATC'
+          DISPLAY 'HISHUV IS LACKING!'
+          CALL 'CBABEND'
+</code></pre></figure>
+<p>המשמעות:</p>
+<table>
+<thead>
+<tr>
+<th>מצב</th>
+<th>מסלול</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סוג חישוב <code>2</code> או <code>7</code></td>
+<td>חישוב מאוחד חובה</td>
+</tr>
+<tr>
+<td>סוג <code>1</code>, <code>6</code> או <code>9</code>, ולבן הזוג האחר יש הכנסה</td>
+<td>חישוב נפרד ולאחריו מאוחד והשוואה</td>
+</tr>
+<tr>
+<td>סוג <code>1</code>, <code>6</code> או <code>9</code>, ולבן הזוג האחר אין הכנסה</td>
+<td>מנוע היחיד</td>
+</tr>
+<tr>
+<td>סוג <code>3</code> או <code>8</code></td>
+<td>מנוע תושב חוץ</td>
+</tr>
+<tr>
+<td>סוג לא מזוהה</td>
+<td>הפסקת התוכנית</td>
+</tr>
+</tbody>
+</table>
+<p><code>FWIFE</code> מציין אם לבן הזוג האחר יש הכנסה. כאשר רק אחד מבני הזוג משתכר, אין צורך בהשוואה והתיק עובר ישירות למנוע היחיד.</p>
+<hr/>
+<h2 id="2-מנוע-החישוב-הנפרד--HISHNIF-SHAHAR"><a class="h-anchor" href="#2-מנוע-החישוב-הנפרד--HISHNIF-SHAHAR">#</a>2. מנוע החישוב הנפרד — <code>HISHNIF-SHAHAR</code></h2>
+<p>חישוב נפרד פירושו שכל בן זוג ממוסה על ההכנסה שלו. לכן מנוע זה מפעיל את מנגנון <a class="xref" href="individual-engine.html">חלק 4</a> <strong>פעמיים</strong>.</p>
+<h3 id="21-בן-הזוג-האחר--NIKWIFE-SHA"><a class="h-anchor" href="#21-בן-הזוג-האחר--NIKWIFE-SHA">#</a>2.1 בן הזוג האחר — <code>NIKWIFE-SHA</code></h3>
+<p>בן הזוג האחר מחושב ראשון.</p>
+<p>זהו למעשה מנוע היחיד, אך עם שדות <code>I…</code> במקום <code>B…</code> ועם צובר ניכויים ייעודי בשם <code>NIKWIFMON</code>:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 7012</div><pre><code class="language-cobol">7016  PERFORM GEMNIFW
+</code></pre></figure>
+<p>ניכוי ביטוח לאומי מחושב בשדה של בן הזוג האחר:</p>
+<pre><code class="language-cobol">7023  COMPUTE ILEUMI =
+          ILEUMI * AHUZLEUMI / 100
+</code></pre>
+<p>ניכויים נוספים מצטברים אל <code>NIKWIFMON</code>:</p>
+<pre><code class="language-cobol">7039  ADD NIKOIL117 TO NIKWIFMON
+</code></pre>
+<p>לבסוף מחושבת ההכנסה החייבת של בן הזוג האחר:</p>
+<pre><code class="language-cobol">7071  COMPUTE ITOTHMNIK =
+          ITOTINCOME - NIKWIFMON
+</code></pre>
+<p>לאחר מכן מופעלים:</p>
+<ul>
+<li>מדרגות המס;</li>
+<li>מס רווחי הון;</li>
+<li>זיכויים;</li>
+<li>הנחת הכנסה מיגיעה אישית;</li>
+<li>קנסות ומס יסף.</li>
+</ul>
+<p>התוצאה נשמרת בשדה:</p>
+<pre><code class="language-text">IMAS
+</code></pre>
+<p>זהו המס של בן הזוג האחר.</p>
+<h3 id="22-בן-הזוג-הרשום--HISHNIF-BAAL"><a class="h-anchor" href="#22-בן-הזוג-הרשום--HISHNIF-BAAL">#</a>2.2 בן הזוג הרשום — <code>HISHNIF-BAAL</code></h3>
+<p>לאחר מכן מופעל אותו מנגנון עבור בן הזוג הרשום, באמצעות שדות <code>B…</code>.</p>
+<p>בין השגרות הייעודיות למסלול זה:</p>
+<pre><code class="language-text">BEFMAS-SHA-B-1
+ZIKGARUSH-1
+SIKBAS-SHA-1
+</code></pre>
+<p>התוצאה נשמרת בשדה:</p>
+<pre><code class="language-text">BMAS
+</code></pre>
+<p>זהו המס של בן הזוג הרשום.</p>
+<h3 id="23-המתג-SW-NIFRAD"><a class="h-anchor" href="#23-המתג-SW-NIFRAD">#</a>2.3 המתג <code>SW-NIFRAD</code></h3>
+<p>המתג מציין מי מחושב ברגע נתון:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">ערך</th>
+<th>הקשר</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right"><code>2</code></td>
+<td>בן הזוג האחר</td>
+</tr>
+<tr>
+<td style="text-align:right"><code>1</code></td>
+<td>בן הזוג הרשום</td>
+</tr>
+<tr>
+<td style="text-align:right"><code>0</code></td>
+<td>הקשר מאוחד או רשום</td>
+</tr>
+</tbody>
+</table>
+<p>אותו מתג נקרא גם ב־<code>MISUI-HON</code>, כדי לשייך כל רווח הון לבן הזוג הנכון.</p>
+<hr/>
+<h2 id="3-שמירת-תוצאת-החישוב-הנפרד"><a class="h-anchor" href="#3-שמירת-תוצאת-החישוב-הנפרד">#</a>3. שמירת תוצאת החישוב הנפרד</h2>
+<p>לאחר ששני בני הזוג חושבו, התוכנית שומרת את התוצאה המלאה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 13756</div><pre><code class="language-cobol">9635  MOVE RESHUMA
+          TO SAVING-HISHNIF
+</code></pre></figure>
+<p><code>SAVING-HISHNIF</code> שומר תמונה מלאה של השומה הנפרדת, לא רק את סכום המס.</p>
+<p>לאחר מכן נשמר סכום המס הכולל:</p>
+<pre><code class="language-cobol">9639  COMPUTE SAVING-MASNIF =
+          BMAS + IMAS
+</code></pre>
+<p>כלומר:</p>
+<pre><code class="language-text">מס נפרד כולל =
+    מס בן הזוג הרשום
+  + מס בן הזוג האחר
+</code></pre>
+<p>לבסוף מסומן כי החישוב המאוחד עומד לרוץ לאחר החישוב הנפרד:</p>
+<pre><code class="language-cobol">9648  MOVE 1 TO FMESH-AFTER-NIF
+</code></pre>
+<p>והשליטה מועברת למנוע המאוחד:</p>
+<pre><code class="language-cobol">9654  GO TO HISHMESH-SHAHAR
+</code></pre>
+<hr/>
+<h2 id="4-מנוע-החישוב-המאוחד--HISHMESH-SHAHAR"><a class="h-anchor" href="#4-מנוע-החישוב-המאוחד--HISHMESH-SHAHAR">#</a>4. מנוע החישוב המאוחד — <code>HISHMESH-SHAHAR</code></h2>
+<p>בחישוב מאוחד, הכנסות בני הזוג משולבות במסגרת השומה של בן הזוג הרשום.</p>
+<p>לפני תחילת החישוב, המנוע משחזר מספר שדות שהחישוב הנפרד כבר השתמש בהם:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 9660</div><pre><code class="language-cobol">9665  MOVE E-FBPENSIA TO FBPENSIA
+          ...
+</code></pre></figure>
+<p>וכן את נתוני הביטוח הלאומי:</p>
+<pre><code class="language-cobol">9673  MOVE EZ-BLEUMI TO BLEUMI
+      MOVE EZ-ILEUMI TO ILEUMI
+</code></pre>
+<p>לאחר מכן מופעל ניכוי הפנסיה בהקשר המאוחד:</p>
+<pre><code class="language-cobol">9677  PERFORM GEMYAHID
+</code></pre>
+<p>ומתחיל רצף הניכויים המוכר:</p>
+<pre><code class="language-cobol">9683  GIVELEUMIB-2.
+          ...
+          ADD BLEUMI TO NIKMAV
+
+9693  GIVENIKOIL-M.
+          ...
+</code></pre>
+<h3 id="מה-שונה-ממנוע-היחיד"><a class="h-anchor" href="#מה-שונה-ממנוע-היחיד">#</a>מה שונה ממנוע היחיד?</h3>
+<p>השלבים עצמם אינם שונים. מה שמשתנה הוא <strong>בסיס ההכנסה</strong>:</p>
+<ul>
+<li>הכנסות הרכוש של בני הזוג מיוחסות לבן הזוג הרשום;</li>
+<li>הכנסות בני הזוג נבחנות יחד;</li>
+<li>מנגנונים מסוימים עדיין מגינים על הכנסה מיגיעה אישית של כל בן זוג;</li>
+<li><code>SW-NIFRAD = 0</code> מציין הקשר מאוחד.</li>
+</ul>
+<p>המנוע מייצר את:</p>
+<pre><code class="language-text">BMAS
+</code></pre>
+<p>אך הפעם <code>BMAS</code> הוא המס הכולל בחישוב המאוחד.</p>
+<hr/>
+<h2 id="5-ההשוואה--בחירת-התוצאה-הזולה-יותר"><a class="h-anchor" href="#5-ההשוואה--בחירת-התוצאה-הזולה-יותר">#</a>5. ההשוואה — בחירת התוצאה הזולה יותר</h2>
+<p>בשלב זה קיימים שני סכומים:</p>
+<pre><code class="language-text">SAVING-MASNIF
+</code></pre>
+<p>המס הכולל בחישוב נפרד,</p>
+<p>ו־</p>
+<pre><code class="language-text">BMAS
+</code></pre>
+<p>המס הכולל בחישוב מאוחד.</p>
+<p>כאשר מדובר בחישוב מאוחד חובה, אין השוואה:</p>
+<pre><code class="language-cobol">11584  IF EZ-HISHUV = 2 OR 7
+           GO TO HACOL
+</code></pre>
+<p>בכל יתר המקרים התנאי המרכזי הוא:</p>
+<pre><code class="language-cobol">11595  IF
+          BMAS NOT &lt; SAVING-MASNIF
+          OR TOFES-MEKUZAR = 137
+          OR SW-BKIBUZ &gt; 0
+          OR SW-IKIBUZ &gt; 0
+</code></pre>
+<p>הביטוי:</p>
+<pre><code class="language-text">BMAS NOT &lt; SAVING-MASNIF
+</code></pre>
+<p>פירושו:</p>
+<pre><code class="language-text">המס המאוחד גדול מהמס הנפרד או שווה לו
+</code></pre>
+<p>במקרה כזה התוכנית משחזרת את השומה הנפרדת:</p>
+<pre><code class="language-cobol">11597  MOVE SAVING-HISHNIF
+          TO RESHUMA
+</code></pre>
+<p>וכן את פירוט המס הסופי של רווחי ההון:</p>
+<pre><code class="language-cobol">11599  MOVE SAVING-MASOFI-RH(I)
+          TO MAS-SOFI-TAV(I)
+</code></pre>
+<p>לאחר מכן עוברים לסיום:</p>
+<pre><code class="language-cobol">11603  GO TO HACOL
+</code></pre>
+<h3 id="כלל-השוויון"><a class="h-anchor" href="#כלל-השוויון">#</a>כלל השוויון</h3>
+<p>כאשר שתי התוצאות שוות, החישוב הנפרד נשמר.</p>
+<p>הסיבה היא שהתנאי בודק אם המס המאוחד <strong>אינו קטן</strong> מהמס הנפרד. גם שוויון נכלל בצד הזה.</p>
+<p>כלומר:</p>
+<blockquote>
+<p>במקרה של שוויון — חישוב נפרד מנצח.</p>
+</blockquote>
+<h3 id="מקרים-שבהם-החישוב-הנפרד-נשמר-ללא-קשר-לסכומים"><a class="h-anchor" href="#מקרים-שבהם-החישוב-הנפרד-נשמר-ללא-קשר-לסכומים">#</a>מקרים שבהם החישוב הנפרד נשמר ללא קשר לסכומים</h3>
+<p>הקוד משאיר את החישוב הנפרד גם כאשר:</p>
+<ul>
+<li>הוגש טופס מקוצר (<code>TOFES-MEKUZAR = 137</code>);</li>
+<li>אחד מבני הזוג חבר קיבוץ.</li>
+</ul>
+<hr/>
+<h2 id="6-כאשר-החישוב-המאוחד-זול-יותר"><a class="h-anchor" href="#6-כאשר-החישוב-המאוחד-זול-יותר">#</a>6. כאשר החישוב המאוחד זול יותר</h2>
+<p>אם התנאי לא התקיים, המשמעות היא:</p>
+<pre><code class="language-text">BMAS &lt; SAVING-MASNIF
+</code></pre>
+<p>כלומר החישוב המאוחד זול יותר באופן ממשי.</p>
+<p>במקרה כזה השומה המאוחדת נשארת, והתוכנית מעדכנת את סוג החישוב שנבחר:</p>
+<pre><code class="language-cobol">11606  IF EZ-HISHUV = 1 OR 9
+          MOVE 4 TO HISHUV
+</code></pre>
+<p>ובגרסת החברה המשפחתית:</p>
+<pre><code class="language-cobol">11608  IF EZ-HISHUV = 6
+          MOVE 9 TO HISHUV
+</code></pre>
+<p>כך התוצאה הסופית מציינת שהחישוב המאוחד נבחר בעקבות ההשוואה, ולא מפני שהיה חובה מלכתחילה.</p>
+<p>לאחר מכן:</p>
+<pre><code class="language-cobol">11609  GO TO HACOL
+</code></pre>
+<hr/>
+<h2 id="טבלת-החלטה-מסכמת"><a class="h-anchor" href="#טבלת-החלטה-מסכמת">#</a>טבלת החלטה מסכמת</h2>
+<table>
+<thead>
+<tr>
+<th>מצב</th>
+<th>תוצאה</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>סוג חישוב <code>2</code> או <code>7</code></td>
+<td>מאוחד חובה; אין השוואה</td>
+</tr>
+<tr>
+<td>מאוחד זול יותר מנפרד</td>
+<td>השומה המאוחדת נשמרת</td>
+</tr>
+<tr>
+<td>מאוחד יקר יותר מנפרד</td>
+<td>השומה הנפרדת משוחזרת</td>
+</tr>
+<tr>
+<td>המסים שווים</td>
+<td>השומה הנפרדת נשמרת</td>
+</tr>
+<tr>
+<td>טופס מקוצר</td>
+<td>השומה הנפרדת נשמרת</td>
+</tr>
+<tr>
+<td>חבר קיבוץ</td>
+<td>השומה הנפרדת נשמרת</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<h2 id="מצב-התהליך-בסיום-השלב"><a class="h-anchor" href="#מצב-התהליך-בסיום-השלב">#</a>מצב התהליך בסיום השלב</h2>
+<p>עבור זוג שיכול לבחור, התוכנית חישבה כעת את המס בשתי דרכים:</p>
+<ol>
+<li><strong>בנפרד</strong> — כל בן זוג על הכנסתו;</li>
+<li><strong>במאוחד</strong> — הכנסות בני הזוג יחד.</li>
+</ol>
+<p>לאחר מכן היא השוותה בין הסכומים ושמרה את האפשרות הזולה יותר.</p>
+<p>עבור זוג שחייב בחישוב מאוחד, נשמרה התוצאה המאוחדת ללא השוואה.</p>
+<p>בסיום:</p>
+<ul>
+<li><code>RESHUMA</code> מכילה את תמונת השומה שנבחרה;</li>
+<li><code>MAS-SOFI-TAV</code> מכילה את פירוט המס הסופי לפי שורות;</li>
+<li><code>HISHUV</code> מציין את סוג החישוב שנשמר;</li>
+<li>והשליטה עוברת אל <code>HACOL</code> לצורך סיום השומה.</li>
+</ul>
+<p>נותרו שני מסלולים:</p>
+<ol>
+<li>מנוע תושב החוץ <code>HUZHISH</code> בשורה 11614;</li>
+<li>שלב הסיום <code>HACOL</code> → <code>LINK-SHNSHUMA</code>.</li>
+</ol>
+<p>אלה יתועדו בחלק 6.</p>
+<hr/>
+<p><em>סוף רמה 2, חלק 5.</em></p>
+<nav class="pager"><a href="individual-engine.html">→ מנוע החישוב ליחיד</a><a href="foreign-finalisation.html">תושב חוץ ושלב הסיום ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

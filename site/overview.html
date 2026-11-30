@@ -1,0 +1,350 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>מבט־על · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link active" href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#רמה-1-מבט־על">רמה 1: מבט־על</a></li><li class="h2"><a href="#התמונה-הגדולה">התמונה הגדולה</a></li><li class="h2"><a href="#1-מבנה-התיעוד">1. מבנה התיעוד</a></li><li class="h3"><a href="#מקורות-התיעוד">מקורות התיעוד</a></li><li class="h2"><a href="#2-התוכנית-בקצרה">2. התוכנית בקצרה</a></li><li class="h2"><a href="#3-מה-מחושב-בפועל">3. מה מחושב בפועל</a></li><li class="h2"><a href="#4-מושג-מרכזי-סוג-החישוב">4. מושג מרכזי: סוג החישוב</a></li><li class="h3"><a href="#השוואה-בין-נפרד-למאוחד">השוואה בין נפרד למאוחד</a></li><li class="h2"><a href="#5-זרימת-העיבוד-מקצה-לקצה">5. זרימת העיבוד מקצה לקצה</a></li><li class="h2"><a href="#6-מפת-אזורים-מרכזיים">6. מפת אזורים מרכזיים</a></li><li class="h2"><a href="#7-שגרות-רוחב-חשובות">7. שגרות רוחב חשובות</a></li><li class="h2"><a href="#8-ניכויים-וזיכויים">8. ניכויים וזיכויים</a></li><li class="h2"><a href="#9-מבני-נתונים-מרכזיים">9. מבני נתונים מרכזיים</a></li><li class="h2"><a href="#10-סדר-קריאה-מומלץ">10. סדר קריאה מומלץ</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>רמה 1</span></div><h1>SHSHAZ22 — מבט־על</h1><h2>רמה 1</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 10-overview.md</span></div></header><article class="article"><h1>SHSHAZ22 — תוכנית לחישוב שומת מס הכנסה ליחיד</h1>
+<h2 id="רמה-1-מבט־על"><a class="h-anchor" href="#רמה-1-מבט־על">#</a>רמה 1: מבט־על</h2>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong><br/>
+התוכנית המלאה <code>SHSHAZ22-Karin.TXT</code> כוללת כ־17,850 שורות. מסמך זה משמש כמפה כללית ומפנה לעוגנים המרכזיים בקוד.</p>
+<p><strong>מסמך משלים:</strong> <a class="xref" href="appendix-field-codes.html">נספח א׳</a> — מילון קודי שדות.</p>
+</blockquote>
+<h2 id="התמונה-הגדולה"><a class="h-anchor" href="#התמונה-הגדולה">#</a>התמונה הגדולה</h2>
+<p>פעם בשנה מגיש נישום בישראל את טופס <strong>1301</strong>. הטופס כולל הכנסות ממקורות שונים, ניכויים וזיכויים. התוכנית <code>SHSHAZ22</code> אינה קולטת רק טופס — היא מפיקה ממנו את <strong>השומה</strong>: סכום המס, הניכויים והזיכויים שאושרו, בסיס המקדמות לשנה הבאה ופירוט הסכומים שהשתתפו בחישוב.</p>
+<p>התוכנית פועלת על IBM Mainframe תחת CICS, מקבלת רשומת ADABAS דרך <code>DFHCOMMAREA</code>, ומחזירה באותה רשומה את תוצאות השומה.</p>
+<p>הרעיון המרכזי שמסביר את גודל התוכנית הוא הטיפול בבני זוג. במקרים שונים יש לחשב שומה נפרדת, שומה מאוחדת, ולעיתים את שתיהן — ואז לבחור בתוצאה החוקית והמיטיבה יותר עם הנישום.</p>
+<h2 id="1-מבנה-התיעוד"><a class="h-anchor" href="#1-מבנה-התיעוד">#</a>1. מבנה התיעוד</h2>
+<table>
+<thead>
+<tr>
+<th>רמה</th>
+<th>היקף</th>
+<th>מצב</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1 — מבט־על</strong></td>
+<td>מטרת התוכנית, סביבה, ממשק, מושגים מרכזיים וזרימת העיבוד</td>
+<td>✅ נוכחי</td>
+</tr>
+<tr>
+<td><strong>2 — תתי־מערכות</strong></td>
+<td>מסמך לכל אזור מרכזי: טעינת נתונים, רווחי הון, הכנות, מנועי חישוב וסיום (שישה חלקים)</td>
+<td>✅ הושלם</td>
+</tr>
+<tr>
+<td><strong>3 — פסקאות COBOL</strong></td>
+<td>קלטים, פלטים, תופעות לוואי וקשרים לכל Paragraph</td>
+<td>⏳ מתוכנן</td>
+</tr>
+<tr>
+<td><strong>נספחים</strong></td>
+<td><a class="xref" href="appendix-field-codes.html">נספח א׳</a> (מילון קודי שדות) ✅ · מילון פלט ותרשים קריאות ⏳</td>
+<td>🔄 בתהליך</td>
+</tr>
+</tbody>
+</table>
+<h3 id="מקורות-התיעוד"><a class="h-anchor" href="#מקורות-התיעוד">#</a>מקורות התיעוד</h3>
+<p>התיעוד נשען על קוד ה־COBOL, טבלת ה־Procedure Division, תיעוד כללי קיים, טופס 1301 לשנת 2022 ומילון קודי הפלט.</p>
+<blockquote>
+<p><strong>מגבלה:</strong> ההערות העבריות המקוריות בקוד נפגעו בהמרת קידוד. הקוד, שמות הפסקאות והלוגיקה נשארו קריאים. לכן המשמעות העסקית נגזרת מן המקורות המלווים וממעקב אחר השימוש בשדות.</p>
+</blockquote>
+<h2 id="2-התוכנית-בקצרה"><a class="h-anchor" href="#2-התוכנית-בקצרה">#</a>2. התוכנית בקצרה</h2>
+<table>
+<thead>
+<tr>
+<th>מאפיין</th>
+<th>ערך</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>PROGRAM-ID</code></td>
+<td><code>SHSHAZ22</code></td>
+</tr>
+<tr>
+<td>מטרה</td>
+<td>חישוב שומת מס ליחיד לשנת המס 2022</td>
+</tr>
+<tr>
+<td>סוג</td>
+<td>תת־תוכנית / טרנזקציה, לא Job עצמאי</td>
+</tr>
+<tr>
+<td>פלטפורמה</td>
+<td>IBM Mainframe תחת CICS</td>
+</tr>
+<tr>
+<td>מקור נתונים</td>
+<td>רשומת ADABAS</td>
+</tr>
+<tr>
+<td>ממשק</td>
+<td><code>DFHCOMMAREA</code> — רשומה נכנסת ורשומת שומה יוצאת</td>
+</tr>
+<tr>
+<td>שפה</td>
+<td>COBOL בפורמט קבוע</td>
+</tr>
+<tr>
+<td>גודל</td>
+<td>כ־17,850 שורות וכ־900 תוויות Paragraph (ראו תרשים הקריאות ברמה 3)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-מה-מחושב-בפועל"><a class="h-anchor" href="#3-מה-מחושב-בפועל">#</a>3. מה מחושב בפועל</h2>
+<p>הקלט הוא טופס 1301 ונספחיו כרשימות של זוגות <code>(קוד, ערך)</code>. הפלט כולל:</p>
+<ul>
+<li>המס הסופי לתשלום;</li>
+<li>ניכויים וזיכויים שאושרו;</li>
+<li>בסיס למקדמות;</li>
+<li>פירוט מלא של רכיבי השומה.</li>
+</ul>
+<p>שלב ראשון מתרגם את רשימת הקודים לשדות בעלי שם ומשייך כל סכום לבן הזוג המתאים. כל שלב לאחר מכן משתמש בשדות אלה.</p>
+<h2 id="4-מושג-מרכזי-סוג-החישוב"><a class="h-anchor" href="#4-מושג-מרכזי-סוג-החישוב">#</a>4. מושג מרכזי: סוג החישוב</h2>
+<p>השדה <code>HISHUV</code> קובע איזה מסלול יופעל:</p>
+<table>
+<thead>
+<tr>
+<th style="text-align:center">ערך</th>
+<th>תרחיש</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:center"><strong>1</strong></td>
+<td>יחיד / נפרד</td>
+<td>יחיד או זוג בחישוב נפרד</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>2</strong></td>
+<td>מאוחד מאולץ</td>
+<td>בני זוג שחייבים בחישוב מאוחד</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>3</strong></td>
+<td>תושב חוץ</td>
+<td>חישוב לנישום שאינו תושב ישראל</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>6</strong></td>
+<td>חברה משפחתית</td>
+<td>וריאציה על מסלול היחיד</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>7</strong></td>
+<td>מאוחד — מנהל חברה משפחתית</td>
+<td>וריאציה מאוחדת</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>8</strong></td>
+<td>תושב חוץ — מנהל חברה משפחתית</td>
+<td>וריאציה לתושב חוץ</td>
+</tr>
+<tr>
+<td style="text-align:center"><strong>9</strong></td>
+<td>לא בשימוש</td>
+<td>מומר ל־1 בכניסה</td>
+</tr>
+</tbody>
+</table>
+<h3 id="השוואה-בין-נפרד-למאוחד"><a class="h-anchor" href="#השוואה-בין-נפרד-למאוחד">#</a>השוואה בין נפרד למאוחד</h3>
+<p>במסלולים הרלוונטיים התוכנית:</p>
+<ol>
+<li>מחשבת תוצאה נפרדת לכל אחד מבני הזוג ושומרת אותה.</li>
+<li>מחשבת תוצאה מאוחדת.</li>
+<li>משווה ובוחרת את התוצאה המיטיבה; במקרה של שוויון — החישוב הנפרד נשמר.</li>
+</ol>
+<p>המתג <code>SW-NIFRAD</code> מציין את הקשר החישוב:</p>
+<ul>
+<li><code>0</code> — בן זוג רשום / הקשר מאוחד;</li>
+<li><code>1</code> — חישוב נפרד לבן הזוג הרשום;</li>
+<li><code>2</code> — חישוב נפרד לבן/בת הזוג האחר/ת.</li>
+</ul>
+<h2 id="5-זרימת-העיבוד-מקצה-לקצה"><a class="h-anchor" href="#5-זרימת-העיבוד-מקצה-לקצה">#</a>5. זרימת העיבוד מקצה לקצה</h2>
+<ol>
+<li><strong>אתחול וטעינה</strong> — איפוס דגלים, טעינת שדות, נספח חו״ל ונתוני גיל/פרישה.</li>
+<li><strong>רווחי הון</strong> — קליטת נספחים, סיכום, קיזוז הפסדים ופריסה.</li>
+<li><strong>הכנות לחישוב</strong> — הפחתות, קיבוץ הכנסות ושיוך לבני הזוג.</li>
+<li><strong>בחירת מנוע</strong> — יחיד, נפרד, מאוחד או תושב חוץ.</li>
+<li><strong>רצף פנימי משותף</strong> — ניכויים, מיסוי הכנסות, רווחי הון, זיכויים, הנחות, קנסות, מס יסף, זיכוי מס זר ובסיס מקדמות.</li>
+<li><strong>השוואה ובחירה</strong> — בחירת התוצאה המיטיבה בין נפרד למאוחד.</li>
+<li><strong>סיום ופלט</strong> — מס סופי, נקודות זיכוי, בסיס מקדמות וכתיבת התוצאות לרשומה.</li>
+</ol>
+<h2 id="6-מפת-אזורים-מרכזיים"><a class="h-anchor" href="#6-מפת-אזורים-מרכזיים">#</a>6. מפת אזורים מרכזיים</h2>
+<table>
+<thead>
+<tr>
+<th>אזור</th>
+<th>Paragraph פותח</th>
+<th style="text-align:center">שורות</th>
+<th>תפקיד</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>כניסה לתוכנית</td>
+<td><code>INITIALIZE</code></td>
+<td style="text-align:center">2580–2811</td>
+<td>אתחול וקליטת נתונים</td>
+</tr>
+<tr>
+<td>טעינת שדות</td>
+<td><code>R107</code></td>
+<td style="text-align:center">2812–…</td>
+<td>טעינת טופס 1301</td>
+</tr>
+<tr>
+<td>טעינת חו״ל</td>
+<td><code>C401</code></td>
+<td style="text-align:center">3930–…</td>
+<td>טעינת נספח חו״ל</td>
+</tr>
+<tr>
+<td>סוף טעינה</td>
+<td><code>SOF-TEINA</code></td>
+<td style="text-align:center">4131–4154</td>
+<td>השלמות גיל ופרישה</td>
+</tr>
+<tr>
+<td>קליטת רווח הון</td>
+<td><code>KLITAT-REVAHON</code></td>
+<td style="text-align:center">4290–4318</td>
+<td>בניית נתוני רווח הון</td>
+</tr>
+<tr>
+<td>קיזוז הפסדים</td>
+<td><code>KIZUZ-HEFSEDIM-HON</code></td>
+<td style="text-align:center">4365–4373</td>
+<td>טיפול בקיזוזים</td>
+</tr>
+<tr>
+<td>פריסה</td>
+<td><code>BDIKAT-PRISA</code></td>
+<td style="text-align:center">4406–4420</td>
+<td>בדיקת פריסה</td>
+</tr>
+<tr>
+<td>מנוע יחיד</td>
+<td><code>HISHYAHID-SHAHAR</code></td>
+<td style="text-align:center">4718–4730</td>
+<td>חישוב ליחיד</td>
+</tr>
+<tr>
+<td>מנוע נפרד</td>
+<td><code>HISHNIF-SHAHAR</code></td>
+<td style="text-align:center">7006–7011</td>
+<td>חישוב נפרד</td>
+</tr>
+<tr>
+<td>מנוע מאוחד</td>
+<td><code>HISHMESH-SHAHAR</code></td>
+<td style="text-align:center">9660–9682</td>
+<td>חישוב מאוחד</td>
+</tr>
+<tr>
+<td>תושב חוץ</td>
+<td><code>HUZHISH</code></td>
+<td style="text-align:center">11614–11648</td>
+<td>חישוב תושב חוץ</td>
+</tr>
+<tr>
+<td>הכנות</td>
+<td><code>HACHANOT-HISHUV</code></td>
+<td style="text-align:center">14043–…</td>
+<td>הכנות לפני החישוב</td>
+</tr>
+<tr>
+<td>קישור שומה</td>
+<td><code>LINK-SHNSHUMA</code></td>
+<td style="text-align:center">17722–17763</td>
+<td>סיום ונקודות זיכוי</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-שגרות-רוחב-חשובות"><a class="h-anchor" href="#7-שגרות-רוחב-חשובות">#</a>7. שגרות רוחב חשובות</h2>
+<table>
+<thead>
+<tr>
+<th>שגרה</th>
+<th>תפקיד</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HACH-LHD</code></td>
+<td>מוסיפה זוג <code>(קוד סיבה, ערך)</code> לטבלת פירוט השומה</td>
+</tr>
+<tr>
+<td><code>HACH-LHD-CHUL</code></td>
+<td>גרסה מקבילה לפירוט הכנסות חו״ל</td>
+</tr>
+<tr>
+<td><code>MASROUT</code></td>
+<td>חישוב מס לפי מדרגות</td>
+</tr>
+<tr>
+<td><code>MISUI-HON</code></td>
+<td>חישוב מס על רווחי הון</td>
+</tr>
+<tr>
+<td><code>BHORADAT-NIK</code></td>
+<td>הפחתת ניכויים מהכנסות מסוימות</td>
+</tr>
+<tr>
+<td><code>HAN-GIL60</code></td>
+<td>הטבה הקשורה לגיל 60</td>
+</tr>
+</tbody>
+</table>
+<h2 id="8-ניכויים-וזיכויים"><a class="h-anchor" href="#8-ניכויים-וזיכויים">#</a>8. ניכויים וזיכויים</h2>
+<p>הניכויים מופעלים בסדר קבוע: גמל, ביטוח לאומי, נפט, סרטים, מו״פ ו״מטרה״. לאחר חישוב המס מופעל קטלוג זיכויים הכולל ילדים, הורה יחיד, חצי נקודה לאישה, תושב, עולה, תושב חוזר, ילד נטול יכולת, חייל משוחרר, תואר, משמרות, תרומות ועוד.</p>
+<p>לאחר מכן מחושבים הנחות, הטבת גיל 60, קנסות, מס יסף, הגבלת זיכויים, זיכוי מס זר ובסיס המקדמות.</p>
+<h2 id="9-מבני-נתונים-מרכזיים"><a class="h-anchor" href="#9-מבני-נתונים-מרכזיים">#</a>9. מבני נתונים מרכזיים</h2>
+<table>
+<thead>
+<tr>
+<th>מבנה</th>
+<th>שימוש</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DFHCOMMAREA → KOV-ADABAS</code></td>
+<td>רשומת הקלט והפלט</td>
+</tr>
+<tr>
+<td><code>TABMAS22</code></td>
+<td>מדרגות המס לשנת 2022</td>
+</tr>
+<tr>
+<td><code>TABNIK22</code></td>
+<td>טבלת ערכי נקודות זיכוי</td>
+</tr>
+<tr>
+<td><code>TAVLAT-MAS-PRISA</code></td>
+<td>טבלאות מס לפריסה</td>
+</tr>
+<tr>
+<td><code>FLAGS...</code></td>
+<td>אזורי דגלים ומצב</td>
+</tr>
+<tr>
+<td><code>KHD / SHD</code></td>
+<td>פירוט השומה לפי קוד וסכום</td>
+</tr>
+<tr>
+<td><code>SIMUN-RH-TAV</code></td>
+<td>שיוך רווח הון לבן זוג / הקשר משותף</td>
+</tr>
+</tbody>
+</table>
+<h2 id="10-סדר-קריאה-מומלץ"><a class="h-anchor" href="#10-סדר-קריאה-מומלץ">#</a>10. סדר קריאה מומלץ</h2>
+<ol>
+<li>טעינת נתונים.</li>
+<li>רווחי הון.</li>
+<li>הכנות לחישוב.</li>
+<li>מנוע היחיד.</li>
+<li>מנועי נפרד ומאוחד.</li>
+<li>תושב חוץ.</li>
+<li>סיום וספריית השגרות המשותפות.</li>
+</ol>
+<nav class="pager"><a href="start-here.html">→ מדריך התחלה</a><a href="cobol-primer.html">COBOL למפתח/ת המודרני/ת ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

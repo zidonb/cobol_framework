@@ -1,0 +1,268 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>הכנות לחישוב · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link active" href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#רמה-2-חלק-3">רמה 2, חלק 3</a></li><li class="h2"><a href="#הסיפור-של-השלב">הסיפור של השלב</a></li><li class="h3"><a href="#ראשית--ריכוז-רווחי-ההון-לפי-אדם">ראשית — ריכוז רווחי ההון לפי אדם</a></li><li class="h3"><a href="#שנית--הפחתת-ניכויים-שחלים-לפני-חישוב-המס">שנית — הפחתת ניכויים שחלים לפני חישוב המס</a></li><li class="h3"><a href="#שלישית--הפרדה-בין-יגיעה-אישית-לרכוש">שלישית — הפרדה בין יגיעה אישית לרכוש</a></li><li class="h2"><a href="#1-ריכוז-רווחי-ההון--SIKUMHACH-SHAHAR--RIKUZREVAHON">1. ריכוז רווחי ההון — SIKUMHACH-SHAHAR → RIKUZREVAHON</a></li><li class="h2"><a href="#2-HACHANOT-HISHUV--מנהלת-שלב-ההכנה">2. HACHANOT-HISHUV — מנהלת שלב ההכנה</a></li><li class="h2"><a href="#3-ניכוי-ביטוח-אובדן-כושר-עבודה--HISH-OVDAN-KOSHER">3. ניכוי ביטוח אובדן כושר עבודה — HISH-OVDAN-KOSHER</a></li><li class="h3"><a href="#המשמעות-המיסויית">המשמעות המיסויית</a></li><li class="h2"><a href="#4-ניכוי-קרן-השתלמות--HISH-KERENH">4. ניכוי קרן השתלמות — HISH-KERENH</a></li><li class="h2"><a href="#5-ריכוז-הכנסות-והפרדת-יגיעה-אישית-מרכוש--HEM-HACHANOT">5. ריכוז הכנסות והפרדת יגיעה אישית מרכוש — HEM-HACHANOT</a></li><li class="h3"><a href="#51-הכנסה-מיגיעה-אישית-של-בן-הזוג-הרשום">5.1 הכנסה מיגיעה אישית של בן הזוג הרשום</a></li><li class="h3"><a href="#52-הכנסה-מרכוש-של-בן-הזוג-הרשום">5.2 הכנסה מרכוש של בן הזוג הרשום</a></li><li class="h3"><a href="#מדוע-ההפרדה-קריטית">מדוע ההפרדה קריטית</a></li><li class="h2"><a href="#6-בחירת-מסלול-ההכנה">6. בחירת מסלול ההכנה</a></li><li class="h3"><a href="#קיצור-דרך-חשוב">קיצור דרך חשוב</a></li><li class="h2"><a href="#מצב-התהליך-בסיום-השלב">מצב התהליך בסיום השלב</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>רמה 2 · חלק 3</span></div><h1>SHSHAZ22 — הכנות לחישוב</h1><h2>רמה 2 · חלק 3</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 23-preparation.md</span></div></header><article class="article"><h1>SHSHAZ22 — הכנות לחישוב</h1>
+<h2 id="רמה-2-חלק-3"><a class="h-anchor" href="#רמה-2-חלק-3">#</a>רמה 2, חלק 3</h2>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+שני אזורים שרצים ברצף לפי סדר הביצוע, אף שהם נמצאים במקומות רחוקים זה מזה בקובץ:</p>
+<ul>
+<li><strong>ריכוז רווחי הון</strong> — <code>SIKUMHACH-SHAHAR</code> בשורה 4494 → <code>RIKUZREVAHON</code> בשורה 4511 → <code>EZ-RIKUZHON</code> בשורה 4557, בשורות הפיזיות <strong>4494–4691</strong>.</li>
+<li><strong>הכנת הכנסות</strong> — <code>HACHANOT-HISHUV</code> בשורות הפיזיות <strong>14043–14800</strong>, המופעלת באמצעות <code>PERFORM</code> משורה <strong>4558</strong>. בתוכה נמצאות <code>HISH-OVDAN-KOSHER</code> בשורה 14045, <code>HISH-KERENH</code> בשורה 14476 ו־<code>HEM-HACHANOT</code> בשורה 14670.</li>
+</ul>
+<p><strong>מסמכים נלווים:</strong> משמעויות השדות וקודי התיבות נמצאים ב<a class="xref" href="appendix-field-codes.html">נספח א׳</a>; סלי רווח ההון מגיעים מחלק 2; מוסכמת בני הזוג <code>B…</code> / <code>I…</code> מוסברת בחלק 1, סעיף 4.</p>
+</blockquote>
+<hr/>
+<h2 id="הסיפור-של-השלב"><a class="h-anchor" href="#הסיפור-של-השלב">#</a>הסיפור של השלב</h2>
+<p>בשלב זה התוכנית כבר <strong>קראה את הדוח</strong> בחלק 1 ו־<strong>תמחרה את רווחי ההון</strong> בחלק 2. למרות זאת, עדיין אי־אפשר להפעיל את מנועי המס, משום שההכנסה טרם אורגנה בצורה שהם יכולים להשתמש בה.</p>
+<p>לפני תחילת החישוב מתבצעות שלוש פעולות מרכזיות.</p>
+<h3 id="ראשית--ריכוז-רווחי-ההון-לפי-אדם"><a class="h-anchor" href="#ראשית--ריכוז-רווחי-ההון-לפי-אדם">#</a>ראשית — ריכוז רווחי ההון לפי אדם</h3>
+<p>בחלק 2 הטיפול נעשה נספח אחר נספח. מנועי החישוב עובדים לפי בן זוג ולפי שיעור מס. הם צריכים לדעת, לדוגמה, מהו סך רווח ההון במסלול 25% של בן הזוג הרשום, ולא לקבל רשימה של טפסים נפרדים.</p>
+<p>לכן התוכנית מרכזת את כל הנספחים לסכומים מצטברים לפי:</p>
+<ul>
+<li>בן הזוג הרשום;</li>
+<li>בן הזוג האחר;</li>
+<li>הכנסה משותפת;</li>
+<li>סוג הרווח ושיעור המס.</li>
+</ul>
+<h3 id="שנית--הפחתת-ניכויים-שחלים-לפני-חישוב-המס"><a class="h-anchor" href="#שנית--הפחתת-ניכויים-שחלים-לפני-חישוב-המס">#</a>שנית — הפחתת ניכויים שחלים לפני חישוב המס</h3>
+<p>יש הטבות שמפחיתות את <strong>ההכנסה עצמה</strong> לפני שמחילים עליה מדרגות מס. בשלב זה מטופלים שני ניכויים:</p>
+<ul>
+<li>ביטוח אובדן כושר עבודה לעצמאי;</li>
+<li>קרן השתלמות לעצמאי.</li>
+</ul>
+<p>המשמעות היא שמנוע המס מקבל כבר הכנסה מופחתת.</p>
+<h3 id="שלישית--הפרדה-בין-יגיעה-אישית-לרכוש"><a class="h-anchor" href="#שלישית--הפרדה-בין-יגיעה-אישית-לרכוש">#</a>שלישית — הפרדה בין יגיעה אישית לרכוש</h3>
+<p>דיני המס מבחינים בין:</p>
+<ul>
+<li><strong>הכנסה מיגיעה אישית</strong> — שכר, עסק, קצבה שמקורה בעבודה והכנסות דומות;</li>
+<li><strong>הכנסה מרכוש או הכנסה פסיבית</strong> — שכירות, ריבית, דיבידנד, רוב רווחי ההון ועוד.</li>
+</ul>
+<p>ההפרדה חשובה משום שהכנסה מיגיעה אישית עשויה לזכות בנקודות זיכוי, בשיעורי קצבה מופחתים ובהטבת גיל 60. הכנסה פסיבית אינה מקבלת בהכרח את אותן הטבות, ובחישוב מאוחד הכנסה פסיבית של בן הזוג האחר עשויה להיות מיוחסת לבן הזוג הרשום.</p>
+<p>לכן התוכנית מחשבת לכל בן זוג שני סכומים נפרדים:</p>
+<ol>
+<li>סך ההכנסה מיגיעה אישית;</li>
+<li>סך ההכנסה מרכוש.</li>
+</ol>
+<p>בסיום השלב כל הכנסה כבר הופחתה, סווגה וסוכמה, והתוכנית יודעת איזה מסלול חישוב עומד לרוץ: יחיד, מאוחד או נפרד.</p>
+<blockquote>
+<p><strong>הערה על סדר פיזי לעומת סדר ביצוע:</strong> <code>HACHANOT-HISHUV</code> נמצאת בשורה 14043, אחרי מנועי החישוב בקובץ, אך רצה לפניהם משום שהיא מופעלת באמצעות <code>PERFORM HACHANOT-HISHUV</code> בשורה 4558. בקובצי COBOL גדולים יש לעקוב אחר קריאות <code>PERFORM</code>, ולא להסיק את הזרימה רק מן המיקום הפיזי.</p>
+</blockquote>
+<hr/>
+<h2 id="1-ריכוז-רווחי-ההון--SIKUMHACH-SHAHAR--RIKUZREVAHON"><a class="h-anchor" href="#1-ריכוז-רווחי-ההון--SIKUMHACH-SHAHAR--RIKUZREVAHON">#</a>1. ריכוז רווחי ההון — <code>SIKUMHACH-SHAHAR</code> → <code>RIKUZREVAHON</code></h2>
+<p>זהו השלב הראשון לאחר תמחור רווחי ההון.</p>
+<p><code>RIKUZREVAHON</code> מתחילה באיפוס קבוצה גדולה של צוברים, המחולקים לפי בן זוג ולפי שיעור מס:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4511</div><pre><code class="language-cobol">4512  MOVE 0 TO
+          SACH-REALI-RASHUM
+          SACH-REALI-BENZUG
+          SACH-REALI-MESHUT
+
+4519      SACH-25-REALI-RASHUM
+          SACH-25-REALI-BZ
+          SACH-25-REALI-MESHUT
+
+4521      SACH-20-REALI-...
+          SACH-15-REALI-...-ERC
+          SACH-35-REALI-...-ERC
+
+4547      SACH-30-REALI-...
+          SACH-SHINUY-REALI-...
+</code></pre></figure>
+<p>לאחר מכן מופעלת <code>SIKUM-REVAHON</code> פעם אחת לכל נספח:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 13476</div><pre><code class="language-cobol">4555  PERFORM SIKUM-REVAHON
+          THRU EX-SIKUM-REVAHON
+          VARYING I FROM 1 BY 1
+          UNTIL I &gt; BNISPACHIM
+</code></pre></figure>
+<p>השגרה מעבירה את הרווח הנקי של כל נספח לצובר הנכון לפי:</p>
+<ul>
+<li>סימון הבעלות <code>SIMUN-RH-TAV</code>;</li>
+<li>סוג הרווח;</li>
+<li>מסלול שיעור המס.</li>
+</ul>
+<p>לדוגמה, השדה:</p>
+<pre><code class="language-text">SACH-25-REALI-RASHUM
+</code></pre>
+<p>פירושו: סך הרווחים הריאליים במסלול 25% השייכים לבן הזוג הרשום.</p>
+<p>לאחר סיום הלולאה, עולם הנספחים הנפרדים של <a class="xref" href="capital-gains.html">חלק 2</a> הופך למערכת סכומים מרוכזת לפי בן זוג, שאותה מנועי החישוב יכולים לצרוך ישירות.</p>
+<hr/>
+<h2 id="2-HACHANOT-HISHUV--מנהלת-שלב-ההכנה"><a class="h-anchor" href="#2-HACHANOT-HISHUV--מנהלת-שלב-ההכנה">#</a>2. <code>HACHANOT-HISHUV</code> — מנהלת שלב ההכנה</h2>
+<p>לאחר ריכוז רווחי ההון, <code>EZ-RIKUZHON</code> מפעילה את מנהלת ההכנה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4557</div><pre><code class="language-cobol">4558  PERFORM HACHANOT-HISHUV
+          THRU EX-HACHANOT-HISHUV
+
+4559  MOVE EZ-HISHUV TO HISHUV
+
+4560  MOVE 0 TO SW-NIFRAD
+</code></pre></figure>
+<p>שלוש הפעולות מתבצעות לפי הסדר:</p>
+<ol>
+<li>ניכוי אובדן כושר עבודה — <code>HISH-OVDAN-KOSHER</code>;</li>
+<li>ניכוי קרן השתלמות — <code>HISH-KERENH</code>;</li>
+<li>ריכוז הכנסות ובחירת מסלול — <code>HEM-HACHANOT</code>.</li>
+</ol>
+<hr/>
+<h2 id="3-ניכוי-ביטוח-אובדן-כושר-עבודה--HISH-OVDAN-KOSHER"><a class="h-anchor" href="#3-ניכוי-ביטוח-אובדן-כושר-עבודה--HISH-OVDAN-KOSHER">#</a>3. ניכוי ביטוח אובדן כושר עבודה — <code>HISH-OVDAN-KOSHER</code></h2>
+<p>עצמאי ששילם עבור ביטוח אובדן כושר עבודה עשוי להיות זכאי לניכוי הפרמיה, אך הניכוי מוגבל:</p>
+<ul>
+<li>עד <strong>3.5% מההכנסה המבוטחת</strong>;</li>
+<li>ועד תקרה כוללת.</li>
+</ul>
+<p>השגרה מגבילה תחילה את הפרמיה לתקרה:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 14045</div><pre><code class="language-cobol">14050  IF BKOSHER &gt; TIKOVDANKOSHER
+          MOVE TIKOVDANKOSHER TO BKOSHER
+</code></pre></figure>
+<p>לאחר מכן היא שומרת את יתרת ההטבה שעדיין ניתן לנצל:</p>
+<pre><code class="language-cobol">14053  MOVE BKOSHER TO YITRAT-KOSHER
+</code></pre>
+<p>עבור הכנסה מעסק, לדוגמה תיבה 150:</p>
+<pre><code class="language-cobol">14054  IF BESEK150 &gt; 0
+          AND BKOSHER &gt; 0
+
+14055     COMPUTE KOSHER-HAF150 ROUNDED =
+              BESEK150 * 0.035
+</code></pre>
+<p>הניכוי לעולם אינו יכול להיות גבוה מן היתרה שנותרה:</p>
+<pre><code class="language-cobol">IF KOSHER-HAF150 &gt; BKOSHER
+    MOVE BKOSHER TO KOSHER-HAF150
+</code></pre>
+<p>לאחר מכן מפחיתים אותו מן ההכנסה הספציפית ומסך ההכנסה הניתנת לחישוב:</p>
+<pre><code class="language-cobol">14063  COMPUTE BESEK150 =
+            BESEK150 - KOSHER-HAF150
+
+14064  COMPUTE BHACHKAVIL =
+            BHACHKAVIL - KOSHER-HAF150
+
+14065  COMPUTE YITRAT-KOSHER =
+            YITRAT-KOSHER - KOSHER-HAF150
+</code></pre>
+<p><code>YITRAT-KOSHER</code> מייצגת את יתרת הניכוי שטרם נוצלה. אותו מבנה חוזר עבור מקורות הכנסה נוספים של עצמאי, ובהם מענקי קורונה, תקבולים מביטוח לאומי, דמי בידוד והכנסה חקלאית.</p>
+<h3 id="המשמעות-המיסויית"><a class="h-anchor" href="#המשמעות-המיסויית">#</a>המשמעות המיסויית</h3>
+<p>הטבת אובדן כושר עבודה אינה זיכוי שמופחת מן המס בסוף. היא מפחיתה את ההכנסה לפני שהמדרגות רואות אותה. פיזור ההטבה בין מקורות ההכנסה שומר על התקרה הכוללת, במקום להעניק תקרה נפרדת לכל שורה.</p>
+<p>הערכים המקוריים נשמרים בפירוט השומה כדי להציג מה הוצהר לפני ההפחתה.</p>
+<hr/>
+<h2 id="4-ניכוי-קרן-השתלמות--HISH-KERENH"><a class="h-anchor" href="#4-ניכוי-קרן-השתלמות--HISH-KERENH">#</a>4. ניכוי קרן השתלמות — <code>HISH-KERENH</code></h2>
+<p>זהו ניכוי מקביל עבור הפקדות עצמאי לקרן השתלמות. הוא מופעל רק כאשר קיימים גם מקור הכנסה עצמאית וגם הפקדה בשדה <code>BHOZ-KERENH</code>.</p>
+<p>כאשר אין כלל הכנסה מעסק או מעבודה עצמאית:</p>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 14476</div><pre><code class="language-cobol">14478  IF BESEK150 = 0
+          AND SADE250 = 0
+          AND BCOR-ATZMAI = 0
+          ...
+          MOVE 0 TO BHOZ-KERENH
+</code></pre></figure>
+<p>כאשר קיימת הכנסה והפקדה, התוכנית מעבירה את רכיבי ההכנסה לשדות עזר:</p>
+<pre><code class="language-cobol">14484  MOVE BESEK150 TO EZ-ESEK
+          ...
+</code></pre>
+<p>ואת סכום ההפקדה:</p>
+<pre><code class="language-cobol">14489  MOVE BHOZ-KERENH TO EZ-HAFKADA
+</code></pre>
+<p>אם קיימת גם קרן השתלמות דרך מעסיק, מתבצע תיאום מול התקרה המתאימה:</p>
+<pre><code class="language-cobol">14490  IF EZ-AVODA218 &gt; 0
+          ...
+          MOVE TIKRA-218-219
+            TO EZ-AV-KOV-KERENH
+</code></pre>
+<p>לבסוף מופעלת שגרת החישוב של הניכוי המותר:</p>
+<pre><code class="language-cobol">14505  PERFORM HAF-KEREN-HISH
+          THRU EX-HAF-KH
+</code></pre>
+<p>גובה הניכוי תלוי בהכנסה מעבודה עצמאית, בסכום ההפקדה ובכיסוי שקיים דרך מעסיק. גם כאן הניכוי מפחית את ההכנסה לפני חישוב המס, והנתון המקורי נשמר בפירוט השומה.</p>
+<hr/>
+<h2 id="5-ריכוז-הכנסות-והפרדת-יגיעה-אישית-מרכוש--HEM-HACHANOT"><a class="h-anchor" href="#5-ריכוז-הכנסות-והפרדת-יגיעה-אישית-מרכוש--HEM-HACHANOT">#</a>5. ריכוז הכנסות והפרדת יגיעה אישית מרכוש — <code>HEM-HACHANOT</code></h2>
+<p>זהו לב שלב ההכנה. השגרה מחשבת לכל בן זוג שני סכומים: הכנסה מיגיעה אישית והכנסה מרכוש.</p>
+<h3 id="51-הכנסה-מיגיעה-אישית-של-בן-הזוג-הרשום"><a class="h-anchor" href="#51-הכנסה-מיגיעה-אישית-של-בן-הזוג-הרשום">#</a>5.1 הכנסה מיגיעה אישית של בן הזוג הרשום</h3>
+
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 14670</div><pre><code class="language-cobol">14763  COMPUTE SIKUM-HACHISHI-RASHUM =
+14764      BMISHMAROT
+         + BHACHAVODA
+         + BHACHKAVIL
+         + BHACHLONIHEL
+14765      + BHACHLOKAVIL
+         + BHACHLONIHELB
+         + BHACHMEHKAR
+14766      + BHACHAKLAY-149
+</code></pre></figure>
+<p>הסכום כולל, בין היתר:</p>
+<ul>
+<li>עבודה במשמרות;</li>
+<li>שכר עבודה;</li>
+<li>הכנסה מעסק;</li>
+<li>הכנסה מניהול עצמי;</li>
+<li>הכנסה ממחקר;</li>
+<li>הכנסה חקלאית.</li>
+</ul>
+<h3 id="52-הכנסה-מרכוש-של-בן-הזוג-הרשום"><a class="h-anchor" href="#52-הכנסה-מרכוש-של-בן-הזוג-הרשום">#</a>5.2 הכנסה מרכוש של בן הזוג הרשום</h3>
+<pre><code class="language-cobol">14702  COMPUTE SIKUM-RECHUSH-RASHUM =
+14703      HACBAIT-201
+         + HACBAIT-202
+         + HACRIB-203
+         + ...
+         + HACDIV-211
+14714      + SACH-REALI-RASHUM
+         + SACH-25-REALI-RASHUM
+         + ...
+</code></pre>
+<p>הסכום כולל הכנסה מבית או שכירות, ריבית, דיבידנדים, רווחי הון שרוכזו בסעיף 1 ורכיבי הכנסה פסיבית נוספים.</p>
+<p>אותו זוג חישובים מתבצע גם עבור בן הזוג האחר ועבור ההכנסות המשותפות.</p>
+<h3 id="מדוע-ההפרדה-קריטית"><a class="h-anchor" href="#מדוע-ההפרדה-קריטית">#</a>מדוע ההפרדה קריטית</h3>
+<p>הכנסה מיגיעה אישית עשויה:</p>
+<ul>
+<li>לזכות בנקודות זיכוי;</li>
+<li>ליהנות משיעורי קצבה מופחתים;</li>
+<li>ליהנות מהטבת גיל 60;</li>
+<li>להיכלל בתקרות זיכוי מיוחדות.</li>
+</ul>
+<p>הכנסה מרכוש אינה מקבלת בהכרח את אותן הטבות. בחישוב מאוחד, ההכנסה הפסיבית של בן הזוג האחר עשויה לעבור אל חישוב בן הזוג הרשום. כמעט כל מנוע מס בהמשך נשען על שני הסכומים האלה.</p>
+<hr/>
+<h2 id="6-בחירת-מסלול-ההכנה"><a class="h-anchor" href="#6-בחירת-מסלול-ההכנה">#</a>6. בחירת מסלול ההכנה</h2>
+<p>לאחר ריכוז ההכנסות, השגרה בוחרת את מסלול ההכנה המתאים:</p>
+<pre><code class="language-cobol">14773  IF
+          (EZ-HISHUV = 1 OR 6 OR 9
+           AND ITOTINCOME = 0)
+          OR
+          (EZ-HISHUV = 3 OR 8)
+
+14775      PERFORM HACHANOT-YAHID
+</code></pre>
+<p>המסלול היחיד מופעל כאשר סוג החישוב מתאים ליחיד, כאשר לבן הזוג האחר אין כלל הכנסה, או כאשר מדובר בתושב חוץ.</p>
+<p>כאשר החישוב מאוחד:</p>
+<pre><code class="language-cobol">14778  IF IN-HISHUV = 2 OR 7
+14779      PERFORM HACHANOT-MEUHAD
+</code></pre>
+<p>כאשר נדרשת גם השוואה לחישוב נפרד:</p>
+<pre><code class="language-cobol">14783  IF SW-NIFRAD = 1
+          ...
+          PERFORM HACHANOT-NIFRAD
+</code></pre>
+<p>ובשאר המצבים:</p>
+<pre><code class="language-cobol">14795  ELSE
+          PERFORM HACHANOT-NIFRAD
+</code></pre>
+<p>בסיום נשמרות הכנסות הרכוש בפירוט השומה:</p>
+<pre><code class="language-cobol">14799  PERFORM HACH-LHD-RECHUSH
+</code></pre>
+<h3 id="קיצור-דרך-חשוב"><a class="h-anchor" href="#קיצור-דרך-חשוב">#</a>קיצור דרך חשוב</h3>
+<p>כאשר לבן הזוג האחר אין כלל הכנסה — <code>ITOTINCOME = 0</code> — זוג נשוי מוכן לחישוב כיחיד באמצעות <code>HACHANOT-YAHID</code>, ללא צורך להפעיל את מנגנוני ההשוואה של חישוב נפרד ומאוחד.</p>
+<hr/>
+<h2 id="מצב-התהליך-בסיום-השלב"><a class="h-anchor" href="#מצב-התהליך-בסיום-השלב">#</a>מצב התהליך בסיום השלב</h2>
+<p>בסוף שלב ההכנות:</p>
+<ul>
+<li>רווחי ההון רוכזו לפי בן זוג ולפי שיעור מס;</li>
+<li>ניכוי אובדן כושר עבודה הופחת מההכנסה;</li>
+<li>ניכוי קרן השתלמות הופחת מההכנסה;</li>
+<li>לכל בן זוג חושבה הכנסה מיגיעה אישית;</li>
+<li>לכל בן זוג חושבה הכנסה מרכוש;</li>
+<li>נבחר מסלול ההכנה: יחיד, מאוחד או נפרד;</li>
+<li>נתוני הרכוש נשמרו בפירוט השומה.</li>
+</ul>
+<p>התוכנית מוכנה כעת להתחיל בחישוב המס עצמו.</p>
+<p>לאחר החזרה מ־<code>HACHANOT-HISHUV</code>, השליטה עוברת אל:</p>
+<pre><code class="language-text">HISHYAHID-SHAHAR
+</code></pre>
+<p>בשורה 4718 — מנוע החישוב ליחיד, שהוא המסלול המלא הפשוט ביותר והתבנית שעליה מבוססים יתר המנועים. זהו נושא <strong>רמה 2, <a class="xref" href="individual-engine.html">חלק 4</a></strong>.</p>
+<hr/>
+<p><em>סוף רמה 2, חלק 3.</em></p>
+<nav class="pager"><a href="capital-gains.html">→ רווחי הון</a><a href="individual-engine.html">מנוע החישוב ליחיד ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

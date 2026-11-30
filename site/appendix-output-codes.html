@@ -1,0 +1,1281 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>נספח ב׳ — מילון קודי פלט · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link active" href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#איך-נכתב-הפלט">איך נכתב הפלט</a></li><li class="h2"><a href="#קודי-הנמקה-מחושבים--SW-TAB--n">קודי הנמקה מחושבים ( SW-TAB + n )</a></li><li class="h2"><a href="#מפת-הד־קלט--NETUNEY-MAKOR-LHD">מפת הד־קלט ( NETUNEY-MAKOR-LHD )</a></li><li class="h2"><a href="#המילון-המלא--kodNNN">המילון המלא ( kodNNN )</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>נספח ב׳</span></div><h1>SHSHAZ22 — נספח ב׳ — מילון קודי פלט</h1><h2>נספח ב׳</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 91-appendix-output-codes.md</span></div></header><article class="article"><h1>SHSHAZ22 — נספח ב׳: מילון קודי פלט (<code>kodNNN</code>)</h1>
+<blockquote>
+<p><strong>📍 מיקום בקוד</strong>
+נספח זה מתעד את הצד ה<strong>כותב</strong> — קודי ההנמקה שהתוכנית רושמת ליומן הפלט <code>KHD</code>/<code>SHD</code>. הוא המשלים של <a class="xref" href="appendix-field-codes.html">נספח א׳</a> (צד הקלט). הכתיבה מתבצעת דרך <code>HACH-LHD</code> (שורה 4123), <code>NETUNEY-MAKOR-LHD</code> (שורה 13945), ופסקאות החישוב.</p>
+</blockquote>
+<h2 id="איך-נכתב-הפלט"><a class="h-anchor" href="#איך-נכתב-הפלט">#</a>איך נכתב הפלט</h2>
+<p>יומן השומה נבנה שורה־שורה: מונה <code>NIGHD</code> מתקדם, <code>KHD(NIGHD)</code> מקבל את <strong>קוד ההנמקה</strong> ו־<code>SHD(NIGHD)</code> את הסכום. קוד ההנמקה מגיע משלושה מקורות:</p>
+<ol>
+<li><strong>הד קלט ישיר</strong> — <code>HACH-LHD</code> רושם את <strong>קוד הקלט עצמו</strong> (<code>IN-NIG-COD</code>). כאן קוד הפלט = קוד הקלט.</li>
+<li><strong>הד מפורש</strong> — <code>NETUNEY-MAKOR-LHD</code> מהדהד שדות ניכוי/זיכוי <strong>תחת קוד פלט משלו</strong> (לרוב שונה מקוד הקלט — ראו הטבלה למטה).</li>
+<li><strong>קודי חישוב</strong> — תוצאות (הנחה, קנס, מס יסף, זיכויים) נרשמות תחת <code>SW-TAB + n</code>.</li>
+</ol>
+<blockquote>
+<p><strong>אזהרת שני מרחבי הקודים (כמו ב<a class="xref" href="appendix-field-codes.html">נספח א׳</a>):</strong> מספר קוד פלט אינו בהכרח נושא את משמעות אותו מספר בטופס 1301. למשל, התוכנית רושמת ריפוי (<code>BRIPUY</code>) תחת קוד פלט 32, בעוד שקוד 32 בטופס הוא נושא אחר. <strong>הסמכות למשמעות היא שדה המקור</strong>, לא מספר הקוד.</p>
+</blockquote>
+<h2 id="קודי-הנמקה-מחושבים--SW-TAB--n"><a class="h-anchor" href="#קודי-הנמקה-מחושבים--SW-TAB--n">#</a>קודי הנמקה מחושבים (<code>SW-TAB + n</code>)</h2>
+<p>קודים אלה נכתבים ל־<code>KHD</code> כתוצאות חישוב (לא הד של קלט). <code>SW-TAB</code> הוא בסיס (בד״כ 0).</p>
+<table>
+<thead>
+<tr>
+<th>קוד פלט</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>15</td>
+<td>הנחת יגיעה אישית</td>
+</tr>
+<tr>
+<td>16</td>
+<td>קנס אי־ניהול ספרים</td>
+</tr>
+<tr>
+<td>18</td>
+<td>גמל - בן זוג רשום</td>
+</tr>
+<tr>
+<td>19</td>
+<td>גמל - בן/בת זוג</td>
+</tr>
+<tr>
+<td>20</td>
+<td>—</td>
+</tr>
+<tr>
+<td>21</td>
+<td>—</td>
+</tr>
+<tr>
+<td>22</td>
+<td>—</td>
+</tr>
+<tr>
+<td>23</td>
+<td>מספר ילדים נטולי יכולת</td>
+</tr>
+<tr>
+<td>24</td>
+<td>מספר חודשי שירות מילואים</td>
+</tr>
+<tr>
+<td>25</td>
+<td>—</td>
+</tr>
+<tr>
+<td>26</td>
+<td>—</td>
+</tr>
+<tr>
+<td>27</td>
+<td>—</td>
+</tr>
+<tr>
+<td>28</td>
+<td>—</td>
+</tr>
+<tr>
+<td>29</td>
+<td>—</td>
+</tr>
+<tr>
+<td>50</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>51</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>52</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>53</td>
+<td>—</td>
+</tr>
+<tr>
+<td>54</td>
+<td>מספר טופסי רווח הון ושבח שצורפו</td>
+</tr>
+<tr>
+<td>55</td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>56</td>
+<td>סה"כ סכום המכירות</td>
+</tr>
+<tr>
+<td>57</td>
+<td>מס יסף (3%)</td>
+</tr>
+<tr>
+<td>58</td>
+<td>—</td>
+</tr>
+<tr>
+<td>59</td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>60</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>61</td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>62</td>
+<td>—</td>
+</tr>
+<tr>
+<td>63</td>
+<td>—</td>
+</tr>
+<tr>
+<td>64</td>
+<td>סה"כ הכנסות שהועברו מחברות משפחתיות לנישום</td>
+</tr>
+<tr>
+<td>65</td>
+<td>דמי מפתח</td>
+</tr>
+<tr>
+<td>66</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="מפת-הד־קלט--NETUNEY-MAKOR-LHD"><a class="h-anchor" href="#מפת-הד־קלט--NETUNEY-MAKOR-LHD">#</a>מפת הד־קלט (<code>NETUNEY-MAKOR-LHD</code>)</h2>
+<p>שדות קלט שהתוכנית מהדהדת לפלט <strong>תחת קוד פלט משלה</strong> (לרוב שונה מקוד הקלט). המשמעות נגזרת מ<strong>שדה המקור</strong> — הוא הסמכות, לא בהכרח כותרת אותו מספר במילון הכללי.</p>
+<table>
+<thead>
+<tr>
+<th>שדה מקור</th>
+<th>קוד פלט</th>
+<th>משמעות (לפי שדה המקור)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>BZIKSP</code></td>
+<td>838</td>
+<td>זיכוי מיוחד</td>
+</tr>
+<tr>
+<td><code>BGEMEL</code></td>
+<td>31</td>
+<td>הפקדה לקופת גמל/קצבה</td>
+</tr>
+<tr>
+<td><code>BZIKA</code></td>
+<td>35</td>
+<td>זיכוי (רשום)</td>
+</tr>
+<tr>
+<td><code>BLEUMI</code></td>
+<td>30</td>
+<td>דמי ביטוח לאומי</td>
+</tr>
+<tr>
+<td><code>BZIKB</code></td>
+<td>36</td>
+<td>ביטוח חיים</td>
+</tr>
+<tr>
+<td><code>FBPENSIA</code></td>
+<td>45</td>
+<td>קצבה כעמית שכיר</td>
+</tr>
+<tr>
+<td><code>BZIKSP</code></td>
+<td>38</td>
+<td>זיכוי מיוחד</td>
+</tr>
+<tr>
+<td><code>BRIPUY</code></td>
+<td>32</td>
+<td>ריפוי/החזקת קרוב</td>
+</tr>
+<tr>
+<td><code>IRIPUY</code></td>
+<td>232</td>
+<td>ריפוי/החזקת קרוב (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IGEMEL</code></td>
+<td>84</td>
+<td>הפקדה לקופת גמל/קצבה (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IZIKA</code></td>
+<td>80</td>
+<td>זיכוי (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>ILEUMI</code></td>
+<td>89</td>
+<td>דמי ביטוח לאומי (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IZIKB</code></td>
+<td>81</td>
+<td>ביטוח חיים (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>FIPENSIA</code></td>
+<td>86</td>
+<td>קצבה כעמית שכיר (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IZIKSP</code></td>
+<td>82</td>
+<td>זיכוי מיוחד (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>BHACHLOKAVIL</code></td>
+<td>151</td>
+<td>הכנסה לא־קבילה (רשום)</td>
+</tr>
+<tr>
+<td><code>BHACHLONIHEL</code></td>
+<td>152</td>
+<td>הכנסה מספרים לא־קבילים</td>
+</tr>
+<tr>
+<td><code>BHACHLONIHELB</code></td>
+<td>162</td>
+<td>הכנסה ללא ניהול ספרים</td>
+</tr>
+<tr>
+<td><code>IHACHLOKAVIL</code></td>
+<td>171</td>
+<td>הכנסה לא־קבילה (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IHACHLONIHEL</code></td>
+<td>175</td>
+<td>הכנסה מספרים לא־קבילים (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>IHACHLONIHELB</code></td>
+<td>178</td>
+<td>הכנסה ללא ניהול ספרים (בן/בת זוג)</td>
+</tr>
+<tr>
+<td><code>BMAFT</code></td>
+<td>65</td>
+<td>מפעל מאושר/מוטב</td>
+</tr>
+<tr>
+<td><code>BDIVIDEND</code></td>
+<td>60</td>
+<td>דיבידנד</td>
+</tr>
+<tr>
+<td><code>BHACHMUGBAL</code></td>
+<td>53</td>
+<td>הכנסה מוגבלת</td>
+</tr>
+<tr>
+<td><code>BPATENT</code></td>
+<td>61</td>
+<td>פטנט/הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td><code>BPTORMK</code></td>
+<td>57</td>
+<td>פטור/מקדמה</td>
+</tr>
+</tbody>
+</table>
+<h2 id="המילון-המלא--kodNNN"><a class="h-anchor" href="#המילון-המלא--kodNNN">#</a>המילון המלא (<code>kodNNN</code>)</h2>
+<p>כל קודי הפלט שבמילון הרשמי (<code>1301_codes.xlsx</code>), עם משמעותם. שמשו כעיון: חפשו מספר קוד כדי לפענח שורת פלט בשומה.</p>
+<table>
+<thead>
+<tr>
+<th>kod</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>005</td>
+<td>מימון מחקר מדעי</td>
+</tr>
+<tr>
+<td>006</td>
+<td>מימון מחקר מדעי</td>
+</tr>
+<tr>
+<td>009</td>
+<td>יתרת שנים לפריסה</td>
+</tr>
+<tr>
+<td>011</td>
+<td>השתתפות זמנית</td>
+</tr>
+<tr>
+<td>012</td>
+<td>השתתפות זמנית</td>
+</tr>
+<tr>
+<td>014</td>
+<td>הכנסות משכר ו/או מקצבה</td>
+</tr>
+<tr>
+<td>015</td>
+<td>הכנסה שלא מיגיעה אישית</td>
+</tr>
+<tr>
+<td>016</td>
+<td>סך ההשקעות בחברות מו"פ לאחר חישוב התקרה</td>
+</tr>
+<tr>
+<td>017</td>
+<td>סך ההשקעות בחברות מו"פ לאחר חישוב התקרה</td>
+</tr>
+<tr>
+<td>018</td>
+<td>גמל - בן זוג רשום</td>
+</tr>
+<tr>
+<td>019</td>
+<td>גמל - בן/בת זוג</td>
+</tr>
+<tr>
+<td>022</td>
+<td>—</td>
+</tr>
+<tr>
+<td>023</td>
+<td>מספר ילדים נטולי יכולת</td>
+</tr>
+<tr>
+<td>024</td>
+<td>מספר חודשי שירות מילואים</td>
+</tr>
+<tr>
+<td>026</td>
+<td>—</td>
+</tr>
+<tr>
+<td>030</td>
+<td>דמי ביטוח לאומי</td>
+</tr>
+<tr>
+<td>032</td>
+<td>רווח של מוסד כספי</td>
+</tr>
+<tr>
+<td>034</td>
+<td>הפקת תיעוד פנים</td>
+</tr>
+<tr>
+<td>036</td>
+<td>לביטוח חיים</td>
+</tr>
+<tr>
+<td>037</td>
+<td>תרומות בשנת המס</td>
+</tr>
+<tr>
+<td>040</td>
+<td>סה"כ הסכומים שנוכו במקור מהכנסות אחרות</td>
+</tr>
+<tr>
+<td>041</td>
+<td>סה"כ מס שבח</td>
+</tr>
+<tr>
+<td>042</td>
+<td>מס הכנסה שנוכה במקור</td>
+</tr>
+<tr>
+<td>043</td>
+<td>ניכוי במקור מריבית</td>
+</tr>
+<tr>
+<td>044</td>
+<td>עולה חדש/ה</td>
+</tr>
+<tr>
+<td>045</td>
+<td>לקצבה כ"עמית שכיר"</td>
+</tr>
+<tr>
+<td>046</td>
+<td>תרומות למוסדות בארה"ב, מוגבלים ל 25% מההכנסה מארה"ב - שדה שדה</td>
+</tr>
+<tr>
+<td>048</td>
+<td>תרומות למוסדות בארה"ב, מוגבלים ל 25% מההכנסה מארה"ב - שדה - 048</td>
+</tr>
+<tr>
+<td>050</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>051</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>052</td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>054</td>
+<td>מספר טופסי רווח הון ושבח שצורפו</td>
+</tr>
+<tr>
+<td>055</td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>056</td>
+<td>סה"כ סכום המכירות</td>
+</tr>
+<tr>
+<td>059</td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>060</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>061</td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>064</td>
+<td>סה"כ הכנסות שהועברו מחברות משפחתיות לנישום</td>
+</tr>
+<tr>
+<td>065</td>
+<td>דמי מפתח</td>
+</tr>
+<tr>
+<td>067</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>068</td>
+<td>הכנסה מעבודה במשמרות בתעשייה</td>
+</tr>
+<tr>
+<td>069</td>
+<td>הכנסה מעבודה במשמרות בתעשייה</td>
+</tr>
+<tr>
+<td>070</td>
+<td>דירת מגורים</td>
+</tr>
+<tr>
+<td>074</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>076</td>
+<td>ריבית על פקדונות ותוכניות חיסכון</td>
+</tr>
+<tr>
+<td>078</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>079</td>
+<td>הפסדים מעסק וממשלח יד</td>
+</tr>
+<tr>
+<td>081</td>
+<td>לביטוח חיים</td>
+</tr>
+<tr>
+<td>086</td>
+<td>לקצבה כ"עמית שכיר"</td>
+</tr>
+<tr>
+<td>088</td>
+<td>עולה חדש/ה</td>
+</tr>
+<tr>
+<td>089</td>
+<td>דמי ביטוח לאומי</td>
+</tr>
+<tr>
+<td>091</td>
+<td>ניכוי יהלומנים</td>
+</tr>
+<tr>
+<td>096</td>
+<td>הנחת יישובים מזכה נוסף</td>
+</tr>
+<tr>
+<td>097</td>
+<td>ערך המלאי בעסק העיקרי</td>
+</tr>
+<tr>
+<td>101</td>
+<td>הכנסות פטורות</td>
+</tr>
+<tr>
+<td>102</td>
+<td>הכנסות פטורות</td>
+</tr>
+<tr>
+<td>105</td>
+<td>עובד מדע - בן זוג רשום</td>
+</tr>
+<tr>
+<td>106</td>
+<td>עובד מדע - בן/בת זוג</td>
+</tr>
+<tr>
+<td>107</td>
+<td>נכס בחו''ל</td>
+</tr>
+<tr>
+<td>108</td>
+<td>נאמנות</td>
+</tr>
+<tr>
+<td>109</td>
+<td>הכנסות פטורות ממס (נכה 100%)</td>
+</tr>
+<tr>
+<td>111</td>
+<td>הנחת יישובים מזכה נוסף</td>
+</tr>
+<tr>
+<td>112</td>
+<td>ביטוח מפני אובדן כושר עבודה</td>
+</tr>
+<tr>
+<td>113</td>
+<td>ביטוח מפני אובדן כושר עבודה</td>
+</tr>
+<tr>
+<td>114</td>
+<td>שבח שונה</td>
+</tr>
+<tr>
+<td>115</td>
+<td>סה"כ הוצאות עודפות</td>
+</tr>
+<tr>
+<td>116</td>
+<td>השקעה בחיפושי נפט</td>
+</tr>
+<tr>
+<td>117</td>
+<td>השקעה בחיפושי נפט</td>
+</tr>
+<tr>
+<td>118</td>
+<td>השקעה בסרטים</td>
+</tr>
+<tr>
+<td>119</td>
+<td>השקעה בסרטים</td>
+</tr>
+<tr>
+<td>120</td>
+<td>הכנסות מהשכרת נכס</td>
+</tr>
+<tr>
+<td>124</td>
+<td>מספר חודשי שירות מילואים של בן הזוג</td>
+</tr>
+<tr>
+<td>126</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>128</td>
+<td>חייב ב 10%</td>
+</tr>
+<tr>
+<td>130</td>
+<td>דמי ביטוח לאומי - בן זוג רשום</td>
+</tr>
+<tr>
+<td>131</td>
+<td>מספר ילדים נטולי יכולת של בן הזוג</td>
+</tr>
+<tr>
+<td>132</td>
+<td>להחזקת בן משפחה במוסד</td>
+</tr>
+<tr>
+<td>135</td>
+<td>קופת גמל לקצבה</td>
+</tr>
+<tr>
+<td>136</td>
+<td>לקרן השתלמות לעצמאים</td>
+</tr>
+<tr>
+<td>137</td>
+<td>לקרן השתלמות לעצמאים</td>
+</tr>
+<tr>
+<td>138</td>
+<td>נקודות זיכוי לעובד זר חוקי</td>
+</tr>
+<tr>
+<td>139</td>
+<td>הכנסה לתושב אילת</td>
+</tr>
+<tr>
+<td>140</td>
+<td>לביטוח קצבת שאירים</td>
+</tr>
+<tr>
+<td>141</td>
+<td>דיבידנד ורווח ממניות</td>
+</tr>
+<tr>
+<td>142</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>143</td>
+<td>הוצאות להנצחת זיכרו של מי שניספה במערכה/בפעולת איבה</td>
+</tr>
+<tr>
+<td>144</td>
+<td>הוצאות להנצחת זיכרו של מי שניספה במערכה/בפעולת איבה</td>
+</tr>
+<tr>
+<td>148</td>
+<td>זיכוי תושב אזור</td>
+</tr>
+<tr>
+<td>149</td>
+<td>הכנסה ממפעל מאושר בחקלאות - בן זוג רשום</td>
+</tr>
+<tr>
+<td>150</td>
+<td>הכנסה חייבת מיגיעה אישית מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>155</td>
+<td>סך ההשקעות בחברות מו"פ בהתאם לטופס המצורף</td>
+</tr>
+<tr>
+<td>157</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>158</td>
+<td>הכנסה ממשכורת/משכר עבודה</td>
+</tr>
+<tr>
+<td>159</td>
+<td>מ"חברת בית"</td>
+</tr>
+<tr>
+<td>160</td>
+<td>הפסד הון מני"ע</td>
+</tr>
+<tr>
+<td>163</td>
+<td>רווח של מוסד כספי</td>
+</tr>
+<tr>
+<td>166</td>
+<td>הפסדי הון שלא קוזזו</td>
+</tr>
+<tr>
+<td>167</td>
+<td>הכנסות אחרות שאינן מיגיעה אישית</td>
+</tr>
+<tr>
+<td>169</td>
+<td>הכנסה ממפעל מאושר בחקלאות - בן/בת זוג</td>
+</tr>
+<tr>
+<td>170</td>
+<td>הכנסה חייבת מיגיעה אישית מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>172</td>
+<td>הכנסה ממשכורת/משכר עבודה</td>
+</tr>
+<tr>
+<td>173</td>
+<td>דיבידנד ממפעל מועדף</td>
+</tr>
+<tr>
+<td>174</td>
+<td>דיבידנד רעיוני לבעל שליטה בחמי"ז</td>
+</tr>
+<tr>
+<td>179</td>
+<td>הפסדים מנכס בית</td>
+</tr>
+<tr>
+<td>180</td>
+<td>קופת גמל לקצבה</td>
+</tr>
+<tr>
+<td>181</td>
+<td>סיום לימודים לתואר אקדמאי/לימודי מקצוע</td>
+</tr>
+<tr>
+<td>182</td>
+<td>סיום לימודים לתואר אקדמאי/לימודי מקצוע</td>
+</tr>
+<tr>
+<td>183</td>
+<td>הכנסה לתושב אילת</td>
+</tr>
+<tr>
+<td>184</td>
+<td>הכנסה פטורה ממס</td>
+</tr>
+<tr>
+<td>185</td>
+<td>הכנסה פטורה ממס</td>
+</tr>
+<tr>
+<td>186</td>
+<td>הפסדים שקוזזו</td>
+</tr>
+<tr>
+<td>187</td>
+<td>הפסדים שקוזזו</td>
+</tr>
+<tr>
+<td>188</td>
+<td>זיכוי מיוחד - חו"ל</td>
+</tr>
+<tr>
+<td>189</td>
+<td>דמי ביטוח לאומי - בן/בת זוג</td>
+</tr>
+<tr>
+<td>190</td>
+<td>—</td>
+</tr>
+<tr>
+<td>191</td>
+<td>חיוב יהלומנים</td>
+</tr>
+<tr>
+<td>194</td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>195</td>
+<td>סך הרווח הגולמי בעסק העיקרי</td>
+</tr>
+<tr>
+<td>196</td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>199</td>
+<td>סך ההשקעות בחברות מו"פ בהתאם לטופס המצורף</td>
+</tr>
+<tr>
+<td>201</td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>202</td>
+<td>מ"חברת בית"</td>
+</tr>
+<tr>
+<td>204</td>
+<td>מחברה משפחתית</td>
+</tr>
+<tr>
+<td>205</td>
+<td>הכנסות אחרות שאינן מיגיעה אישית</td>
+</tr>
+<tr>
+<td>206</td>
+<td>ביטוח מפני אובדן כושר עבודה</td>
+</tr>
+<tr>
+<td>207</td>
+<td>ביטוח מפני אובדן כושר עבודה</td>
+</tr>
+<tr>
+<td>208</td>
+<td>ריבית על ניירות ערך - בן זוג רשום</td>
+</tr>
+<tr>
+<td>209</td>
+<td>סה"כ הכנסות/רווחים פטורים ובלתי חייבים במס</td>
+</tr>
+<tr>
+<td>210</td>
+<td>דמי מפתח - בן זוג רשום</td>
+</tr>
+<tr>
+<td>211</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>212</td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>213</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>214</td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>216</td>
+<td>ריבית על פקדונות ותוכניות חיסכון - בן זוג רשום</td>
+</tr>
+<tr>
+<td>217</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>218</td>
+<td>משכורת שבשלה שילם המעביד לקרן השתלמות</td>
+</tr>
+<tr>
+<td>219</td>
+<td>משכורת שבשלה שילם המעביד לקרן השתלמות</td>
+</tr>
+<tr>
+<td>220</td>
+<td>הכנסות מהשכרת נכס</td>
+</tr>
+<tr>
+<td>222</td>
+<td>הכנסה משכר דירה למגורים/חוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>225</td>
+<td>הכנסה משכר דירה בחו"ל</td>
+</tr>
+<tr>
+<td>226</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>227</td>
+<td>הכנסה מהימורים, הגרלות ופרסים</td>
+</tr>
+<tr>
+<td>228</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>229</td>
+<td>קרן מקרקעין</td>
+</tr>
+<tr>
+<td>232</td>
+<td>להחזקת בן משפחה במוסד</td>
+</tr>
+<tr>
+<td>233</td>
+<td>חישוב שלא כעמית מוטב</td>
+</tr>
+<tr>
+<td>234</td>
+<td>חישוב לבן הזוג שלא כעמית מוטב</td>
+</tr>
+<tr>
+<td>235</td>
+<td>תושב חוזר "מוטב"</td>
+</tr>
+<tr>
+<td>236</td>
+<td>תושב חוזר "מוטב"</td>
+</tr>
+<tr>
+<td>237</td>
+<td>תרומות בשנת המס</td>
+</tr>
+<tr>
+<td>238</td>
+<td>סך מחזור מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>239</td>
+<td>סך מחזור מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>240</td>
+<td>לביטוח קצבת שאירים</td>
+</tr>
+<tr>
+<td>241</td>
+<td>דיבידנד ורווח ממניות</td>
+</tr>
+<tr>
+<td>242</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>243</td>
+<td>ריבית מפקדונות</td>
+</tr>
+<tr>
+<td>244</td>
+<td>הכנסה מבוטחת</td>
+</tr>
+<tr>
+<td>245</td>
+<td>הכנסה מבוטחת</td>
+</tr>
+<tr>
+<td>248</td>
+<td>הפקדות המעביד לקופת גמל לקצבה</td>
+</tr>
+<tr>
+<td>249</td>
+<td>הפקדות המעביד לקופת גמל לקצבה</td>
+</tr>
+<tr>
+<td>250</td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>253</td>
+<td>ניכוי במקור רווח הון</td>
+</tr>
+<tr>
+<td>256</td>
+<td>סה"כ סכום המכירות מרווח הון מניירות ערך סחירים</td>
+</tr>
+<tr>
+<td>257</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>258</td>
+<td>הסכום של מענקי פרישה ושל קצבאות</td>
+</tr>
+<tr>
+<td>259</td>
+<td>סיום בנייה</td>
+</tr>
+<tr>
+<td>260</td>
+<td>—</td>
+</tr>
+<tr>
+<td>262</td>
+<td>—</td>
+</tr>
+<tr>
+<td>263</td>
+<td>תכנון מס / מחירי העברה</td>
+</tr>
+<tr>
+<td>268</td>
+<td>לקצבה כ"עמית עצמאי"</td>
+</tr>
+<tr>
+<td>269</td>
+<td>לקצבה כ"עמית עצמאי"</td>
+</tr>
+<tr>
+<td>270</td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>271</td>
+<td>חלוקות שקיבלתי מנאמנות</td>
+</tr>
+<tr>
+<td>272</td>
+<td>הסכום של מענקי פרישה ושל קצבאות</td>
+</tr>
+<tr>
+<td>273</td>
+<td>עולה חדש/חוזר/ותיק</td>
+</tr>
+<tr>
+<td>274</td>
+<td>ב"ז - עולה חדש/חוזר/ותיק</td>
+</tr>
+<tr>
+<td>275</td>
+<td>דיבידנד ממפעל מועדף</td>
+</tr>
+<tr>
+<td>276</td>
+<td>דיבידנד רעיוני לבעל שליטה בחמי"ז</td>
+</tr>
+<tr>
+<td>277</td>
+<td>סמל חשבון</td>
+</tr>
+<tr>
+<td>279</td>
+<td>הפסד עסקי שקוזז מהכנסות השנה</td>
+</tr>
+<tr>
+<td>280</td>
+<td>שינוי מספר חשבון</td>
+</tr>
+<tr>
+<td>284</td>
+<td>הכנסה משכר דירה למגורים</td>
+</tr>
+<tr>
+<td>285</td>
+<td>הכנסה משכר דירה בחו"ל</td>
+</tr>
+<tr>
+<td>286</td>
+<td>הכנסה מהימורים, הגרלות ופרסים</td>
+</tr>
+<tr>
+<td>287</td>
+<td>הנחת יישובים מוטבים או זיכוי חייל</td>
+</tr>
+<tr>
+<td>288</td>
+<td>חלוקה לחיסכון פנסיוני</td>
+</tr>
+<tr>
+<td>290</td>
+<td>סה"כ הכנסות חו"ל</td>
+</tr>
+<tr>
+<td>291</td>
+<td>—</td>
+</tr>
+<tr>
+<td>292</td>
+<td>תרומות שנדרשו בשלוש השנים הקודמות, עלו על התקרה ולא ניתן לגביהן זיכוי</td>
+</tr>
+<tr>
+<td>294</td>
+<td>סך המחזור ללא מע"מ</td>
+</tr>
+<tr>
+<td>295</td>
+<td>תושב חוזר "מוטב"</td>
+</tr>
+<tr>
+<td>296</td>
+<td>תושב חוזר "מוטב"</td>
+</tr>
+<tr>
+<td>297</td>
+<td>טופס 6111</td>
+</tr>
+<tr>
+<td>298</td>
+<td>אי התאמה במספר הילדים</td>
+</tr>
+<tr>
+<td>299</td>
+<td>הפסד חו"ל להעברה</td>
+</tr>
+<tr>
+<td>301</td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>302</td>
+<td>מ"חברת בית"</td>
+</tr>
+<tr>
+<td>304</td>
+<td>מחברה משפחתית</td>
+</tr>
+<tr>
+<td>305</td>
+<td>הכנסות אחרות שאינן מיגיעה אישית</td>
+</tr>
+<tr>
+<td>307</td>
+<td>הכנסות מפעילות באינטרנט</td>
+</tr>
+<tr>
+<td>308</td>
+<td>ריבית על ניירות ערך - בן/בת זוג</td>
+</tr>
+<tr>
+<td>309</td>
+<td>הכנסות פטורות ממס (נכה 100%)</td>
+</tr>
+<tr>
+<td>310</td>
+<td>דמי מפתח - בן/בת זוג</td>
+</tr>
+<tr>
+<td>311</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>312</td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>313</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>314</td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>316</td>
+<td>ריבית על פקדונות ותוכניות חיסכון - בן/בת זוג</td>
+</tr>
+<tr>
+<td>317</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>319</td>
+<td>הפסד הון שקוזז השנה מהשקעה מזכה במניות חברת מו"פ</td>
+</tr>
+<tr>
+<td>323</td>
+<td>משיכה מחברה בהתאם לסעיף 3(ט1) כדיבידנד</td>
+</tr>
+<tr>
+<td>325</td>
+<td>דיבידנד ממפעל מועדף</td>
+</tr>
+<tr>
+<td>326</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>327</td>
+<td>הנחת יישובים מוטבים או זיכוי חייל</td>
+</tr>
+<tr>
+<td>328</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>331</td>
+<td>מקור הכנסה משותף</td>
+</tr>
+<tr>
+<td>332</td>
+<td>הכנסות פטורות משכ"ד למגורים/חוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>334</td>
+<td>—</td>
+</tr>
+<tr>
+<td>335</td>
+<td>הכנסה מהשכרת מקרקעין בהתאם לחוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>336</td>
+<td>דיבידנד רעיוני לבעל שליטה בחמי"ז</td>
+</tr>
+<tr>
+<td>337</td>
+<td>הכנסה מהשכרת מקרקעין בהתאם לחוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>338</td>
+<td>הכנסה לפי חוק חלוקה לחיסכון פנסיוני</td>
+</tr>
+<tr>
+<td>341</td>
+<td>דיבידנד ורווח ממניות</td>
+</tr>
+<tr>
+<td>342</td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>343</td>
+<td>משיכה מחברה בהתאם לסעיף 3(ט1) כמשכורת</td>
+</tr>
+<tr>
+<td>344</td>
+<td>הכנסה משכר דירה למגורים/חוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>345</td>
+<td>הכנסה משכר דירה בחו"ל</td>
+</tr>
+<tr>
+<td>346</td>
+<td>הכנסה מהימורים, הגרלות ופרסים</td>
+</tr>
+<tr>
+<td>347</td>
+<td>הכנסה מהשכרת מקרקעין בהתאם לחוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>350</td>
+<td>משיכה מחברה בהתאם לסעיף 3(ט1) כעסק/ משלח יד</td>
+</tr>
+<tr>
+<td>351</td>
+<td>הכנסה שהועברה לפי סעיף 62א</td>
+</tr>
+<tr>
+<td>357</td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>358</td>
+<td>מענקי פרישה</td>
+</tr>
+<tr>
+<td>361</td>
+<td>שדה 361 - בן זוג רשום, מספר ילדים שנולדו בשנת המס עבורם מבקשת דחיה</td>
+</tr>
+<tr>
+<td>362</td>
+<td>שדה 362 - בן/בת זוג, מספר ילדים שנולדו בשנת המס עבורם מבקשת דחיה</td>
+</tr>
+<tr>
+<td>364</td>
+<td>תרומות שנדרשו בשלוש השנים הקודמות, עלו על התקרה ולא ניתן לגביהן זיכוי</td>
+</tr>
+<tr>
+<td>365</td>
+<td>חוות דעת / נקטתי בעמדה</td>
+</tr>
+<tr>
+<td>366</td>
+<td>מספר תיק הקיבוץ</td>
+</tr>
+<tr>
+<td>367</td>
+<td>מחברה משפחתית</td>
+</tr>
+<tr>
+<td>369</td>
+<td>הכנסה חייבת מועברת לקיבוץ- בן הזוג הרשום</td>
+</tr>
+<tr>
+<td>370</td>
+<td>הכנסה חייבת מועברת לקיבוץ -בן הזוג</td>
+</tr>
+<tr>
+<td>372</td>
+<td>מענקי פרישה</td>
+</tr>
+<tr>
+<td>1100</td>
+<td>ממקורות אחרים</td>
+</tr>
+</tbody>
+</table>
+<hr/>
+<p><em>נספח ב׳. קודי החישוב וההד חולצו מ־<code>SHSHAZ22-Karin.TXT</code>; המשמעויות ממילון הפלט הרשמי. ניתן לאוטמט נספח זה בעתיד ככלי (כמו <code>analyze.py</code>).</em></p>
+<nav class="pager"><a href="appendix-field-codes.html">→ נספח א׳ — מילון קודי שדות</a><a href="klitat-revahon.html">KLITAT-REVAHON — קליטת נספח רווח הון ←</a></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>
