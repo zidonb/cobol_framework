@@ -98,6 +98,6 @@ COMPUTE NEK-YELADIM-2012 =
 
 ---
 
-**הקודם:** [CHISHUV-ZIK-BTOAR / -ITOAR — זיכוי על תואר אקדמי](864-chishuv-zik-btoar.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
+**הקודם:** [CHISHUV-ZIK-BTOAR / -ITOAR — זיכוי על תואר אקדמי](864-chishuv-zik-btoar.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [BHORADAT-NIK / IHORADAT-NIK — מי סופג את הניכויים](866-bhoradat-nik.md)
 
 <!-- nav:end -->

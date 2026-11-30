@@ -81,6 +81,9 @@
 - [CHISHUV-ZIK-BGEMEL / -IGEMEL — זיכוי על הפקדות לקצבה וביטוח](content/863-chishuv-zik-bgemel.md)
 - [CHISHUV-ZIK-BTOAR / -ITOAR — זיכוי על תואר אקדמי](content/864-chishuv-zik-btoar.md)
 - [HISHUV-NEK-YELED-…-2012 — נקודות זיכוי לילדים לפי גיל](content/865-nek-yeled-2012.md)
+- [BHORADAT-NIK / IHORADAT-NIK — מי סופג את הניכויים](content/866-bhoradat-nik.md)
+- [HACH-LHD-RECHUSH / HACH-LHD-CHUL — רישום רכוש וחו״ל ביומן](content/867-hach-lhd-rechush.md)
+- [שגרות הסיכום — SICUM-MAS, SIKUMMAS, MASHON-TELEM ועוד](content/868-sikum-mas.md)
 
 **נספחים**
 

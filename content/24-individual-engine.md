@@ -318,22 +318,25 @@ TKTOH-KIBUZ
 ### מסלול רווח ריאלי של 20% או 25%
 
 ```cobol
-13782  ...
-       COMPUTE MAS-REALI-25-TAV =
-           REVAH-REALI-25-TAV * 0.20
+13782  IF SW-MAHUTI(I) = 1 AND HISHUV-HON-TAV(I) NOT = 50
+           COMPUTE MAS-REALI-25-TAV =
+               REALI-25-HMNIK(I) * 0.25
+       ELSE
+           COMPUTE MAS-REALI-25-TAV =
+               REALI-25-HMNIK(I) * 0.20
 ```
 
-בהתאם למעמד בעל מניות מהותי ולמועדי הרכישה, עשוי לחול שיעור 20% או 25%.
+לבעל מניות מהותי — 25% (חוץ מדירה, סוג 50); אחרת 20%. שימו לב שהמס מחושב על `REALI-25-HMNIK` — הרווח **אחרי** שהניכויים קוזזו ממנו ([BHORADAT-NIK](866-bhoradat-nik.md)) — ולא על הרווח המקורי.
 
 ### מסלול השינוי
 
 ```cobol
 13794  IF SW-MAHUTI(I) = 1
-          COMPUTE MAS-REALI-SHINUY =
-              REVAH-REALI-SHINUY * 0.30
+          COMPUTE MAS-REALI-SHINUY-TAV =
+              REALI-SHINUY-HMNIK(I) * 0.30
        ELSE
-          COMPUTE MAS-REALI-SHINUY =
-              REVAH-REALI-SHINUY * 0.25
+          COMPUTE MAS-REALI-SHINUY-TAV =
+              REALI-SHINUY-HMNIK(I) * 0.25
 ```
 
 לבעל מניות מהותי חל שיעור 30%; אחרת 25%.

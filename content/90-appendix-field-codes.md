@@ -508,6 +508,6 @@ group: נספחים
 
 ---
 
-**הקודם:** [HISHUV-NEK-YELED-…-2012 — נקודות זיכוי לילדים לפי גיל](865-nek-yeled-2012.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח ב׳ — מילון קודי פלט](91-appendix-output-codes.md)
+**הקודם:** [שגרות הסיכום — SICUM-MAS, SIKUMMAS, MASHON-TELEM ועוד](868-sikum-mas.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח ב׳ — מילון קודי פלט](91-appendix-output-codes.md)
 
 <!-- nav:end -->
