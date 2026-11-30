@@ -1,4 +1,28 @@
 {
   "siteTitle": "תיעוד SHSHAZ22",
-  "siteSubtitle": "מדריך בעברית לתוכנית חישוב שומת מס ב־COBOL"
+  "siteSubtitle": "מדריך בעברית לתוכנית חישוב שומת מס ב־COBOL",
+  "groupOrder": [
+    "התחלה",
+    "רמה 1",
+    "יסודות",
+    "רמה 2",
+    "רמה 3",
+    "רמה 4 — פסקאות",
+    "נספחים"
+  ],
+  "linkAliases": {
+    "מדריך התחלה": "05-start-here.md",
+    "מבט־על": "10-overview.md",
+    "COBOL למפתח/ת המודרני/ת": "15-cobol-primer.md",
+    "מסמך היסודות": "15-cobol-primer.md",
+    "מעקב מספרי": "16-worked-trace.md",
+    "תרשימי זרימה": "17-diagrams.md",
+    "תרשים קריאות": "70-call-graph.md",
+    "תרשים הקריאות": "70-call-graph.md",
+    "אינדקס פסקאות": "71-paragraph-index.md",
+    "אינדקס שדות": "72-field-index.md",
+    "מדריך שינוי — פסקאות קריטיות": "73-change-guide.md",
+    "מדריך שינוי": "73-change-guide.md",
+    "מילון מבני נתונים": "74-data-structures.md"
+  }
 }

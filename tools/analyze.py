@@ -120,7 +120,7 @@ def main():
            'perform_count':dict(pc),'goto_count':dict(gc),
            'writes':{k:sorted(v) for k,v in writes.items()},
            'reads':{k:sorted(v) for k,v in reads.items()}}
-    (ROOT/'tools'/'callgraph.json').write_text(json.dumps(out,ensure_ascii=False), encoding='utf-8')
+    (ROOT/'tools'/'callgraph.json').write_bytes(json.dumps(out,ensure_ascii=False).encode('utf-8'))
     emit(proc, spans, callers, callees, pc, gc, writes, reads, src)
 
 
@@ -174,7 +174,7 @@ def emit(proc, spans, callers, callees, pc, gc, writes, reads, src):
     roots = [s['name'] for s in spans if is_logic(s['name']) and not callers.get(s['name'])][:20]
     o.append("פסקאות ללא `PERFORM`/`GO TO` מפורש — נכנסים אליהן בנפילה מהפסקה שמעליהן, או שהן שורש הזרימה:\n\n")
     o.append(", ".join(f"`{r}`" for r in roots) + "\n\n---\n\n*נוצר מ־" + Path(src).name + "*\n")
-    (CONTENT / '70-call-graph.md').write_text(''.join(o), encoding='utf-8')
+    (CONTENT / '70-call-graph.md').write_bytes(''.join(o).encode('utf-8'))  # LF on every OS
 
     # ---- 71 paragraph index ----
     o = [fm("אינדקס פסקאות", "רמה 3 · עיון", "רמה 3", 71),
@@ -192,7 +192,7 @@ def emit(proc, spans, callers, callees, pc, gc, writes, reads, src):
         dout = ", ".join(f"`{c}`" for c in cs_out[:6]) + (" …" if len(cs_out) > 6 else "") or "—"
         o.append(f"| `{n}` | {s['start']}–{s['end']} | {din} | {dout} |\n")
     o.append("\n---\n\n*נוצר מ־" + Path(src).name + "*\n")
-    (CONTENT / '71-paragraph-index.md').write_text(''.join(o), encoding='utf-8')
+    (CONTENT / '71-paragraph-index.md').write_bytes(''.join(o).encode('utf-8'))  # LF on every OS
 
     # ---- 72 field impact index ----
     import re as _re2
@@ -205,7 +205,8 @@ def emit(proc, spans, callers, callees, pc, gc, writes, reads, src):
         if f.startswith('EZ-'): return False         # documented scratch work vars
         return True
     fields = [f for f in (set(writes) | set(reads)) if meaningful(f)]
-    scored = sorted(fields, key=lambda f: len(writes.get(f, set())) + len(reads.get(f, set())), reverse=True)
+    # ties broken by name, so every run gives the same order (sets have no stable order)
+    scored = sorted(fields, key=lambda f: (-(len(writes.get(f, set())) + len(reads.get(f, set()))), f))
     o = [fm("אינדקס שדות (ניתוח השפעה)", "רמה 3 · עיון", "רמה 3", 72),
          "# SHSHAZ22 — אינדקס שדות (ניתוח השפעה)\n\n", gen_note,
          "לכל שדה משותף בעל תפוצה רחבה: אילו פסקאות **כותבות** אליו ואילו **קוראות** ממנו. "
@@ -222,7 +223,7 @@ def emit(proc, spans, callers, callees, pc, gc, writes, reads, src):
         if shown >= 60:
             break
     o.append("---\n\n*נוצר מ־" + Path(src).name + "*\n")
-    (CONTENT / '72-field-index.md').write_text(''.join(o), encoding='utf-8')
+    (CONTENT / '72-field-index.md').write_bytes(''.join(o).encode('utf-8'))  # LF on every OS
     print(f"emitted 70-call-graph, 71-paragraph-index, 72-field-index  (major={len(major)}, fields shown={shown})")
 
 

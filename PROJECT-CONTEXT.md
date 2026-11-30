@@ -2,7 +2,7 @@
 
 > **Purpose of this file:** hand-off/briefing to continue the project in a *new conversation*.
 > Upload or paste this at the start of a new chat so the assistant has full context.
-> Keep it in the project **root** (next to `README.md`), **not** in `content/` (so it isn't published as a doc).
+> It lives in the project **root** (next to `README.md`), **not** in `content/` (so it isn't published as a doc). A fresh `git archive` zip of the repo already contains it.
 
 ---
 
@@ -40,19 +40,35 @@ We are documenting **`SHSHAZ22`** — an IBM-mainframe **COBOL** program (~17,85
 - **Key anchors:** `TEINAT-SADE` (loader, 2705), `AZMAI-GV` (gains, 4155), `HACHANOT-HISHUV` (prep, 14043), `HISHYAHID-SHAHAR` (individual engine, 4718), `HISHNIF-SHAHAR` (separate, 7006), `HISHMESH-SHAHAR` (joint, 9660), `HUZHISH` (foreign, 11614), `HACOL` (finalise, 12070), `LINK-SHNSHUMA` (assessment link, 17722). Output ledger via `HACH-LHD` (4123, performed 189×). Tax engine `MASROUT` (13640); capital-gains tax `MISUI-HON` (13756).
 - **Real 2022 values in the code:** credit point = **223.00/month (2,676/yr)**; national-insurance deductible **52%** (`AHUZLEUMI`); surtax ceiling **663,240** (`TIKRAT-YESEF`, 3% above); brackets confirm 31%→247,440, 35%→514,920, 47%→663,240, 50% above; kibbutz top 47%; company/חמי״ז rate 23% (`HEVMAS`). Capital-gains rates: 10% inflationary, 20/25% real, 30/25% "shinuy", 15/20/35% foreign. Spread years hardcoded to **2019/2020/2021** tables.
 
-## 5. What has been built (18 documents + framework)
+## 5. What has been built (21 documents + framework)
 
-A Hebrew static-site documentation set, grouped:
+A Hebrew static-site documentation set, grouped (menu order is fixed by `groupOrder` in `config.json`):
 - **התחלה** — Start-here reading guide (`05`).
 - **רמה 1** — Overview / map (`10`).
 - **יסודות** — COBOL primer for modern devs (`15`), worked numeric trace (`16`), Mermaid diagrams (`17`).
 - **רמה 2** — six subsystem chapters: data-loading (`21`), capital-gains (`22`), preparation (`23`), individual-engine (`24`), separate-joint-engines (`25`), foreign-finalisation (`26`).
 - **רמה 3** — call-graph (`70`), paragraph-index (`71`), field-index/impact (`72`), change-safety guide (`73`), data-structure dictionary (`74`). The 70/71/72 are **auto-generated** by `tools/analyze.py`.
+- **רמה 4 — פסקאות** — deep per-routine pages: `KLITAT-REVAHON` (`821`), `MISUI-HON` (`822`), `HACH-LHD` (`861`).
 - **נספחים** — Appendix A input-code dictionary (`90`), Appendix B output-code dictionary (`91`).
+
+### רמה 4 — the routine pages
+- **Quality bar** (the approved `MISUI-HON` style): purpose first in plain words → where it sits in the big picture (with a Mermaid diagram) → what goes in / comes out → the code explained as prose, anchored `PARAGRAPH · line N` → "what breaks if you change it" → links.
+- **Numbering by subsystem** (matches the רמה 2 chapters), `group: רמה 4 — פסקאות`, subtitle `level: רמה 4 · פסקה · <subsystem>`:
+
+  | Band | Subsystem |
+  |---|---|
+  | 81x | טעינה (loading) |
+  | 82x | רווחי הון (capital gains) |
+  | 83x | הכנות (preparation) |
+  | 84x | מנועי החישוב (engines) |
+  | 85x | סיום (finalisation) |
+  | 86x | שירות משותף (shared utilities) |
+
+  Ten slots per band; a band that outgrows it can be split into its own menu group later.
 
 ## 6. The framework & workflow (how the site is produced)
 
-Project layout: `content/` (Markdown source — the source of truth), `assets/` (`style.css`, `app.js`, bundled `mermaid.min.js`), `site/` (generated output — don't hand-edit), `tools/analyze.py`, `config.json`, `build.py`, `requirements.txt`, `source/` (place `SHSHAZ22-Karin.TXT` here to run the analyzer).
+Project layout: `content/` (Markdown source — the source of truth), `assets/` (`style.css`, `app.js`, bundled `mermaid.min.js`), `site/` (generated output — committed, don't hand-edit), `tools/analyze.py`, `config.json`, `build.py`, `requirements.txt`, `source/SHSHAZ22-Karin.TXT` (the COBOL source, committed), `make_skeleton.py` (makes an empty framework copy for another program).
 
 - **Add/refresh a page:** drop a `.md` in `content/`, run `python build.py`. No manifest to edit.
 - **Ordering/placement is auto-discovered** from a numeric filename prefix (e.g. `24-…`) and small front-matter at the top of each file:
@@ -60,36 +76,71 @@ Project layout: `content/` (Markdown source — the source of truth), `assets/` 
   ---
   title: …
   level: …
-  group: …   (e.g. התחלה / רמה 1 / יסודות / רמה 2 / רמה 3 / נספחים)
+  group: …   (e.g. התחלה / רמה 1 / יסודות / רמה 2 / רמה 3 / רמה 4 — פסקאות / נספחים)
   order: 24  (optional; overrides filename number)
   ---
   ```
-- **Regenerate the reference (L3 70/71/72) from source:** `python tools/analyze.py path/to/SHSHAZ22-Karin.TXT` then `python build.py`.
-- **Framework features:** grouped nav, full-text search (`site/search-index.json`, needs the site *served*, not `file://`), dark theme (localStorage), print CSS, auto cross-doc links (`חלק N`, `נספח א׳`), code line-number captions (a `` `📄 … שורה N` `` line before a code block), Mermaid (write ` ```mermaid ` blocks; **quote multi-word edge labels** or Mermaid 8 errors; the build must **not** linkify inside mermaid — already handled), and a JS fix so the מסמכים panel keeps its scroll position across pages.
-- **Deps:** `pip install -r requirements.txt` (`mistune`, `beautifulsoup4`). Needs Python.
+  Group order comes from `groupOrder` in `config.json` (unlisted groups go after); inside a group, by `order`.
+- **Links inside the .md files (for VS Code readers)** — every `python build.py` also:
+  - turns cross-references into real Markdown links: `חלק N` → `[חלק N](2N-….md)`, `חלק N §M` / `חלק N, §M` → link to the heading numbered `M.` in that chapter, `נספח א׳/ב׳` → the appendices, and the document-name phrases in `config.json` → `linkAliases` (longest phrase wins). Hebrew prefixes (`בחלק 2`, `לנספח א׳`) are handled. Code, headings, fenced blocks (incl. Mermaid) and existing links are never touched. A page never links to itself (except `§M` → in-page anchor);
+  - rewrites the previous / contents / next block at the end of every .md, between `<!-- nav:start -->` and `<!-- nav:end -->` (hidden in the HTML, which has its own pager);
+  - rewrites the contents list at the top of `README.md`, between `<!-- contents:start -->` and `<!-- contents:end -->`.
+  The build is idempotent: a second run changes nothing. **So: when writing a new page, just write "חלק 2" / "נספח א׳" in plain text and let the build link it.**
+- **Heading anchors** follow github-slugger (what VS Code and GitHub use), and the HTML uses the same ids, so one `file.md#anchor` link works in VS Code and on the site (the build rewrites `xx.md` → `slug.html`).
+- **Regenerate the reference (L3 70/71/72) from source:** `python tools/analyze.py` then `python build.py` (the build puts the links and nav back into the regenerated files). The analyzer output is deterministic.
+- **Framework features:** grouped nav, full-text search (`site/search-index.json`, needs the site *served*, not `file://`), dark theme (localStorage), print CSS, cross-doc links, code line-number captions (a `` `📄 … שורה N` `` line before a code block), Mermaid (write ` ```mermaid ` blocks; **quote multi-word edge labels** or Mermaid 8 errors), a JS fix so the מסמכים panel keeps its scroll position across pages, and removal of stale `site/*.html` pages whose .md was renamed/removed.
+- **Deps:** `pip install -r requirements.txt` (`mistune`, `beautifulsoup4`). Needs Python 3.12+ (build.py uses nested f-string quotes).
 
-## 7. Delivery workflow between assistant and user
+## 7. Delivery workflow between assistant and user (git + zips)
 
-- **Steady state:** the assistant sends **individual `.md` files**; the user drops them in `content/` and runs `python build.py`. (Do NOT send a full zip for routine content.)
-- **Full zip only for infrastructure changes** (new tool, new asset like Mermaid, or a consolidation). Latest full build is **`shshaz22-docs-v4-final.zip`** (plus later single-file fixes to `app.js` for the panel scroll).
-- To view: the user can share just the **`site/`** folder (search needs it served).
+The project is a git repository: `C:\code\cobol_framework` → `https://github.com/zidonb/cobol_framework` (keep it private), branch `main`.
 
-## 8. Current status & possible next steps
+1. **Start:** the user attaches the current project as a zip made with git archive (committed files only):
+   `git archive --format=zip --output="..\cobol_framework_<date>.zip" HEAD`. The assistant unpacks it and works on that copy.
+2. **Plan first:** before changing anything, the assistant gives a short plain-English plan. No changes until the user agrees.
+3. **Check before handing over:** `python build.py` (twice — the second run must change nothing), VS Code link validation of all .md links (files + heading anchors), a check that every HTML link/anchor resolves, a look at the rendered pages, and a read-through of new text. For analyzer changes: run it twice, outputs identical.
+4. **Deliver a zip of ONLY the changed or new files**, paths from the project root, named `<topic>_<YYYY-MM-DD>.zip`; keep line endings (all text files are LF; `source/*.TXT` is CRLF and untouched) and encoding (UTF-8, no BOM). Rebuilt `site/` files are included. A deleted file can't travel in a zip: say so and give the `git rm <path>` command.
+5. **With each zip:** the PowerShell unpack command (from the project root:
+   `cd C:\code\cobol_framework` then `Expand-Archive -Path .\<name>.zip -DestinationPath . -Force; Remove-Item .\<name>.zip`), what to check afterwards, and a commit message (title, short list, ending with the Co-Authored-By / Claude-Session lines).
+6. The user unpacks, checks, commits (and pushes). Each zip builds on the previous one, so each is committed before the next. Problems → a fixing zip.
+7. **Document as we go:** decisions and their reasons go into this file (§10), in the same zips.
 
-**Status: the core is complete.** All subsystems, reference layers, and code dictionaries exist; the set is internally consistent (cross-refs resolve, unique ordering).
+## 8. Current status & next steps
 
-Optional future work (none are gaps, just depth/polish):
-- Fold **Appendix B** generation into `tools/analyze.py` (uses code + xlsx) so output codes auto-refresh.
-- More **hotspot deep entries** in the change-safety guide (~15 done; ~15–20 more possible; diminishing returns).
-- Occasional consistency re-reads after new code changes.
+**Status:** the core set is complete and consistent (21 docs, links work in VS Code and HTML).
+
+**Plan — finishing the documentation, in steps (agreed 2026-11-30):**
+- **Step 0 (done, 2026-11-30):** links in the .md files, menu order, deterministic analyzer, this file updated.
+- **Then by subsystem, one zip per subsystem (or part), ~5–8 pages each:** 81x loading → 82x capital gains → 83x preparation → 84x engines → 85x finalisation → 86x shared utilities.
+- **Coverage tiers** (446 logic paragraphs is too many for one page each):
+  - *Key routines* — a full רמה 4 page (~40–60 total): engines, the separate/joint comparison, `MASROUT`, loading and finalisation steps, shared utilities.
+  - *Families of similar routines* — one page per family with a table (mainly the 387 `Rnnn`/`Cnnn` field handlers).
+  - *`EX-…` exit labels* — no pages; the paragraph index covers them.
+- **A coverage page** generated by `analyze.py`: every paragraph and where it is documented, so "full" is measurable.
+
+Other optional work: fold **Appendix B** generation into `tools/analyze.py` (code + xlsx); more hotspot entries in the change-safety guide.
 
 ## 9. Gotchas / decisions worth remembering
 
-- Mermaid diagrams render client-side; multi-word **edge labels must be quoted**; the build strips linkify from mermaid blocks.
+- Mermaid diagrams render client-side; multi-word **edge labels must be quoted**; the link step never touches fenced blocks (code, Mermaid).
 - The field-index is heuristic (statement parsing, not a compiler AST) — strong leads, not formal guarantees; loop counters/scratch vars are filtered out.
 - Reconciled paragraph count to **~900** across overview/primer/finalisation docs.
 - The worked-trace uses real 2022 tables but is illustrative; a real program run is authoritative for exact figures.
 
+## 10. Decisions (and why)
+
+| Date | Decision | Why |
+|---|---|---|
+| 2026-11-30 | Links are written **into the .md files** by `build.py` (not only into the HTML). | Some users read the raw .md in VS Code; links existed only in the generated HTML. Generating them keeps them correct as pages are added. |
+| 2026-11-30 | Cross-references are detected automatically (`חלק N`, `§M`, `נספח X`, `linkAliases`) instead of hand-written links. | Authors keep writing plain Hebrew references; one rule set covers old pages, new pages and the regenerated 70/71/72. |
+| 2026-11-30 | Heading anchors use github-slugger rules in both the .md links and the HTML ids. | Readers use VS Code, which uses those rules; matching ids lets one link work in both places. |
+| 2026-11-30 | Previous/next in the .md is a generated, marked block; hidden in the HTML. | It must follow the page order automatically; the site already has its own pager. |
+| 2026-11-30 | Menu/group order is set by `groupOrder` in `config.json`. | `רמה 4` (821…) sorted after `נספחים` (90/91) by number; appendices belong last. |
+| 2026-11-30 | `analyze.py` breaks ties by name; build/analyze write LF on every OS. | Same input must give byte-identical output, so git diffs show only real changes. |
+| 2026-11-30 | `site/` is committed. | Colleagues get the HTML straight from the repository. |
+| 2026-11-30 | The build deletes `site/*.html` pages that no longer have a .md. | Old renamed pages (`routine-*.html`) were left behind. |
+| 2026-11-30 | Work moves to git + zips of changed files (§7). | Every change is reviewed and committed step by step. |
+
 ---
 
-*End of context. A new conversation can start from here and continue sending `.md` files for the user to drop into `content/`.*
+*End of context. A new conversation can start from here: attach a fresh `git archive` zip of the repository and follow §7.*
