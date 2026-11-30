@@ -41,6 +41,11 @@
 
 **רמה 4 — פסקאות**
 
+- [KLIT-I1 — פתיחה: אתחול, כותרת השומה וגיל פרישה](content/811-klit-i1.md)
+- [TEINAT-SADE — לולאת טעינת השדות](content/812-teinat-sade.md)
+- [Rnnn — משפחת ה־handlers של טופס 1301](content/813-rnnn-handlers.md)
+- [TEINA-CHUL — לולאת נספח חו״ל וה־handlers‏ Cnnn](content/814-teina-chul.md)
+- [SOF-TEINA — סיום הטעינה ורישום נתוני המקור](content/815-sof-teina.md)
 - [KLITAT-REVAHON — קליטת נספח רווח הון](content/821-klitat-revahon.md)
 - [MISUI-HON — מיסוי רווחי הון](content/822-misui-hon.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
