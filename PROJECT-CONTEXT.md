@@ -104,6 +104,7 @@ The project is a git repository: `C:\code\cobol_framework` → `https://github.c
    `cd C:\code\cobol_framework` then `Expand-Archive -Path .\<name>.zip -DestinationPath . -Force; Remove-Item .\<name>.zip`), then `python build.py`, what to check, and a commit message (title, short list, ending with the Co-Authored-By / Claude-Session lines). **No git commands** (`add`/`commit`/`push`) — the user runs those.
 6. The user unpacks, checks, commits (and pushes). Each zip builds on the previous one, so each is committed before the next. Problems → a fixing zip.
 7. **Document as we go:** decisions and their reasons go into this file (§10), in the same zips.
+8. **Backward sweep after every step:** search all earlier pages (overview, primer, worked trace, diagrams, chapters, 73/74, appendices) for claims the new findings affect; fix them in the same zip; add every serious new risk to the change guide (73) with a link to the routine page; list each fix in the hand-over summary. Automated helpers used so far: VS Code link check, code-name check (every backticked `NAME-WITH-HYPHEN` must exist in the source), caption check (each `📄 … שורה N` must be near its code), Appendix A vs routing tables.
 
 ## 8. Current status & next steps
 
@@ -113,6 +114,7 @@ The project is a git repository: `C:\code\cobol_framework` → `https://github.c
 - **Step 0 (done, 2026-11-30):** links in the .md files, menu order, deterministic analyzer, this file updated.
 - **Step 1 — 81x loading (done, 2026-11-30):** pages 811–815; chapter 21 links to them; Appendix B corrected on `NETUNEY-MAKOR-LHD`.
 - **Step 2 — 82x capital gains (done, 2026-11-30):** pages 820, 823–826; 821 corrected (type 62 is not excluded from loss offset); chapter 22 corrected (same, and `M` = all appendices, not "the shared part") and linked.
+- **Sweep of 81x/82x (done, 2026-11-30):** Appendix A was missing all 67 `COD-TAV1` codes (added); `R009` does not feed spreading; primer/chapter 21 on `CBABEND` (batch only) and handler sizes; overview map rows; worked trace (appendix table arrives pre-filled); 74 (`IN-TAR-LEDA-G/I` = man/woman; code tables); diagram 17; chapter 24 named a non-existent paragraph `MATAN-HANACHA` (real: `HISHUV-HANACHA`); three wrong caption line numbers (22, 24, 25); change guide — loss-offset "order" claim was wrong (buckets are independent), `HACH-LHD` is not the only ledger writer, five new entries.
 - **Next: 83x preparation** (`SIKUMHACH-SHAHAR` → `RIKUZREVAHON` → `SIKUM-REVAHON`, `HACHANOT-HISHUV`, …), then 84x, 85x, 86x (`HACH-LHD-CHUL` goes with `HACH-LHD` in 86x).
 - **Then by subsystem, one zip per subsystem (or part), ~5–8 pages each:** 81x loading → 82x capital gains → 83x preparation → 84x engines → 85x finalisation → 86x shared utilities.
 - **Coverage tiers** (446 logic paragraphs is too many for one page each):
@@ -157,6 +159,7 @@ Other optional work: fold **Appendix B** generation into `tools/analyze.py` (cod
 | 2026-11-30 | Work moves to git + zips of changed files (§7). | Every change is reviewed and committed step by step. |
 | 2026-11-30 | Handler families get one page that explains the patterns, with counts and the special cases; the per-code table stays in Appendix A and is linked, not repeated. | 324 near-identical handlers don't deserve 324 pages; one source of truth for code→handler. |
 | 2026-11-30 | Zips carry source files only (no `site/`); the user runs `python build.py` after unpacking and commits the rebuilt `site/` too. No git commands in hand-over notes — only unpack command, checks and a commit message. | `site/` is generated; shipping it made every zip large. The user asked for this. |
+| 2026-11-30 | A backward sweep runs after every step (§7 item 8). | Findings in later routines often correct statements in earlier pages; without a sweep the set drifts out of sync. |
 | 2026-11-30 | Findings that come only from reading the code (not from a run) are written as such on the page. | Accuracy over ambition: e.g. the foreign-code loop in 814 must be verified before anyone relies on it. |
 
 ---

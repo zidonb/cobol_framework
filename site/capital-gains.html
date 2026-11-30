@@ -119,6 +119,7 @@
 
 4190  GO TO SIKUMHACH-SHAHAR
 </code></pre></figure>
+<p>(<code>HIPUS-HACH-LOKAVIL</code> עדיין רצה, אבל המתגים שהיא מדליקה כבר לא נקראים בשום מקום — ראו <a class="xref" href="azmai-gv.html">AZMAI-GV</a>.)</p>
 <p><code>PERFORM … VARYING</code> הוא מבנה הלולאה של COBOL. במקרה זה, <code>KLITAT-REVAHON</code> ו־<code>REVAH-AFT-KIZUZH</code> מופעלות פעם אחת לכל נספח.</p>
 <p>סדר העבודה הוא:</p>
 <ol>
@@ -209,7 +210,7 @@ ELSE
     COMPUTE REVAH-REALI-TAV(I) =
         REVAH-REALI-TAV(I) - HEFSED-REALI(I)
 </code></pre></figure>
-<p>כך נשמר קיזוז “מאותו סוג מול אותו סוג”, בהתאם לסדר שנקבע בתוכנית.</p>
+<p>כך נשמר קיזוז “מאותו סוג מול אותו סוג”. ארבעת הסלים בלתי תלויים זה בזה, ולכן סדר החוליות אינו משנה את התוצאה.</p>
 <blockquote>
 <p><strong>לעומק:</strong> <a class="xref" href="kizuz-hefsedim.html">RIKUZ / KIZUZ</a> — טבלת קודי הפעולה, שרשרת הנפילה, ומה קורה ליתרת הפסד.</p>
 </blockquote>
@@ -265,7 +266,7 @@ COMPUTE MAS-GAG-TAV(I) =
 <li>מצרפים את התוצאה לממוצע הכולל.</li>
 </ol>
 
-<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4268</div><pre><code class="language-cobol">BAHUZ-HAC-SACH-HAC(I) =
+<figure class="code-figure"><div class="code-caption">SHSHAZ22-Karin.TXT · שורה 4238</div><pre><code class="language-cobol">BAHUZ-HAC-SACH-HAC(I) =
     (רווח ריאלי בנספח / סך הרווח הריאלי הזכאי)
     * 100
 

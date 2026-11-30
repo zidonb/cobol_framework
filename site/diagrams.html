@@ -51,12 +51,13 @@
   R -.סדר.-&gt; R25 -.סדר.-&gt; SH -.סדר.-&gt; INF
 </div>
 <h2 id="לולאת-טעינת-השדות"><a class="h-anchor" href="#לולאת-טעינת-השדות">#</a>לולאת טעינת השדות</h2>
-<p>כל זוג <code>(קוד, ערך)</code> מנותב ל־handler שלו דרך <code>GO TO</code> מחושב. פירוט: <a class="xref" href="data-loading.html">חלק 1</a>.</p>
+<p>כל זוג <code>(קוד, ערך)</code> מנותב ל־handler שלו דרך <code>GO TO</code> מחושב. פירוט: <a class="xref" href="data-loading.html">חלק 1</a> ו־<a class="xref" href="teinat-sade.html">TEINAT-SADE</a>.</p>
 <div class="mermaid" dir="ltr">graph TD
-  T["TEINAT-SADE"] --&gt; C{"קוד = 000?"}
+  T["TEINAT-SADE"] --&gt; C{"קוד = 000 או J &gt; 66?"}
   C --&gt;|כן| CHUL["טעינת חו״ל"]
-  C --&gt;|לא| S["SEARCH COD-TAV"]
-  S --&gt; G["GO TO Rxxx · מחושב"]
+  C --&gt;|לא| S["SEARCH COD-TAV ואז COD-TAV1"]
+  S --&gt;|"נמצא · מקום N"| G["GO TO … DEPENDING ON · התווית ה־N"]
+  S --&gt;|"לא נמצא"| U["batch: CBABEND · אחרת: נפילה לחו״ל"]
   G --&gt; HN["handler: אחסון בשדה"]
   HN --&gt; T
 </div>

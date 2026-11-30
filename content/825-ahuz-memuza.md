@@ -90,7 +90,7 @@ HEM-60P.
 
 ## קישורים
 
-[חלק 2 §6.2](22-capital-gains.md#62-שגרות-הממוצע--bahuz-memuza-iahuz-memuza-mahuz-memuza) (הסיפור) · [REVAH-AFT-KIZUZH](824-revah-aft-kizuzh.md) (הצוברים והמתגים) · [AZMAI-GV](820-azmai-gv.md) · [חלק 4 §7](24-individual-engine.md#7-ההנחה-על-הכנסה-מיגיעה-אישית--befmas-sha-b--matan-hanacha) (הטבת גיל 60).
+[חלק 2 §6.2](22-capital-gains.md#62-שגרות-הממוצע--bahuz-memuza-iahuz-memuza-mahuz-memuza) (הסיפור) · [REVAH-AFT-KIZUZH](824-revah-aft-kizuzh.md) (הצוברים והמתגים) · [AZMAI-GV](820-azmai-gv.md) · [חלק 4 §7](24-individual-engine.md#7-ההנחה-על-הכנסה-מיגיעה-אישית--befmas-sha-b--hishuv-hanacha) (הטבת גיל 60).
 
 <!-- nav:start -->
 

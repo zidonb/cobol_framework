@@ -28,7 +28,7 @@ order: 74
 | `IN-ZEHUT-RASHUM` | 9(10) | ת״ז בן הזוג הרשום |
 | `IN-KOD-MIN-RASHUM` | 9 | מין הרשום (2=נקבה — מפעיל את החלפת המגדר) |
 | `IN-ZEHUT-BZ` / `IN-MIN-BZ` | 9(10)/9(2) | ת״ז ומין בן/בת הזוג |
-| `IN-TAR-LEDA-G` / `IN-TAR-LEDA-I` | 9(8) | תאריכי לידה (רשום / בן־זוג) |
+| `IN-TAR-LEDA-G` / `IN-TAR-LEDA-I` | 9(8) | תאריכי לידה — **גבר / אישה**, לא רשום / בן־זוג (מוסק מהקוד; ראו [KLIT-I1](811-klit-i1.md) ו־[SOF-TEINA](815-sof-teina.md)) |
 | `IN-MIS-YELADIM` | 9(2) | מספר ילדים |
 | `IN-TAR-DOCH` | 9(8) | תאריך הגשת הדוח |
 
@@ -39,7 +39,7 @@ order: 74
 | `IN-NIGRAROT` | OCCURS 64 | זוגות `(קוד, ערך)` של טופס 1301 (ראו [חלק 1](21-data-loading.md), [נספח א׳](90-appendix-field-codes.md)) |
 | `IN-NIGRAROT-CHUL` | OCCURS 40 | זוגות של נספח חו״ל |
 | `KOVEZ-NIS-REVHON-113` | — | נתוני נספחי רווח הון (כותרת + נספחים) |
-| `TAVLAT-ISKOT-HON` → `ISKAT-HON-TAV` | OCCURS 14 | טבלת עסקאות רווח הון |
+| `TAVLAT-ISKOT-HON` → `ISKAT-HON-TAV` | OCCURS 14 | טבלת עסקאות רווח הון — מגיעה **ממולאת** מהמערכת הקוראת; מספר הנספחים (`BNISPACHIM`, קוד 054) אינו נבדק מול 14 ([AZMAI-GV](820-azmai-gv.md)) |
 
 **הפלט (נכתב חזרה):**
 
@@ -103,8 +103,8 @@ order: 74
 |---|---|---|
 | `KHD` / `SHD` (מונה `NIGHD`) | יומן הפלט: `KHD`=קוד הנמקה, `SHD`=סכום | [נספח ב׳](91-appendix-output-codes.md) · `HACH-LHD` |
 | נספחי רווח הון (`REVAH-…-TAV` וכו׳) | לכל נספח: רווח ריאלי/אינפלציוני/25%/שינוי, בעלות (`SIMUN-RH-TAV`) | [חלק 2](22-capital-gains.md) |
-| `TAVLAT-GOVA-HACH-19/20/21` | טבלאות תקרות של שנים קודמות | [חלק 2](22-capital-gains.md) (פריסה) |
-| `TAVLAT-R-CODIM` / `COD-TAV` | טבלת מיפוי קוד־טופס ל־handler | [חלק 1](21-data-loading.md) |
+| `TAVLAT-GOVA-HACH-19/20/21` · `TAVLAT-MAS-PRISA` | תקרות המדרגות (2019–2021) ושיעורי המס (2017–2021) לפריסה | [פריסה](826-prisat-hon.md) |
+| `TAVLAT-R-CODIM` / `COD-TAV` (255) · `TAVLAT-R-CODIM1` / `COD-TAV1` (67) · `TAVLAT-R-CODIM-CHUL` / `COD-TAV-CHUL` (63) | טבלאות קודי הטופס. הקוד ה־N בטבלה ↔ התווית ה־N ברשימת ה־`GO TO`; שתי הטבלאות המקומיות **מלאות** | [TEINAT-SADE](812-teinat-sade.md) |
 
 ## כיצד להשתמש עם אינדקס השדות
 

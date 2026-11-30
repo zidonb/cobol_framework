@@ -178,7 +178,7 @@ BMAS
 
 לאחר ששני בני הזוג חושבו, התוכנית שומרת את התוצאה המלאה:
 
-`📄 SHSHAZ22-Karin.TXT · שורה 13756`
+`📄 SHSHAZ22-Karin.TXT · שורה 9635`
 
 ```cobol
 9635  MOVE RESHUMA

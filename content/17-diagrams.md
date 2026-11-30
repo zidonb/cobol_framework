@@ -75,14 +75,15 @@ graph LR
 
 ## לולאת טעינת השדות
 
-כל זוג `(קוד, ערך)` מנותב ל־handler שלו דרך `GO TO` מחושב. פירוט: [חלק 1](21-data-loading.md).
+כל זוג `(קוד, ערך)` מנותב ל־handler שלו דרך `GO TO` מחושב. פירוט: [חלק 1](21-data-loading.md) ו־[TEINAT-SADE](812-teinat-sade.md).
 
 ```mermaid
 graph TD
-  T["TEINAT-SADE"] --> C{"קוד = 000?"}
+  T["TEINAT-SADE"] --> C{"קוד = 000 או J > 66?"}
   C -->|כן| CHUL["טעינת חו״ל"]
-  C -->|לא| S["SEARCH COD-TAV"]
-  S --> G["GO TO Rxxx · מחושב"]
+  C -->|לא| S["SEARCH COD-TAV ואז COD-TAV1"]
+  S -->|"נמצא · מקום N"| G["GO TO … DEPENDING ON · התווית ה־N"]
+  S -->|"לא נמצא"| U["batch: CBABEND · אחרת: נפילה לחו״ל"]
   G --> HN["handler: אחסון בשדה"]
   HN --> T
 ```

@@ -150,7 +150,7 @@ PROCEDURE     DIVISION.    ← הקוד שרץ (שורה 2580)
 <p>שימו לב ל־<strong><code>ROUNDED</code></strong> — עיגול מפורש בחישוב כספי. הוא מופיע היכן שהחוק דורש עיגול, ולכן חשוב לא להסירו:</p>
 <pre><code class="language-cobol">COMPUTE MAS-INF-TAV ROUNDED = REVAH-INF-TAV * 0.1.   ← מס אינפלציוני 10%, מעוגל
 </code></pre>
-<p>ופקודה שכדאי להכיר: <strong><code>CALL 'CBABEND'</code></strong> — הפלת התוכנית ביודעין. התוכנית מעדיפה לעצור ברעש מאשר להמשיך עם נתון שהיא לא מבינה (למשל קוד־טופס לא מוכר).</p>
+<p>ופקודה שכדאי להכיר: <strong><code>CALL 'CBABEND'</code></strong> — הפלת התוכנית ביודעין. התוכנית מעדיפה לעצור ברעש מאשר להמשיך עם נתון שהיא לא מבינה (למשל קוד־טופס לא מוכר) — <strong>אבל רק בריצת batch</strong> (<code>MAKOR</code> = <code>BATC</code>/<code>INTR</code>). בכל מקור אחר אותן שורות מדולגות, והקוד ממשיך בנפילה — עם תוצאות לא צפויות (ראו <a class="xref" href="teinat-sade.html">TEINAT-SADE</a> ו־<a class="xref" href="teina-chul.html">TEINA-CHUL</a>).</p>
 <h2 id="8-כסף-ומספרים"><a class="h-anchor" href="#8-כסף-ומספרים">#</a>8. כסף ומספרים</h2>
 <p>כל הסכומים הם <strong>נקודה קבועה (fixed-point)</strong> בפורמט <code>COMP-3</code>, לרוב <code>PIC S9(13)</code> — עד 13 ספרות עם סימן. אין ייצוג float, ולכן אין שגיאות עיגול מצטברות כמו ב־float. אבל: העיגול הוא מפורש (<code>ROUNDED</code>) והנקודה העשרונית לרוב <em>מרומזת</em> (<code>V</code>), כך שערך "מאוחסן" עשוי לייצג סכום עם אגורות. כשמשנים חישוב כספי — שמרו על אותו טיפוס ועל אותה מדיניות עיגול.</p>
 <h2 id="9-הסביבה-cics-adabas-dfhcommarea"><a class="h-anchor" href="#9-הסביבה-cics-adabas-dfhcommarea">#</a>9. הסביבה: CICS, ADABAS, DFHCOMMAREA</h2>
@@ -166,13 +166,13 @@ PROCEDURE     DIVISION.    ← הקוד שרץ (שורה 2580)
 <ol>
 <li><strong>מצב גלובלי בכל מקום.</strong> אין scope. לפני שינוי שדה — חפשו כל שימוש בו. משתני עבודה כמו <code>AVODA-GV</code>, <code>EZ-HISHUV</code>, <code>EZ-*</code> ממוחזרים בעשרות מקומות.</li>
 <li><strong>סדר פיזי ≠ סדר ריצה.</strong> עקבו אחרי <code>PERFORM</code>/<code>GO TO</code>, לא אחרי מיקום בקובץ.</li>
-<li><strong><code>GO TO</code> ו־handlers "ארוזים".</strong> תווית כמו <code>R232</code> יכולה להופיע לפני רצף ארוך של handlers קטנים ועצמאיים; אל תניחו נפילה (fall-through) בין Paragraphs (ראו <a class="xref" href="data-loading.html">חלק 1</a>).</li>
+<li><strong><code>GO TO</code>, נפילה, ו"גודל" מטעה.</strong> כל handler מסתיים ב־<code>GO TO</code>; אל תניחו נפילה (fall-through) בין Paragraphs — ואל תוסיפו כזו. ובמפת הקוד, Paragraph עלול להיראות ארוך רק משום שאחריו באים Paragraphs ישנים <strong>מוערים</strong> (ראו <a class="xref" href="rnnn-handlers.html">Rnnn</a> (ד)).</li>
 <li><strong>אל תשברו את יישור העמודות.</strong> קוד מתחיל בעמודה 8/12; <code>*</code> בעמודה 7 = הערה. עורך שלא מודע ל־fixed-format עלול להרוס שורות.</li>
 <li><strong>כסף הוא <code>COMP-3</code> עם עיגול מפורש.</strong> שמרו על הטיפוס ועל <code>ROUNDED</code>.</li>
 <li><strong>שמות מתועתקים אינם אמינים.</strong> <code>BSHLITA</code> לא בהכרח "שליטה". קִראו את קוד־הטופס ובדקו ב<a class="xref" href="appendix-field-codes.html">נספח א׳</a>.</li>
 <li><strong>מוסכמת <code>B…</code> / <code>I…</code></strong> — בן זוג רשום / בן זוג אחר. מפתח הפענוח המרכזי (ראו <a class="xref" href="data-loading.html">חלק 1</a>).</li>
 <li><strong>קלט ≠ פלט בקודים.</strong> קודי טופס 1301 (קלט) שונים מקודי <code>kodNNN</code> (פלט). ראו <a class="xref" href="appendix-field-codes.html">נספח א׳</a>.</li>
-<li><strong>התוכנית נופלת ביודעין.</strong> <code>CALL 'CBABEND'</code> על קלט לא תקין — זו התנהגות מכוונת, לא באג.</li>
+<li><strong>התוכנית נופלת ביודעין — ב־batch.</strong> <code>CALL 'CBABEND'</code> על קלט לא תקין הוא התנהגות מכוונת, לא באג. אבל הבדיקות האלה תלויות ב־<code>MAKOR = 'BATC'/'INTR'</code>; במקור אחר הקלט השגוי עובר בשקט. ראו <a class="xref" href="change-guide.html">מדריך שינוי</a>.</li>
 </ol>
 <h2 id="איפה-להמשיך"><a class="h-anchor" href="#איפה-להמשיך">#</a>איפה להמשיך</h2>
 <p>עכשיו כשהשפה קריאה, המשיכו לפי סדר הקריאה: <a class="xref" href="data-loading.html">חלק 1</a> (טעינת נתונים) מראה את כל המנגנונים האלה — מבנה קבוע, מערכי <code>OCCURS</code>, <code>GO TO</code> מחושב, ומוסכמת <code>B/I</code> — בפעולה על קוד אמיתי.</p>

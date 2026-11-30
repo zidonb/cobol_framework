@@ -103,6 +103,8 @@ group: רמה 2
 4190  GO TO SIKUMHACH-SHAHAR
 ```
 
+(`HIPUS-HACH-LOKAVIL` עדיין רצה, אבל המתגים שהיא מדליקה כבר לא נקראים בשום מקום — ראו [AZMAI-GV](820-azmai-gv.md).)
+
 `PERFORM … VARYING` הוא מבנה הלולאה של COBOL. במקרה זה, `KLITAT-REVAHON` ו־`REVAH-AFT-KIZUZH` מופעלות פעם אחת לכל נספח.
 
 סדר העבודה הוא:
@@ -217,7 +219,7 @@ ELSE
         REVAH-REALI-TAV(I) - HEFSED-REALI(I)
 ```
 
-כך נשמר קיזוז “מאותו סוג מול אותו סוג”, בהתאם לסדר שנקבע בתוכנית.
+כך נשמר קיזוז “מאותו סוג מול אותו סוג”. ארבעת הסלים בלתי תלויים זה בזה, ולכן סדר החוליות אינו משנה את התוצאה.
 
 > **לעומק:** [RIKUZ / KIZUZ](823-kizuz-hefsedim.md) — טבלת קודי הפעולה, שרשרת הנפילה, ומה קורה ליתרת הפסד.
 
@@ -296,7 +298,7 @@ COMPUTE SACH-DIRAT-MEGORIM-MESHUT =
 2. מכפילים את חלקו באחוז הפטור של אותו נספח;
 3. מצרפים את התוצאה לממוצע הכולל.
 
-`📄 SHSHAZ22-Karin.TXT · שורה 4268`
+`📄 SHSHAZ22-Karin.TXT · שורה 4238`
 
 ```cobol
 BAHUZ-HAC-SACH-HAC(I) =
