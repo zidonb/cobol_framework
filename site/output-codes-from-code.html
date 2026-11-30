@@ -1,0 +1,1993 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>קודי פלט — מתוך הקוד · תיעוד SHSHAZ22</title><link rel="stylesheet" href="assets/style.css"></head><body><header class="topbar"><div class="brand"><div class="brand-logo">S22</div><div><div class="brand-title">תיעוד SHSHAZ22</div><div class="brand-sub">מפת מערכת וחישובי מס ב־COBOL</div></div></div><div class="top-actions"><button class="action-btn" data-search>⌕ חיפוש</button><button class="action-btn icon-btn" data-theme title="מצב תצוגה">◐</button><button class="action-btn mobile-menu">☰</button></div></header><aside class="docs-panel"><div class="panel-kicker">מסמכים</div><nav class="docs-list"><div class="nav-group">התחלה</div><a class="doc-link " href="start-here.html"><div class="doc-title">SHSHAZ22 — מדריך התחלה</div><div class="doc-level">קראו אותי ראשון</div></a><div class="nav-group">רמה 1</div><a class="doc-link " href="overview.html"><div class="doc-title">SHSHAZ22 — מבט־על</div><div class="doc-level">רמה 1</div></a><div class="nav-group">יסודות</div><a class="doc-link " href="cobol-primer.html"><div class="doc-title">SHSHAZ22 — COBOL למפתח/ת המודרני/ת</div><div class="doc-level">יסודות · רקע טכני</div></a><a class="doc-link " href="worked-trace.html"><div class="doc-title">SHSHAZ22 — מעקב מספרי — דוגמה מקצה לקצה</div><div class="doc-level">יסודות · הדגמה</div></a><a class="doc-link " href="diagrams.html"><div class="doc-title">SHSHAZ22 — תרשימי זרימה</div><div class="doc-level">יסודות · תרשימים</div></a><div class="nav-group">רמה 2</div><a class="doc-link " href="data-loading.html"><div class="doc-title">SHSHAZ22 — טעינת נתונים</div><div class="doc-level">רמה 2 · חלק 1</div></a><a class="doc-link " href="capital-gains.html"><div class="doc-title">SHSHAZ22 — רווחי הון</div><div class="doc-level">רמה 2 · חלק 2</div></a><a class="doc-link " href="preparation.html"><div class="doc-title">SHSHAZ22 — הכנות לחישוב</div><div class="doc-level">רמה 2 · חלק 3</div></a><a class="doc-link " href="individual-engine.html"><div class="doc-title">SHSHAZ22 — מנוע החישוב ליחיד</div><div class="doc-level">רמה 2 · חלק 4</div></a><a class="doc-link " href="separate-joint-engines.html"><div class="doc-title">SHSHAZ22 — חישוב נפרד ומאוחד</div><div class="doc-level">רמה 2 · חלק 5</div></a><a class="doc-link " href="foreign-finalisation.html"><div class="doc-title">SHSHAZ22 — תושב חוץ ושלב הסיום</div><div class="doc-level">רמה 2 · חלק 6</div></a><div class="nav-group">רמה 3</div><a class="doc-link " href="call-graph.html"><div class="doc-title">SHSHAZ22 — תרשים קריאות</div><div class="doc-level">רמה 3 · מבנה</div></a><a class="doc-link " href="paragraph-index.html"><div class="doc-title">SHSHAZ22 — אינדקס פסקאות</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="field-index.html"><div class="doc-title">SHSHAZ22 — אינדקס שדות (ניתוח השפעה)</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="change-guide.html"><div class="doc-title">SHSHAZ22 — מדריך שינוי — פסקאות קריטיות</div><div class="doc-level">רמה 3 · בטיחות שינוי</div></a><a class="doc-link " href="data-structures.html"><div class="doc-title">SHSHAZ22 — מילון מבני נתונים</div><div class="doc-level">רמה 3 · נתונים</div></a><a class="doc-link " href="coverage.html"><div class="doc-title">SHSHAZ22 — כיסוי התיעוד</div><div class="doc-level">רמה 3 · עיון</div></a><a class="doc-link " href="findings.html"><div class="doc-title">SHSHAZ22 — ממצאים — מה נראה שגוי, מת או מפתיע</div><div class="doc-level">רמה 3 · ממצאים</div></a><div class="nav-group">רמה 4 — פסקאות</div><a class="doc-link " href="klit-i1.html"><div class="doc-title">SHSHAZ22 — KLIT-I1 — פתיחה: אתחול, כותרת השומה וגיל פרישה</div><div class="doc-level">רמה 4 · פסקה · טעינה</div></a><a class="doc-link " href="teinat-sade.html"><div class="doc-title">SHSHAZ22 — TEINAT-SADE — לולאת טעינת השדות</div><div class="doc-level">רמה 4 · פסקה · טעינה</div></a><a class="doc-link " href="rnnn-handlers.html"><div class="doc-title">SHSHAZ22 — Rnnn — משפחת ה־handlers של טופס 1301</div><div class="doc-level">רמה 4 · משפחת פסקאות · טעינה</div></a><a class="doc-link " href="teina-chul.html"><div class="doc-title">SHSHAZ22 — TEINA-CHUL — לולאת נספח חו״ל וה־handlers‏ Cnnn</div><div class="doc-level">רמה 4 · פסקה + משפחה · טעינה</div></a><a class="doc-link " href="sof-teina.html"><div class="doc-title">SHSHAZ22 — SOF-TEINA — סיום הטעינה ורישום נתוני המקור</div><div class="doc-level">רמה 4 · פסקה · טעינה</div></a><a class="doc-link " href="azmai-gv.html"><div class="doc-title">SHSHAZ22 — AZMAI-GV — מנהל שלב רווחי ההון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="klitat-revahon.html"><div class="doc-title">SHSHAZ22 — KLITAT-REVAHON — קליטת נספח רווח הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="misui-hon.html"><div class="doc-title">SHSHAZ22 — MISUI-HON — מיסוי רווחי הון</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="kizuz-hefsedim.html"><div class="doc-title">SHSHAZ22 — RIKUZ / KIZUZ-HEFSEDIM-HON — ריכוז הפסדים וקיזוזם</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="revah-aft-kizuzh.html"><div class="doc-title">SHSHAZ22 — REVAH-AFT-KIZUZH — הרווח אחרי הקיזוז ודירת מגורים</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="ahuz-memuza.html"><div class="doc-title">SHSHAZ22 — BAHUZ / IAHUZ / MAHUZ-MEMUZA — ממוצע משוקלל של הפטור משבח</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="prisat-hon.html"><div class="doc-title">SHSHAZ22 — PRISAT-HON — פריסת רווח הון ומס לפי שנים קודמות</div><div class="doc-level">רמה 4 · פסקה · רווחי הון</div></a><a class="doc-link " href="sikumhach-shahar.html"><div class="doc-title">SHSHAZ22 — SIKUMHACH-SHAHAR + RIKUZREVAHON — כניסה לשלב ההכנות</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="sikum-revahon.html"><div class="doc-title">SHSHAZ22 — SIKUM-REVAHON — ריכוז רווחי ההון לפי בן זוג ושיעור</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="ez-rikuzhon.html"><div class="doc-title">SHSHAZ22 — EZ-RIKUZHON — הפעלת ההכנות וסכומי ההכנסה</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="hish-ovdan-kosher.html"><div class="doc-title">SHSHAZ22 — HISH-OVDAN-KOSHER — ניכוי ביטוח אובדן כושר עבודה</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="hish-kerenh.html"><div class="doc-title">SHSHAZ22 — HISH-KERENH — ניכוי הפקדה לקרן השתלמות לעצמאי</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="hem-hachanot.html"><div class="doc-title">SHSHAZ22 — HEM-HACHANOT — ריכוז הכנסות ובחירת מסלול ההכנה</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="hachanot-maslulim.html"><div class="doc-title">SHSHAZ22 — HACHANOT-YAHID / NIFRAD / MEUHAD — שלוש הכנות המסלול</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="hibur-rechush.html"><div class="doc-title">SHSHAZ22 — HIBUR-RECHUSH / SHTILA / SIDUR-SIMUN — שגרות העברת הרכוש</div><div class="doc-level">רמה 4 · משפחת פסקאות · הכנות</div></a><a class="doc-link " href="hishuv-ptorim.html"><div class="doc-title">SHSHAZ22 — HISHUV-PTORIM — פטורים על ריבית מפקדונות</div><div class="doc-level">רמה 4 · פסקה · הכנות</div></a><a class="doc-link " href="ex-sikumhach.html"><div class="doc-title">SHSHAZ22 — EX-SIKUMHACH — ניתוב למנוע החישוב</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="hishyahid-shahar.html"><div class="doc-title">SHSHAZ22 — HISHYAHID-SHAHAR — כניסה למנוע היחיד וניכויים</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="bef-b-sha.html"><div class="doc-title">SHSHAZ22 — BEF-B-SHA — שכבות ההכנסה וחישוב המס עליהן</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="masrout.html"><div class="doc-title">SHSHAZ22 — MASROUT — מס לפי מדרגות לכל קומת הכנסה</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="zik-family.html"><div class="doc-title">SHSHAZ22 — ZIK… — משפחת שגרות הזיכוי במנוע היחיד</div><div class="doc-level">רמה 4 · משפחה · מנועים</div></a><a class="doc-link " href="hishuv-hanacha.html"><div class="doc-title">SHSHAZ22 — HISHUV-HANACHA / HAN-GIL60 — המדרגות הנמוכות כהנחה</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="matan-knasot.html"><div class="doc-title">SHSHAZ22 — MATAN-KNASOT / HAFHET / SIKBAS-SHA — סיום מנוע היחיד</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="hishnif-shahar.html"><div class="doc-title">SHSHAZ22 — HISHNIF-SHAHAR — המנוע הנפרד (שני מעברים)</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="hishmesh-shahar.html"><div class="doc-title">SHSHAZ22 — HISHMESH-SHAHAR — המנוע המאוחד</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="hashvaa.html"><div class="doc-title">SHSHAZ22 — ההשוואה נפרד / מאוחד — איזו שומה נשמרת</div><div class="doc-level">רמה 4 · פסקה · מנועים</div></a><a class="doc-link " href="huzhish.html"><div class="doc-title">SHSHAZ22 — HUZHISH — מנוע תושב החוץ</div><div class="doc-level">רמה 4 · פסקה · סיום</div></a><a class="doc-link " href="hishuv-zikchul.html"><div class="doc-title">SHSHAZ22 — HISHUV-ZIKCHUL — זיכוי בגין מס ששולם בחו״ל</div><div class="doc-level">רמה 4 · משפחה · סיום</div></a><a class="doc-link " href="hacol.html"><div class="doc-title">SHSHAZ22 — HACOL — בסיס המקדמות והכנת הפלט</div><div class="doc-level">רמה 4 · פסקה · סיום</div></a><a class="doc-link " href="ktiva.html"><div class="doc-title">SHSHAZ22 — KTIVA — כתיבת הפלט וסוף התוכנית (ו־LINK-SHNSHUMA שלא רצה)</div><div class="doc-level">רמה 4 · פסקה · סיום</div></a><a class="doc-link " href="hach-lhd.html"><div class="doc-title">SHSHAZ22 — HACH-LHD — שמירת שורה בשומה</div><div class="doc-level">רמה 4 · פסקה · שירות משותף</div></a><a class="doc-link " href="gemyahid.html"><div class="doc-title">SHSHAZ22 — GEMYAHID / GEMNIFW — ניכוי גמל ופנסיה</div><div class="doc-level">רמה 4 · משפחה · שגרות עזר</div></a><a class="doc-link " href="chishuv-zik-bgemel.html"><div class="doc-title">SHSHAZ22 — CHISHUV-ZIK-BGEMEL / -IGEMEL — זיכוי על הפקדות לקצבה וביטוח</div><div class="doc-level">רמה 4 · פסקה · שגרות עזר</div></a><a class="doc-link " href="chishuv-zik-btoar.html"><div class="doc-title">SHSHAZ22 — CHISHUV-ZIK-BTOAR / -ITOAR — זיכוי על תואר אקדמי</div><div class="doc-level">רמה 4 · פסקה · שגרות עזר</div></a><a class="doc-link " href="nek-yeled-2012.html"><div class="doc-title">SHSHAZ22 — HISHUV-NEK-YELED-…-2012 — נקודות זיכוי לילדים לפי גיל</div><div class="doc-level">רמה 4 · משפחה · שגרות עזר</div></a><a class="doc-link " href="bhoradat-nik.html"><div class="doc-title">SHSHAZ22 — BHORADAT-NIK / IHORADAT-NIK — מי סופג את הניכויים</div><div class="doc-level">רמה 4 · משפחה · שגרות עזר</div></a><a class="doc-link " href="hach-lhd-rechush.html"><div class="doc-title">SHSHAZ22 — HACH-LHD-RECHUSH / HACH-LHD-CHUL — רישום רכוש וחו״ל ביומן</div><div class="doc-level">רמה 4 · פסקה · שגרות עזר</div></a><a class="doc-link " href="sikum-mas.html"><div class="doc-title">SHSHAZ22 — שגרות הסיכום — SICUM-MAS, SIKUMMAS, MASHON-TELEM ועוד</div><div class="doc-level">רמה 4 · משפחה · שגרות עזר</div></a><div class="nav-group">נספחים</div><a class="doc-link " href="appendix-field-codes.html"><div class="doc-title">SHSHAZ22 — נספח א׳ — מילון קודי שדות</div><div class="doc-level">נספח א׳</div></a><a class="doc-link " href="appendix-output-codes.html"><div class="doc-title">SHSHAZ22 — נספח ב׳ — מילון קודי פלט</div><div class="doc-level">נספח ב׳</div></a><a class="doc-link active" href="output-codes-from-code.html"><div class="doc-title">SHSHAZ22 — קודי פלט — מתוך הקוד</div><div class="doc-level">נספח ב׳ · נוצר מהקוד</div></a></nav><a class="all-docs" href="index.html">← לכל המסמכים</a></aside><aside class="toc-panel"><div class="toc-title">בעמוד זה</div><ol class="toc-list"><li class="h2"><a href="#איך-נבנה-הדף">איך נבנה הדף</a></li><li class="h2"><a href="#סיכום">סיכום</a></li><li class="h2"><a href="#בדיקת-הטבלה-בנספח-ב">בדיקת הטבלה בנספח ב׳</a></li><li class="h2"><a href="#כל-הקודים-שנכתבים-ישירות">כל הקודים שנכתבים ישירות</a></li><li class="h2"><a href="#קודי-קלט-שמהודהדים-ליומן">קודי קלט שמהודהדים ליומן</a></li><li class="h2"><a href="#במילון--ולא-נכתבים-בשום-דרך">במילון — ולא נכתבים בשום דרך</a></li></ol></aside><main class="main"><section class="paper"><header class="doc-head"><div class="doc-meta"><span class="status">עדכני</span><span>נספח ב׳ · נוצר מהקוד</span></div><h1>SHSHAZ22 — קודי פלט — מתוך הקוד</h1><h2>נספח ב׳ · נוצר מהקוד</h2><p class="doc-summary">תיעוד עברי של רכיב התוכנית, תוך שמירה על שמות השדות, הפסקאות ומספרי השורות בקוד המקור.</p><div class="doc-tools"><button class="tool-btn" data-print>הדפסה / PDF</button><button class="tool-btn" data-copy>העתקת קישור</button><span class="source-pill">מקור: 92-output-codes-from-code.md</span></div></header><article class="article"><h1 id="shshaz22--קודי-פלט-מה-התוכנית-כותבת-בפועל">SHSHAZ22 — קודי פלט: מה התוכנית כותבת בפועל</h1>
+<blockquote>
+<p><strong>מסמך זה נוצר אוטומטית</strong> על ידי <code>tools/analyze.py</code> מתוך קוד המקור ומתוך <a class="xref" href="appendix-output-codes.html">נספח ב׳</a>. אין לערוך אותו ידנית. הריצו מחדש את הכלי אחרי שינוי בקוד או ב<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>, ואחר כך את <code>build.py</code>.</p>
+</blockquote>
+<h2 id="איך-נבנה-הדף"><a class="h-anchor" href="#איך-נבנה-הדף">#</a>איך נבנה הדף</h2>
+<p><a class="xref" href="appendix-output-codes.html">נספח ב׳</a> מתחיל מהמילון הרשמי ושואל "מה המשמעות של קוד N". הדף הזה מתחיל מהקוד ושואל "אילו קודים התוכנית יכולה לרשום ליומן, איפה, ואיזה סכום לצידם". הכלי מוצא ארבע דרכים לכתוב ל־<code>KHD (NIGHD)</code>:</p>
+<ol>
+<li><strong>קבוע</strong> — <code>MOVE 836 TO KHD (NIGHD)</code>.</li>
+<li><strong>בסיס + n</strong> — <code>COMPUTE KHD (NIGHD) = SW-TAB + 18</code>. הבסיס הוא ה־<code>MOVE … TO SW-TAB</code> האחרון לפני השורה (600 או 700). בשגרות שאחרי המנועים (משורה 12070) הבסיס תלוי במי שקרא, ולכן נרשמים שניהם.</li>
+<li><strong>שכבת מס</strong> — <code>TABMAS-LHD</code> רושמת את המס של כל שכבה, לפי <code>SW-TAB</code> או <code>SW-TAB-NEW</code> (630/730) ומספר השכבה.</li>
+<li><strong>הד של קלט</strong> — <code>HACH-LHD</code> רושמת את קוד הקלט עצמו (<code>IN-NIG-COD</code>), ו־<code>HACH-LHD-CHUL</code> את קוד הקלט של חו״ל. קוד נחשב מהודהד אם ה־handler שלו (<code>Rnnn</code> / <code>Cnnn</code>, אחד לכל קוד — <a class="xref" href="rnnn-handlers.html">813</a>, <a class="xref" href="teina-chul.html">814</a>) מבצע את השגרה.</li>
+</ol>
+<p><strong>הסכום</strong> הוא מה שמועבר ל־<code>SHD (NIGHD)</code> באותה שורת יומן — לפני הקוד או אחריו. כשאין משמעות במילון, הוא הרמז הטוב ביותר.</p>
+<p><strong>המשמעות</strong> מועתקת מהמילון הרשמי, או מהטבלה של <a class="xref" href="appendix-output-codes.html">נספח ב׳</a> (מסומן <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em>). כשהיא לא מתאימה לסכום — למשל 032, שהמילון קורא לו "רווח של מוסד כספי" והתוכנית רושמת בו <code>BRIPUY</code> — <strong>הסכום קובע</strong>: מספר קוד פלט לא תמיד נושא את המשמעות של אותו מספר בטופס (<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>).</p>
+<blockquote>
+<p><strong>מגבלה:</strong> הכלי קורא את הקוד, לא מריץ אותו. קוד ברשימה הוא קוד ש<strong>יכול</strong> להירשם; אם הוא נרשם בפועל תלוי בתנאים שסביב השורה. סכום שהוא ביטוי (<code>AVODA-GV * (-1)</code>) מוצג כמו שהוא.</p>
+</blockquote>
+<h2 id="סיכום"><a class="h-anchor" href="#סיכום">#</a>סיכום</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th style="text-align:right">קודים</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>נכתבים כקבוע</td>
+<td style="text-align:right">172</td>
+</tr>
+<tr>
+<td>נכתבים כבסיס + n</td>
+<td style="text-align:right">58</td>
+</tr>
+<tr>
+<td>נכתבים כשכבת מס</td>
+<td style="text-align:right">42</td>
+</tr>
+<tr>
+<td><strong>סך הקודים שנכתבים ישירות</strong></td>
+<td style="text-align:right"><strong>272</strong></td>
+</tr>
+<tr>
+<td>מהם <strong>בלי משמעות</strong> במילון הרשמי או בטבלה של <a class="xref" href="appendix-output-codes.html">נספח ב׳</a></td>
+<td style="text-align:right"><strong>146</strong></td>
+</tr>
+<tr>
+<td>קודי קלט שמהודהדים (<code>R</code> / <code>C</code>)</td>
+<td style="text-align:right">189 / 63</td>
+</tr>
+<tr>
+<td>קודים במילון הרשמי</td>
+<td style="text-align:right">235</td>
+</tr>
+<tr>
+<td>מהם שהתוכנית לא כותבת בשום דרך</td>
+<td style="text-align:right">32</td>
+</tr>
+</tbody>
+</table>
+<h2 id="בדיקת-הטבלה-בנספח-ב"><a class="h-anchor" href="#בדיקת-הטבלה-בנספח-ב">#</a>בדיקת הטבלה בנספח ב׳</h2>
+<p>הטבלה "קודי הנמקה מחושבים" ב<a class="xref" href="appendix-output-codes.html">נספח ב׳</a> נכתבה ביד. הכלי משווה כל שורה בה לקוד: שהקוד הוא 600 + n, ש־<code>SW-TAB + n</code> קיים, שהשדות שהתיאור מזכיר הם הסכום שנרשם, ושהשיעור שבתיאור מופיע בנוסחה.</p>
+<p>✅ כל 31 השורות תואמות לקוד.</p>
+<p><strong>לא כל n נכתב בשני הבסיסים.</strong> במעבר של בן/בת הזוג בחישוב הנפרד (בסיס 700) לא נכתבים: 719, 720, 750, 751 — הם נכתבים רק בבסיס 600. ההסבר ב<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>.</p>
+<h2 id="כל-הקודים-שנכתבים-ישירות"><a class="h-anchor" href="#כל-הקודים-שנכתבים-ישירות">#</a>כל הקודים שנכתבים ישירות</h2>
+<p>לכל קוד: איך הוא נכתב, איפה (פסקה ושורה, ואחריהם הדף שמסביר את המקום), הסכום שלצידו, והמשמעות. "אין במילון" = הקוד לא מופיע במילון הרשמי, ולכן הסכום הוא הרמז היחיד.</p>
+<table>
+<thead>
+<tr>
+<th>קוד</th>
+<th>איך</th>
+<th>נכתב ב־ (ודף ההסבר)</th>
+<th>הסכום</th>
+<th>משמעות</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>001</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14565 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BCOR-ATZMAI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>002</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14662 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>ICOR-ATZMAI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>007</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14570 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BCOR-IDUD</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>013</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14667 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>ICOR-IDUD</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>030</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13951 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BLEUMI</code></td>
+<td>דמי ביטוח לאומי</td>
+</tr>
+<tr>
+<td>031</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13945 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BGEMEL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>032</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13968 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BRIPUY</code></td>
+<td>רווח של מוסד כספי</td>
+</tr>
+<tr>
+<td>035</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13949 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BZIKA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>036</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13956 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BZIKB</code></td>
+<td>לביטוח חיים</td>
+</tr>
+<tr>
+<td>038</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13966 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BZIKSP</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>045</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13960 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>FBPENSIA</code></td>
+<td>לקצבה כ"עמית שכיר"</td>
+</tr>
+<tr>
+<td>050</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15342 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACH35-050</code></td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>052</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15220 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACH35-052</code></td>
+<td>ריבית על ניירות ערך ומניות הניתנות לפדיון (החלק החייב בשיעור זה) - מס בשיעור של 35%</td>
+</tr>
+<tr>
+<td>053</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15416 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHMUGBAL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>055</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15336 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHDIV30-055</code></td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>057</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15422 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BPTORMK</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>059</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15159 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>EZ-NEHES059</code></td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>060</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15414 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BDIVIDEND</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>061</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15420 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BPATENT</code></td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>065</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15412 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BMAFT</code></td>
+<td>דמי מפתח</td>
+</tr>
+<tr>
+<td>067</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15354 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHRIB20-067</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>068</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14258 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE068</code></td>
+<td>הכנסה מעבודה במשמרות בתעשייה</td>
+</tr>
+<tr>
+<td>069</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14473 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE069</code></td>
+<td>הכנסה מעבודה במשמרות בתעשייה</td>
+</tr>
+<tr>
+<td>074</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15348 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHRIB10-074</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>076</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16003, <code>HEM-HISH</code> 16007 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>BHACHRIB10-076</code></td>
+<td>ריבית על פקדונות ותוכניות חיסכון</td>
+</tr>
+<tr>
+<td>078</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 15989, <code>HEM-HISH</code> 15993 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>BHACHRIB15-078</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>080</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13977 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IZIKA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>081</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13984 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IZIKB</code></td>
+<td>לביטוח חיים</td>
+</tr>
+<tr>
+<td>082</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13992 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IZIKSP</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>084</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13973 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IGEMEL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>086</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13988 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>FIPENSIA</code></td>
+<td>לקצבה כ"עמית שכיר"</td>
+</tr>
+<tr>
+<td>089</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13979 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>ILEUMI</code></td>
+<td>דמי ביטוח לאומי</td>
+</tr>
+<tr>
+<td>099</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14253 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>BCOR-SHLITA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>110</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14468 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>ICOR-SHLITA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>115</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15404 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>MILUIM-115</code></td>
+<td>סה"כ הוצאות עודפות</td>
+</tr>
+<tr>
+<td>126</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16017, <code>HEM-HISH</code> 16021 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>BHACHRIB20-126</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>141</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15331 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHDIV25-141</code></td>
+<td>דיבידנד ורווח ממניות</td>
+</tr>
+<tr>
+<td>142</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16031, <code>HEM-HISH</code> 16035 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>BHACHRIB25-142</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>149</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14243 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE149</code></td>
+<td>הכנסה ממפעל מאושר בחקלאות - בן זוג רשום</td>
+</tr>
+<tr>
+<td>150</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14550 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BESEK150</code></td>
+<td>הכנסה חייבת מיגיעה אישית מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>151</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14008 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BHACHLOKAVIL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>152</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14010 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BHACHLONIHEL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>157</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15359 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>BHACHRIB25-157</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>158</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14233 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>BAV158</code></td>
+<td>הכנסה ממשכורת/משכר עבודה</td>
+</tr>
+<tr>
+<td>159</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15164 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>EZ-NEHES159</code></td>
+<td>מ"חברת בית"</td>
+</tr>
+<tr>
+<td>162</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14012 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>BHACHLONIHELB</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>167</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15179 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>EZ-RIBIT167</code></td>
+<td>הכנסות אחרות שאינן מיגיעה אישית</td>
+</tr>
+<tr>
+<td>169</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14458 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE169</code></td>
+<td>הכנסה ממפעל מאושר בחקלאות - בן/בת זוג</td>
+</tr>
+<tr>
+<td>170</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14647 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>IESEK170</code></td>
+<td>הכנסה חייבת מיגיעה אישית מעסק או משלח יד</td>
+</tr>
+<tr>
+<td>171</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14022 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IHACHLOKAVIL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>172</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14448 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>IAV172</code></td>
+<td>הכנסה ממשכורת/משכר עבודה</td>
+</tr>
+<tr>
+<td>173</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15364 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVMUADAF-173</code></td>
+<td>דיבידנד ממפעל מועדף</td>
+</tr>
+<tr>
+<td>174</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15369 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVZARA-174</code></td>
+<td>דיבידנד רעיוני לבעל שליטה בחמי"ז</td>
+</tr>
+<tr>
+<td>175</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14024 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IHACHLONIHEL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>178</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 14026 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IHACHLONIHELB</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>194</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14248 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE194</code></td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>196</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14463 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE196</code></td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>200</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14560 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE200</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>225</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15389 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHDIRA225</code></td>
+<td>הכנסה משכר דירה בחו"ל</td>
+</tr>
+<tr>
+<td>227</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15394 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHHIMUR227</code></td>
+<td>הכנסה מהימורים, הגרלות ופרסים</td>
+</tr>
+<tr>
+<td>232</td>
+<td>קבוע</td>
+<td><code>NETUNEY-MAKOR-LHD</code> 13970 · <a class="xref" href="sof-teina.html">815</a></td>
+<td><code>IRIPUY</code></td>
+<td>להחזקת בן משפחה במוסד</td>
+</tr>
+<tr>
+<td>250</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14555 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE250</code></td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>254</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15427 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>NISPACHIM-B</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>267</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15169 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>EZ-RIBIT267</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>270</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14652 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE270</code></td>
+<td>תקבולים והחזרים חייבי מס</td>
+</tr>
+<tr>
+<td>300</td>
+<td>קבוע</td>
+<td><code>HISH-KERENH</code> 14657 · <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE300</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>301</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15184 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACBAIT-301</code></td>
+<td>מנכס בית</td>
+</tr>
+<tr>
+<td>302</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15189 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACBAIT-302</code></td>
+<td>מ"חברת בית"</td>
+</tr>
+<tr>
+<td>303</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15194 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACRIB-303</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>304</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15199 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACRIB-304</code></td>
+<td>מחברה משפחתית</td>
+</tr>
+<tr>
+<td>305</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15204 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACRIB-305</code></td>
+<td>הכנסות אחרות שאינן מיגיעה אישית</td>
+</tr>
+<tr>
+<td>308</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15226 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACHRIB10-308</code></td>
+<td>ריבית על ניירות ערך - בן/בת זוג</td>
+</tr>
+<tr>
+<td>310</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15241 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IMAFT-310</code></td>
+<td>דמי מפתח - בן/בת זוג</td>
+</tr>
+<tr>
+<td>311</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15246 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IDIVID-311</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>312</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15214 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACHDIV30-312</code></td>
+<td>דיבידנד לבעל מניות מהותי והכנסות אחרות</td>
+</tr>
+<tr>
+<td>313</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15310 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACMUG35-313</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>314</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15315 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IPATENT-314</code></td>
+<td>פטנט או הכנסה לאחר פטירה</td>
+</tr>
+<tr>
+<td>316</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16059, <code>HEM-HISH</code> 16063 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>IHACHRIB10-316</code></td>
+<td>ריבית על פקדונות ותוכניות חיסכון - בן/בת זוג</td>
+</tr>
+<tr>
+<td>317</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16045, <code>HEM-HISH</code> 16049 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>IHACHRIB15-317</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>320</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15384 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVMAHUTI-320</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>322</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15274 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVMAHUTI-322</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>325</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15252 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVMUADAF-325</code></td>
+<td>דיבידנד ממפעל מועדף</td>
+</tr>
+<tr>
+<td>326</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16073, <code>HEM-HISH</code> 16077 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>IHACHRIB20-326</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>328</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15231 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACHRIB20-328</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>329</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15399 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHPENSIA329</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>335</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15409 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>ENRGIA335</code></td>
+<td>הכנסה מהשכרת מקרקעין בהתאם לחוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>336</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15257 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>DIVZARA-336</code></td>
+<td>דיבידנד רעיוני לבעל שליטה בחמי"ז</td>
+</tr>
+<tr>
+<td>338</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15294 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHPENSIA338</code></td>
+<td>הכנסה לפי חוק חלוקה לחיסכון פנסיוני</td>
+</tr>
+<tr>
+<td>339</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15262 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>H339</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>340</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15268 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>H340</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>341</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15209 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACHDIV25-341</code></td>
+<td>דיבידנד ורווח ממניות</td>
+</tr>
+<tr>
+<td>342</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16087, <code>HEM-HISH</code> 16091 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>IHACHRIB25-342</code></td>
+<td>ריבית על פקדונות ותכניות חיסכון</td>
+</tr>
+<tr>
+<td>344</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15279 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHDIRA344</code></td>
+<td>הכנסה משכר דירה למגורים/חוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>345</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15284 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHDIRA345</code></td>
+<td>הכנסה משכר דירה בחו"ל</td>
+</tr>
+<tr>
+<td>346</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15289 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HACHHIMUR346</code></td>
+<td>הכנסה מהימורים, הגרלות ופרסים</td>
+</tr>
+<tr>
+<td>347</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15325 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>ENRGIA347</code></td>
+<td>הכנסה מהשכרת מקרקעין בהתאם לחוק אנרגיות מתחדשות</td>
+</tr>
+<tr>
+<td>354</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15430 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>NISPACHIM-I</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>355</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15374 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HALUKA355</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>356</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15379 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>HALUKA356</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>357</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15236 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>IHACHRIB25-357</code></td>
+<td>ריבית על ניירות ערך</td>
+</tr>
+<tr>
+<td>360</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15300 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>MILUIM-360</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>367</td>
+<td>קבוע</td>
+<td><code>HACH-LHD-RECHUSH</code> 15174 · <a class="xref" href="hach-lhd-rechush.html">867</a></td>
+<td><code>EZ-RIBIT367</code></td>
+<td>מחברה משפחתית</td>
+</tr>
+<tr>
+<td>501</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17620 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV401</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>503</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17625 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV403</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>504</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17630 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOVKIZVA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>505</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17635 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV405</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>506</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17640 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV406</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>508</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17645 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV408</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>511</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17593 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV411</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>512</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17598 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOVRIB</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>513</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17603 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOVDIV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>516</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17655 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV416</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>518</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17660 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV418</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>520</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-REGILIM</code> 17650 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV420</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>522</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17608 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV422</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>524</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17613 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV424</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>565</td>
+<td>קבוע</td>
+<td><code>SHMIRAT-ITROT-MEYUCHADIM</code> 17588 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKMOV465</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>578</td>
+<td>קבוע</td>
+<td><code>HISHUV-ZIKCHUL</code> 17154 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKCHANAZ</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>588</td>
+<td>קבוע</td>
+<td><code>HISHUV-ZIKCHUL</code> 17284 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIK188</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>598</td>
+<td>קבוע</td>
+<td><code>HISHUV-ZIKCHUL</code> 17244 · <a class="xref" href="hishuv-zikchul.html">851</a></td>
+<td><code>ZIKCHUL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>601</td>
+<td>שכבה 1</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (1)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>602</td>
+<td>שכבה 2</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (2)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>603</td>
+<td>שכבה 3</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (3)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>604</td>
+<td>שכבה 4</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (4)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>605</td>
+<td>שכבה 5</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (5)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>606</td>
+<td>שכבה 6</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (6)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>607</td>
+<td>שכבה 7</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (7)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>608</td>
+<td>שכבה 16</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (16)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>609</td>
+<td>שכבה 17</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (17)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>610</td>
+<td>שכבה 18</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (18)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>611</td>
+<td>שכבה 19</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (19)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>612</td>
+<td>שכבה 20</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (20)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>613</td>
+<td>שכבה 21</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (21)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>615</td>
+<td><code>SW-TAB</code> + 15</td>
+<td><code>BEFHEMSHECH</code> 5751, <code>BEFHEMSHECH-1</code> 9170, <code>BEFHEMSHECH-M</code> 11097 · <a class="xref" href="hishuv-hanacha.html">845</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>AVODA-GV * (-1)</code></td>
+<td>הנחה על הכנסה מעבודה (המדרגות 10/14/20) — <strong>ערך שלילי</strong> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>616</td>
+<td><code>SW-TAB</code> + 16</td>
+<td><code>MATAN-KNASOT</code> 6557, <code>BEFHEMSHECH1-SOF</code> 9199, <code>SANK1-2</code> 11124 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>AVODA-GV</code></td>
+<td>קנס אי־ניהול ספרים (20% מקוד 162, 10% מקוד 152) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>618</td>
+<td><code>SW-TAB</code> + 18</td>
+<td><code>MATAN-KNASOT</code> 6623, <code>BEFHEMSHECH1-SOF</code> 9264, <code>SANK1-2</code> 11190 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-BDIVIDEND * 0.15</code></td>
+<td>מס 15% על דיבידנד (<code>EZRA-BDIVIDEND</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>619</td>
+<td><code>SW-TAB</code> + 19</td>
+<td><code>MATAN-KNASOT</code> 6628, <code>BEFHEMSHECH1-SOF</code> 9269, <code>SANK1-2</code> 11195 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHMEUH123 * 0.40</code></td>
+<td>מס 40% על <code>HACHMEUH123</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>620</td>
+<td><code>SW-TAB</code> + 20</td>
+<td><code>MATAN-KNASOT</code> 6633, <code>BEFHEMSHECH1-SOF</code> 9274, <code>SANK1-2</code> 11200 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHKABLAN128 * 0.10</code></td>
+<td>מס 10% על <code>HACHKABLAN128</code> (קוד 128) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>621</td>
+<td><code>SW-TAB</code> + 21</td>
+<td><code>MATAN-KNASOT</code> 6638, <code>BEFHEMSHECH1-SOF</code> 9279, <code>SANK1-2</code> 11205 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHDIRA222 * 0.10</code></td>
+<td>מס 10% על שכר דירה למגורים (<code>HACHDIRA222</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>622</td>
+<td><code>SW-TAB</code> + 22</td>
+<td><code>MATAN-KNASOT</code> 6643, <code>BEFHEMSHECH1-SOF</code> 9284, <code>SANK1-2</code> 11210 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHDIRA225 * 0.15</code></td>
+<td>מס 15% על שכר דירה בחו״ל (<code>HACHDIRA225</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>623</td>
+<td><code>SW-TAB</code> + 23</td>
+<td><code>MATAN-KNASOT</code> 6648, <code>BEFHEMSHECH1-SOF</code> 9289, <code>SANK1-2</code> 11215 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHHIMUR227 * 0.35</code></td>
+<td>מס 35% על הימורים והגרלות (<code>HACHHIMUR227</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>624</td>
+<td><code>SW-TAB</code> + 24</td>
+<td><code>MATAN-KNASOT</code> 6653, <code>BEFHEMSHECH1-SOF</code> 9294, <code>SANK1-2</code> 11220 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB15-078 * 0.15</code></td>
+<td>מס 15% על ריבית (<code>EZRA-RIB15-078</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>625</td>
+<td><code>SW-TAB</code> + 25</td>
+<td><code>MATAN-KNASOT</code> 6658, <code>BEFHEMSHECH1-SOF</code> 9299, <code>SANK1-2</code> 11225 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB10-076 * 0.10</code></td>
+<td>מס 10% על ריבית (<code>EZRA-RIB10-076</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>626</td>
+<td><code>SW-TAB</code> + 26</td>
+<td><code>MATAN-KNASOT</code> 6663, <code>BEFHEMSHECH1-SOF</code> 9304, <code>SANK1-2</code> 11230 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB10-074 * 0.10</code></td>
+<td>מס 10% על ריבית (<code>EZRA-RIB10-074</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>627</td>
+<td><code>SW-TAB</code> + 27</td>
+<td><code>MATAN-KNASOT</code> 6668, <code>BEFHEMSHECH1-SOF</code> 9309, <code>SANK1-2</code> 11235 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>BHACHMUGBAL * 0.35</code> / <code>EZRA-BHACHMUGBAL * 0.35</code></td>
+<td>מס 35% על <code>BHACHMUGBAL</code> (קוד 053) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>628</td>
+<td><code>SW-TAB</code> + 28</td>
+<td><code>MATAN-KNASOT</code> 6673, <code>BEFHEMSHECH1-SOF</code> 9314, <code>SANK1-2</code> 11240 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB20-126 * 0.20</code></td>
+<td>מס 20% על ריבית (<code>EZRA-RIB20-126</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>629</td>
+<td><code>SW-TAB</code> + 29</td>
+<td><code>MATAN-KNASOT</code> 6678, <code>BEFHEMSHECH1-SOF</code> 9319, <code>SANK1-2</code> 11245 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB20-067 * 0.20</code></td>
+<td>מס 20% על ריבית (<code>EZRA-RIB20-067</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>630</td>
+<td>שכבה 8</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (8)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>631</td>
+<td>שכבה 9</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (9)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>632</td>
+<td>שכבה 10</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (10)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>633</td>
+<td>שכבה 11</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (11)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>634</td>
+<td>שכבה 12</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (12)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>635</td>
+<td>שכבה 13</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (13)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>636</td>
+<td>שכבה 14</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (14)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>637</td>
+<td>שכבה 15</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (15)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>650</td>
+<td><code>SW-TAB</code> + 50</td>
+<td><code>MATAN-KNASOT</code> 6683, <code>BEFHEMSHECH1-SOF</code> 9324, <code>SANK1-2</code> 11250 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACH229 * 0.70</code></td>
+<td>מס 70% על <code>HACH229</code> (קוד 229) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>651</td>
+<td><code>SW-TAB</code> + 51</td>
+<td><code>MATAN-KNASOT</code> 6688, <code>BEFHEMSHECH1-SOF</code> 9329, <code>SANK1-2</code> 11255 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHNEMANUT * MASMERAVI</code></td>
+<td>מס בשיעור המרבי (47%) על <code>HACHNEMANUT</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>652</td>
+<td><code>SW-TAB</code> + 52</td>
+<td><code>MATAN-KNASOT</code> 6694, <code>BEFHEMSHECH1-SOF</code> 9335, <code>SANK1-2</code> 11261 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-DIV25-141 * 0.25</code></td>
+<td>מס 25% על דיבידנד (<code>EZRA-DIV25-141</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>653</td>
+<td><code>SW-TAB</code> + 53</td>
+<td><code>MATAN-KNASOT</code> 6700, <code>BEFHEMSHECH1-SOF</code> 9340, <code>SANK1-2</code> 11266 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-DIV12-B231 * 0.12</code></td>
+<td>מס 12% על דיבידנד (<code>EZRA-DIV12-B231</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>654</td>
+<td><code>SW-TAB</code> + 54</td>
+<td><code>MATAN-KNASOT</code> 6705, <code>BEFHEMSHECH1-SOF</code> 9345, <code>SANK1-2</code> 11271 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB25-157 * 0.25</code></td>
+<td>מס 25% על ריבית (<code>EZRA-RIB25-157</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>655</td>
+<td><code>SW-TAB</code> + 55</td>
+<td><code>MATAN-KNASOT</code> 6710, <code>BEFHEMSHECH1-SOF</code> 9350, <code>SANK1-2</code> 11276 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-DIV30-055 * 0.30</code></td>
+<td>מס 30% על דיבידנד (<code>EZRA-DIV30-055</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>656</td>
+<td><code>SW-TAB</code> + 56</td>
+<td><code>MATAN-KNASOT</code> 6716, <code>BEFHEMSHECH1-SOF</code> 9355, <code>SANK1-2</code> 11281 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-RIB25-142 * 0.25</code></td>
+<td>מס 25% על ריבית (<code>EZRA-RIB25-142</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>657</td>
+<td><code>SW-TAB</code> + 57</td>
+<td><code>MATAN-KNASOT</code> 6569, <code>BEFHEMSHECH1-SOF</code> 9211, <code>SANK1-2</code> 11138 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>BYESEF</code></td>
+<td>מס יסף 3% (<code>BYESEF</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>658</td>
+<td><code>SW-TAB</code> + 58</td>
+<td><code>MATAN-KNASOT</code> 6722, <code>BEFHEMSHECH1-SOF</code> 9360, <code>SANK1-2</code> 11285 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-DIVMUADAF-173 * 0.20</code></td>
+<td>מס 20% על <code>EZRA-DIVMUADAF-173</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>659</td>
+<td><code>SW-TAB</code> + 59</td>
+<td><code>MATAN-KNASOT</code> 6728, <code>BEFHEMSHECH1-SOF</code> 9366, <code>SANK1-2</code> 11291 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>(EZRA-DIVZARA-174 * HEVMAS / 100)</code></td>
+<td>מס בשיעור <code>HEVMAS</code> (23%) על <code>EZRA-DIVZARA-174</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>660</td>
+<td><code>SW-TAB</code> + 60</td>
+<td><code>MATAN-KNASOT</code> 6733, <code>BEFHEMSHECH1-SOF</code> 9371, <code>SANK1-2</code> 11296 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>HACHPENSIA329 * 0.20</code></td>
+<td>מס 20% על <code>HACHPENSIA329</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>661</td>
+<td><code>SW-TAB</code> + 61</td>
+<td><code>MATAN-KNASOT</code> 6738, <code>BEFHEMSHECH1-SOF</code> 9376, <code>SANK1-2</code> 11301 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>ENRGIA335 * 0.31</code></td>
+<td>מס 31% על <code>ENRGIA335</code> (קוד 335) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>662</td>
+<td><code>SW-TAB</code> + 62</td>
+<td><code>MATAN-KNASOT</code> 6743, <code>BEFHEMSHECH1-SOF</code> 9381, <code>SANK1-2</code> 11306 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-DIVMAHUTI-320 * 0.25</code></td>
+<td>מס 25% על <code>EZRA-DIVMAHUTI-320</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>663</td>
+<td><code>SW-TAB</code> + 63</td>
+<td><code>MATAN-KNASOT</code> 6748, <code>BEFHEMSHECH1-SOF</code> 9386, <code>SANK1-2</code> 11311 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-HALUKA355 * 0.25</code></td>
+<td>מס 25% על <code>EZRA-HALUKA355</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>664</td>
+<td><code>SW-TAB</code> + 64</td>
+<td><code>MATAN-KNASOT</code> 6753, <code>BEFHEMSHECH1-SOF</code> 9391, <code>SANK1-2</code> 11316 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-HALUKA356 * 0.30</code></td>
+<td>מס 30% על <code>EZRA-HALUKA356</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>665</td>
+<td><code>SW-TAB</code> + 65</td>
+<td><code>MATAN-KNASOT</code> 6758, <code>BEFHEMSHECH1-SOF</code> 9396, <code>SANK1-2</code> 11321 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>MILUIM-115 * 0.25</code></td>
+<td>מס 25% על <code>MILUIM-115</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>666</td>
+<td><code>SW-TAB</code> + 66</td>
+<td><code>MATAN-KNASOT</code> 6763, <code>BEFHEMSHECH1-SOF</code> 9401, <code>SANK1-2</code> 11326 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EZRA-BHACH35-050 * 0.35</code></td>
+<td>מס 35% על <code>EZRA-BHACH35-050</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em></td>
+</tr>
+<tr>
+<td>701</td>
+<td>שכבה 1</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (1)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>702</td>
+<td>שכבה 2</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (2)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>703</td>
+<td>שכבה 3</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (3)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>704</td>
+<td>שכבה 4</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (4)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>705</td>
+<td>שכבה 5</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (5)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>706</td>
+<td>שכבה 6</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (6)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>707</td>
+<td>שכבה 7</td>
+<td><code>TABMAS-LHD</code> 13741 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (7)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>708</td>
+<td>שכבה 16</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (16)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>709</td>
+<td>שכבה 17</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (17)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>710</td>
+<td>שכבה 18</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (18)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>711</td>
+<td>שכבה 19</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (19)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>712</td>
+<td>שכבה 20</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (20)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>713</td>
+<td>שכבה 21</td>
+<td><code>TABMAS-LHD</code> 13749 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (21)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>715</td>
+<td><code>SW-TAB</code> + 15</td>
+<td><code>BEFHEMSHECHW</code> 7909 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>AVODA-GV * (-1)</code></td>
+<td>הנחה על הכנסה מעבודה (המדרגות 10/14/20) — <strong>ערך שלילי</strong> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>716</td>
+<td><code>SW-TAB</code> + 16</td>
+<td><code>MATAN-KNASOT-I</code> 7939 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>AVODA-GV</code></td>
+<td>קנס אי־ניהול ספרים (20% מקוד 162, 10% מקוד 152) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>718</td>
+<td><code>SW-TAB</code> + 18</td>
+<td><code>MATAN-KNASOT-I</code> 8001 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-IDIVIDEND * 0.15</code></td>
+<td>מס 15% על דיבידנד (<code>EZRA-BDIVIDEND</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>721</td>
+<td><code>SW-TAB</code> + 21</td>
+<td><code>MATAN-KNASOT-I</code> 8006 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>HACHDIRA344 * 0.10</code></td>
+<td>מס 10% על שכר דירה למגורים (<code>HACHDIRA222</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>722</td>
+<td><code>SW-TAB</code> + 22</td>
+<td><code>MATAN-KNASOT-I</code> 8011 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>HACHDIRA345 * 0.15</code></td>
+<td>מס 15% על שכר דירה בחו״ל (<code>HACHDIRA225</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>723</td>
+<td><code>SW-TAB</code> + 23</td>
+<td><code>MATAN-KNASOT-I</code> 8016 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>HACHHIMUR346 * 0.35</code></td>
+<td>מס 35% על הימורים והגרלות (<code>HACHHIMUR227</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>724</td>
+<td><code>SW-TAB</code> + 24</td>
+<td><code>MATAN-KNASOT-I</code> 8021 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB15-317 * 0.15</code></td>
+<td>מס 15% על ריבית (<code>EZRA-RIB15-078</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>725</td>
+<td><code>SW-TAB</code> + 25</td>
+<td><code>MATAN-KNASOT-I</code> 8026 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB10-316 * 0.10</code></td>
+<td>מס 10% על ריבית (<code>EZRA-RIB10-076</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>726</td>
+<td><code>SW-TAB</code> + 26</td>
+<td><code>MATAN-KNASOT-I</code> 8031 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB10-308 * 0.10</code></td>
+<td>מס 10% על ריבית (<code>EZRA-RIB10-074</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>727</td>
+<td><code>SW-TAB</code> + 27</td>
+<td><code>MATAN-KNASOT-I</code> 8036 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>HACMUG35-313 * 0.35</code></td>
+<td>מס 35% על <code>BHACHMUGBAL</code> (קוד 053) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>728</td>
+<td><code>SW-TAB</code> + 28</td>
+<td><code>MATAN-KNASOT-I</code> 8041 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB20-326 * 0.20</code></td>
+<td>מס 20% על ריבית (<code>EZRA-RIB20-126</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>729</td>
+<td><code>SW-TAB</code> + 29</td>
+<td><code>MATAN-KNASOT-I</code> 8046 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB20-328 * 0.20</code></td>
+<td>מס 20% על ריבית (<code>EZRA-RIB20-067</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>730</td>
+<td>שכבה 8</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (8)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>731</td>
+<td>שכבה 9</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (9)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>732</td>
+<td>שכבה 10</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (10)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>733</td>
+<td>שכבה 11</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (11)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>734</td>
+<td>שכבה 12</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (12)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>735</td>
+<td>שכבה 13</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (13)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>736</td>
+<td>שכבה 14</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (14)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>737</td>
+<td>שכבה 15</td>
+<td><code>TABMAS-LHD</code> 13745 · <a class="xref" href="sikum-mas.html">868</a></td>
+<td><code>MASTABB1 (15)</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>752</td>
+<td><code>SW-TAB</code> + 52</td>
+<td><code>MATAN-KNASOT-I</code> 8051 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-DIV25-341 * 0.25</code></td>
+<td>מס 25% על דיבידנד (<code>EZRA-DIV25-141</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>753</td>
+<td><code>SW-TAB</code> + 53</td>
+<td><code>MATAN-KNASOT-I</code> 8056 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-DIV12-I231 * 0.12</code></td>
+<td>מס 12% על דיבידנד (<code>EZRA-DIV12-B231</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>754</td>
+<td><code>SW-TAB</code> + 54</td>
+<td><code>MATAN-KNASOT-I</code> 8061 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB25-357 * 0.25</code></td>
+<td>מס 25% על ריבית (<code>EZRA-RIB25-157</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>755</td>
+<td><code>SW-TAB</code> + 55</td>
+<td><code>MATAN-KNASOT-I</code> 8066 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-DIV30-312 * 0.30</code></td>
+<td>מס 30% על דיבידנד (<code>EZRA-DIV30-055</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>756</td>
+<td><code>SW-TAB</code> + 56</td>
+<td><code>MATAN-KNASOT-I</code> 8071 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-RIB25-342 * 0.25</code></td>
+<td>מס 25% על ריבית (<code>EZRA-RIB25-142</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>757</td>
+<td><code>SW-TAB</code> + 57</td>
+<td><code>MATAN-KNASOT-I</code> 7951 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>IYESEF</code></td>
+<td>מס יסף 3% (<code>BYESEF</code>) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>758</td>
+<td><code>SW-TAB</code> + 58</td>
+<td><code>MATAN-KNASOT-I</code> 8076 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-DIVMUADAF-325 * 0.20</code></td>
+<td>מס 20% על <code>EZRA-DIVMUADAF-173</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>759</td>
+<td><code>SW-TAB</code> + 59</td>
+<td><code>MATAN-KNASOT-I</code> 8082 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>(EZRA-DIVZARA-336 * HEVMAS / 100)</code></td>
+<td>מס בשיעור <code>HEVMAS</code> (23%) על <code>EZRA-DIVZARA-174</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>760</td>
+<td><code>SW-TAB</code> + 60</td>
+<td><code>MATAN-KNASOT-I</code> 8087 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>HACHPENSIA338 * 0.20</code></td>
+<td>מס 20% על <code>HACHPENSIA329</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>761</td>
+<td><code>SW-TAB</code> + 61</td>
+<td><code>MATAN-KNASOT-I</code> 8092 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>ENRGIA347 * 0.31</code></td>
+<td>מס 31% על <code>ENRGIA335</code> (קוד 335) <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>762</td>
+<td><code>SW-TAB</code> + 62</td>
+<td><code>MATAN-KNASOT-I</code> 8097 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-DIVMAHUTI-322 * 0.25</code></td>
+<td>מס 25% על <code>EZRA-DIVMAHUTI-320</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>763</td>
+<td><code>SW-TAB</code> + 63</td>
+<td><code>MATAN-KNASOT-I</code> 8102 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-HALUKA339 * 0.25</code></td>
+<td>מס 25% על <code>EZRA-HALUKA355</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>764</td>
+<td><code>SW-TAB</code> + 64</td>
+<td><code>MATAN-KNASOT-I</code> 8107 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-HALUKA340 * 0.30</code></td>
+<td>מס 30% על <code>EZRA-HALUKA356</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>765</td>
+<td><code>SW-TAB</code> + 65</td>
+<td><code>MATAN-KNASOT-I</code> 8112 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>MILUIM-360 * 0.25</code></td>
+<td>מס 25% על <code>MILUIM-115</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>766</td>
+<td><code>SW-TAB</code> + 66</td>
+<td><code>MATAN-KNASOT-I</code> 8117 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>EZRA-IHACH35-052 * 0.35</code></td>
+<td>מס 35% על <code>EZRA-BHACH35-050</code> <em>(<a class="xref" href="appendix-output-codes.html">נספח ב׳</a>)</em> — בן/בת הזוג</td>
+</tr>
+<tr>
+<td>812</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14228 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>BKOSHER-HAF</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>821</td>
+<td>קבוע</td>
+<td><code>ZIKBACKWORK</code> 5610, <code>ZIKBACKWORK-1</code> 9017, <code>ZIKBACKWORK-2</code> 10838 · <a class="xref" href="zik-family.html">844</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>AVODA-GV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>825</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14090, <code>HISH-KERENH</code> 14516 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE250</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>826</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16024 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-126</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>827</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16038 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-142</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>828</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14187 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE194</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>836</td>
+<td>קבוע</td>
+<td><code>HISH-ZIKB</code> 5647, <code>HISH-ZIKB-1</code> 9061, <code>HISH-ZIKB-M</code> 10881, <code>HISH-ZIKB-3</code> 12016 · <a class="xref" href="chishuv-zik-bgemel.html">863</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a>, <a class="xref" href="huzhish.html">850</a></td>
+<td><code>ZIK-45</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>837</td>
+<td>קבוע</td>
+<td><code>ZIKCX</code> 5684, <code>ZIKCX-1</code> 9101, <code>ZIKCX-2</code> 10921, <code>ZIKCX-3</code> 12053 · <a class="xref" href="zik-family.html">844</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="huzhish.html">850</a></td>
+<td><code>BZIKC-MOV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>838</td>
+<td>קבוע</td>
+<td><code>ZIKCRET</code> 5691, <code>ZIKCRET-1</code> 9108, <code>ZIKCRET-2</code> 10927, <code>ZIKCRET-3</code> 12059 · <a class="xref" href="zik-family.html">844</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a>, <a class="xref" href="huzhish.html">850</a></td>
+<td><code>BZIKSP</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>844</td>
+<td>קבוע</td>
+<td><code>SIKBAS-SHA</code> 6887, <code>SIKBAS-SHASF-1</code> 9517, <code>HAFHETSF-3</code> 11454 · <a class="xref" href="matan-knasot.html">846</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>MAS-KASPI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>849</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14120 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE149</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>850</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14060, <code>HISH-KERENH</code> 14509 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BESEK150</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>851</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14134, <code>HISH-KERENH</code> 14530 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BCOR-ATZMAI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>857</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14075, <code>HISH-KERENH</code> 14537 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>BCOR-IDUD</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>858</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14157 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>BAV158</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>859</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14202 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>BCOR-SHLITA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>860</td>
+<td>קבוע</td>
+<td><code>EZ-RIKUZHON</code> 4655 · <a class="xref" href="ez-rikuzhon.html">832</a></td>
+<td><code>PTOR-BEFOAL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>861</td>
+<td>קבוע</td>
+<td><code>PTOR-MEUT-YECHOLET</code> 16122 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>PTOR-MEUT</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>862</td>
+<td>קבוע</td>
+<td><code>H-PTOR-GIL</code> 16145 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>PTOR-GIL</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>863</td>
+<td>קבוע</td>
+<td><code>H-PTOR-KIZVA</code> 16221 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>PTOR-KIZVA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>868</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14217 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE068</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>876</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16010 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-076</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>878</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 15996 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-078</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>881</td>
+<td>קבוע</td>
+<td><code>CHISHUV-ZIK-BTOAR</code> 13375 · <a class="xref" href="chishuv-zik-btoar.html">864</a></td>
+<td><code>AVODA-GV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>886</td>
+<td>קבוע</td>
+<td><code>ZIKCHOZER</code> 5225, <code>ZIKCHOZER-1</code> 8540, <code>ZIKCHOZER-2</code> 10333 · <a class="xref" href="zik-family.html">844</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>BCHOZER</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>887</td>
+<td>קבוע</td>
+<td><code>HISH-ZIKB</code> 5652, <code>HISH-ZIKB-1</code> 9066, <code>HISH-ZIKB-M</code> 10886, <code>HISH-ZIKB-3</code> 12021 · <a class="xref" href="chishuv-zik-bgemel.html">863</a>, <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a>, <a class="xref" href="huzhish.html">850</a></td>
+<td><code>BZIK-NOSAF</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>888</td>
+<td>קבוע</td>
+<td><code>EZ-RIKUZHON</code> 4621 · <a class="xref" href="ez-rikuzhon.html">832</a></td>
+<td><code>SACH-RAGIL-213-313</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>889</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14105, <code>HISH-KERENH</code> 14523 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE200</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>913</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14443 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>IKOSHER-HAF</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>916</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16066 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-316</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>917</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16052 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-317</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>922</td>
+<td>קבוע</td>
+<td><code>IZIKBACKWORK</code> 7757 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>AVODA-GV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>926</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16080 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-326</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>927</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14306, <code>HISH-KERENH</code> 14613 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE270</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>928</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14402 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE196</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>937</td>
+<td>קבוע</td>
+<td><code>ZIKCI</code> 7852 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>IZIKC-MOV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>942</td>
+<td>קבוע</td>
+<td><code>HEM-HISH</code> 16094 · <a class="xref" href="hishuv-ptorim.html">838</a></td>
+<td><code>SHMOR-342</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>968</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14432 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE069</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>969</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14335 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>SADE169</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>970</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14275, <code>HISH-KERENH</code> 14606 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>IESEK170</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>971</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14350, <code>HISH-KERENH</code> 14627 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>ICOR-ATZMAI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>972</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14372 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>IAV172</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>977</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14291, <code>HISH-KERENH</code> 14634 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>ICOR-IDUD</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>979</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14417 · <a class="xref" href="hish-ovdan-kosher.html">833</a></td>
+<td><code>ICOR-SHLITA</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>981</td>
+<td>קבוע</td>
+<td><code>HISH-IZIKB</code> 7807 · <a class="xref" href="chishuv-zik-bgemel.html">863</a></td>
+<td><code>ZIK-45</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>982</td>
+<td>קבוע</td>
+<td><code>ZIKUIW</code> 7818 · <a class="xref" href="hishnif-shahar.html">847</a></td>
+<td><code>IZIKSP</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>987</td>
+<td>קבוע</td>
+<td><code>HISH-IZIKB</code> 7812 · <a class="xref" href="chishuv-zik-bgemel.html">863</a></td>
+<td><code>IZIK-NOSAF</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>988</td>
+<td>קבוע</td>
+<td><code>EZ-RIKUZHON</code> 4639 · <a class="xref" href="ez-rikuzhon.html">832</a></td>
+<td><code>SACH-RAGIL-213-313</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>989</td>
+<td>קבוע</td>
+<td><code>HISH-OVDAN-KOSHER</code> 14321, <code>HISH-KERENH</code> 14620 · <a class="xref" href="hish-ovdan-kosher.html">833</a>, <a class="xref" href="hish-kerenh.html">834</a></td>
+<td><code>SADE300</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>992</td>
+<td>קבוע</td>
+<td><code>CHISHUV-ZIK-ITOAR</code> 13444 · <a class="xref" href="chishuv-zik-btoar.html">864</a></td>
+<td><code>AVODA-GV</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>996</td>
+<td>קבוע</td>
+<td><code>ZIKCHOZERI</code> 7230, <code>ZIKCHOZERI-1</code> 10233 · <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>ICHOZER</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+<tr>
+<td>997</td>
+<td>קבוע</td>
+<td><code>ZIKGARUSHI1</code> 7192, <code>ZIKIGARUSH1-1</code> 10195 · <a class="xref" href="hishnif-shahar.html">847</a>, <a class="xref" href="hishmesh-shahar.html">848</a></td>
+<td><code>EGARUSHI</code></td>
+<td><strong>אין במילון</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="קודי-קלט-שמהודהדים-ליומן"><a class="h-anchor" href="#קודי-קלט-שמהודהדים-ליומן">#</a>קודי קלט שמהודהדים ליומן</h2>
+<p>הקודים האלה נרשמים ליומן בדיוק כפי שהגיעו בקלט (קוד הפלט = קוד הקלט). מסומן ב־* — קוד שאינו במילון הרשמי.</p>
+<p><strong>מטופס 1301 (189):</strong> 004*, 005, 006, 008*, 009, 010*, 011, 012, 014, 018, 019, 022*, 024, 026*, 032, 037, 046, 048, 051, 066*, 073*, 077*, 096, 100*, 101, 102, 105, 106, 107, 108, 109, 111, 112, 113, 114, 116, 117, 118, 119, 120, 124, 125*, 130, 134*, 135, 136, 137, 138, 139, 140, 143, 144, 145*, 146*, 147*, 153*, 154*, 163, 164*, 176*, 177*, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190*, 195, 197*, 198*, 201, 202, 203*, 204, 205, 206, 207, 208, 210, 211, 212, 213, 214, 216, 217, 218, 219, 220, 223*, 224*, 226, 228, 229, 230*, 231*, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 248, 249, 251*, 252*, 253, 255*, 257, 258, 259, 260*, 262*, 263, 264*, 265*, 266*, 268, 269, 271, 272, 273, 274, 275, 276, 277, 278*, 280, 281*, 284, 285, 286, 287, 288, 289*, 290, 291*, 292, 294, 295, 296, 297, 298, 299, 306*, 307, 309, 318*, 319, 323, 324*, 327, 330*, 331, 332, 333*, 334*, 337, 343, 348*, 349*, 350, 351, 352*, 353*, 358, 359*, 361, 362, 363*, 364, 365, 366, 368*, 369, 370, 371*, 372</p>
+<p><strong>מנתוני חו״ל (63):</strong> 401*, 402*, 403*, 404*, 405*, 406*, 407*, 408*, 410*, 411*, 412*, 413*, 414*, 415*, 416*, 417*, 418*, 420*, 422*, 423*, 424*, 427*, 428*, 429*, 431*, 438*, 439*, 442*, 443*, 445*, 448*, 450*, 451*, 452*, 453*, 454*, 455*, 457*, 458*, 459*, 460*, 461*, 462*, 463*, 464*, 465*, 466*, 467*, 468*, 469*, 470*, 472*, 473*, 474*, 475*, 476*, 477*, 478*, 479*, 480*, 481*, 482*, 493*</p>
+<h2 id="במילון--ולא-נכתבים-בשום-דרך"><a class="h-anchor" href="#במילון--ולא-נכתבים-בשום-דרך">#</a>במילון — ולא נכתבים בשום דרך</h2>
+<p>קודים שבמילון הרשמי, שהתוכנית לא כותבת לא כקבוע, לא כבסיס + n, לא כשכבה ולא כהד. ייתכן שהם שייכים לשנים אחרות או למערכת אחרת שמשתמשת באותו מילון.</p>
+<p>015, 016, 017, 023, 034, 040, 041, 042, 043, 044, 054, 056, 064, 070, 079, 088, 091, 097, 128, 131, 132, 148, 155, 160, 166, 179, 191, 199, 209, 222, 256, 279</p>
+<hr/>
+<p><em>נוצר מ־SHSHAZ22-Karin.TXT ומ־91-appendix-output-codes.md</em></p>
+<nav class="pager"><a href="appendix-output-codes.html">→ נספח ב׳ — מילון קודי פלט</a><span></span></nav><div class="footer">תיעוד SHSHAZ22 · נבנה אוטומטית מקובצי Markdown</div></article></section></main><div class="search-dialog"><div class="search-box"><input id="global-search" placeholder="חיפוש בכל התיעוד…" autocomplete="off"><div class="search-hint">חיפוש בכותרות ובתוכן כל המסמכים</div><div class="search-results"></div></div></div><script src="assets/app.js"></script></body></html>

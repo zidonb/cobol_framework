@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 analyze.py — reads the COBOL source and regenerates the reference docs
-(call graph, paragraph index, field index, coverage) into content/. Ship-and-regenerate so the
+(call graph, paragraph index, field index, coverage, output codes) into content/. Ship-and-regenerate so the
 reference never drifts from the code.
 
 Usage:  python tools/analyze.py [path/to/SHSHAZ22-Karin.TXT]
@@ -138,6 +138,7 @@ def main():
     (ROOT/'tools'/'callgraph.json').write_bytes(json.dumps(out,ensure_ascii=False).encode('utf-8'))
     emit(proc, spans, callers, callees, pc, gc, writes, reads, src)
     emit_coverage(spans, src)
+    emit_output_codes(lines, spans, callees, src)
 
 
 
@@ -372,6 +373,249 @@ def emit_coverage(spans, src):
     (ROOT / 'content' / '75-coverage.md').write_bytes(''.join(o).encode('utf-8'))  # LF on every OS
     print(f"emitted 75-coverage  (named={cnt['named']}, range={cnt['range']}, "
           f"exit={cnt['exit']}, none={cnt['none']}, total={total})")
+
+
+# --------------------------------------------------------- output-code page
+# Every place the program writes a reason code to the output journal KHD(NIGHD).
+KHD_LIT = re.compile(r'MOVE +(\d{1,3}) +TO +KHD *\( *NIGHD *\)')
+KHD_OFF = re.compile(r'KHD *\( *NIGHD *\) *= *(SW-TAB(?:-NEW)?) *\+ *(\d+)\b(?! *[-+])')
+KHD_LAYER = re.compile(r'KHD *\( *NIGHD *\) *= *(SW-TAB(?:-NEW)?) *\+ *I-TAB *(?:- *(\d+))?')
+LAYER_IF = re.compile(r'IF +I-TAB +> +(\d+)(?: +AND +< +(\d+))?')
+SET_BASE = re.compile(r'MOVE +(\d{3}) +TO +(SW-TAB(?:-NEW)?)\b')
+SHD_MOVE = re.compile(r'MOVE +(.+?) +TO +SHD *\( *NIGHD *\)')
+SHD_COMP = re.compile(r'SHD *\( *NIGHD *\) *(?:ROUNDED *)?= *(.*?)\.?\s*$')
+VERB_START = re.compile(r'^\s*(MOVE|COMPUTE|ADD|SUBTRACT|IF|ELSE|END-IF|PERFORM|GO|[A-Z0-9-]+\.)')
+NEW_ROW = lambda t: ('NIGHD' in t and 'ADD' in t) or 'KHD' in t
+ENGINES_END = 12070          # HACOL: below this line every engine sets its own SW-TAB first
+LAYERS = 21                  # rows of TAVLATEZER / MASTABB1
+
+
+def _code_text(lines, i):
+    """Program text of 1-based line i (columns 8–72); '' for a comment line."""
+    l = lines[i - 1] if 0 < i <= len(lines) else ''
+    return '' if len(l) > 6 and l[6] in '*/' else l[7:72]
+
+
+def _amount(lines, i):
+    """The value moved to SHD(NIGHD) for the journal row whose code is set on line i.
+    The amount may be set just before or just after the code, inside the same row,
+    and a COMPUTE may run on to the next line."""
+    t = _code_text(lines, i)
+    k = t.find('KHD')
+    tidy = lambda x: re.sub(r'\s+', ' ', x).strip().rstrip('.').strip()
+    def found(part, j):
+        m = SHD_MOVE.search(part)
+        if m:
+            return tidy(m.group(1))
+        m = SHD_COMP.search(part)
+        if not m:
+            return None
+        expr = m.group(1)
+        while j and not expr.strip() or (j and expr.count('(') > expr.count(')')):
+            j += 1
+            nxt = _code_text(lines, j)
+            if VERB_START.match(nxt):
+                break
+            expr += ' ' + nxt
+        return tidy(expr)
+    ahead = [(t[k:], i)] + [(_code_text(lines, j), j) for j in range(i + 1, i + 5)]
+    for n, (part, j) in enumerate(ahead):
+        if n and NEW_ROW(part):
+            break
+        a = found(part, j)
+        if a:
+            return a
+    behind = [(t[:k], None)] + [(_code_text(lines, j), j) for j in range(i - 1, i - 5, -1)]
+    for n, (part, j) in enumerate(behind):
+        a = found(part, j)
+        if a:
+            return a
+        if n and NEW_ROW(part):
+            break
+    return ''
+
+
+def _read_dictionary():
+    """Appendix B: the official dictionary (kod → meaning) and the hand table of SW-TAB + n."""
+    f = ROOT / 'content' / '91-appendix-output-codes.md'
+    text = f.read_text(encoding='utf-8') if f.exists() else ''
+    dic, hand = {}, {}
+    if '## המילון המלא' in text:
+        part = text[text.index('## המילון המלא'):]
+        for m in re.finditer(r'^\| (\d{3}) \| (.*?) \|\s*$', part, re.M):
+            v = m.group(2).strip()
+            if v and v != '—':
+                dic[int(m.group(1))] = v
+    if '## קודי הנמקה מחושבים' in text:
+        part = text[text.index('## קודי הנמקה מחושבים'):]
+        part = part[:part.find('\n## ', 3)]
+        for m in re.finditer(r'^\| (\d{1,2}) \| (\d{3}) \| (.*?) \|', part, re.M):
+            hand[int(m.group(1))] = (int(m.group(2)), m.group(3).strip())
+    return dic, hand
+
+
+def emit_output_codes(lines, spans, callees, src):
+    starts = sorted((s['start'], s['name']) for s in spans)
+    def para(i):
+        lo, hi, best = 0, len(starts) - 1, None
+        while lo <= hi:
+            mid = (lo + hi) // 2
+            if starts[mid][0] <= i:
+                best, lo = starts[mid], mid + 1
+            else:
+                hi = mid - 1
+        return best
+    pages = read_routine_pages()
+    cov = classify(spans, pages)
+    def page_of(i):
+        b = para(i)
+        if not b:
+            return None
+        hit = cov.get((b[1], b[0]))
+        return hit[1] if hit and hit[1] else None
+
+    base = {'SW-TAB': None, 'SW-TAB-NEW': None}
+    sites = collections.defaultdict(list)   # code → [(kind, line, paragraph, amount, detail)]
+    offsets = collections.defaultdict(set)  # n → {600, 700}
+    layer_if = None
+    for i in range(1, len(lines) + 1):
+        t = _code_text(lines, i)
+        if not t.strip():
+            continue
+        for m in SET_BASE.finditer(t):
+            base[m.group(2)] = int(m.group(1))
+        m = LAYER_IF.search(t)
+        if m:
+            layer_if = (int(m.group(1)) + 1, int(m.group(2)) - 1 if m.group(2) else LAYERS)
+        p = para(i)
+        pname = p[1] if p else '?'
+        for m in KHD_LIT.finditer(t):
+            sites[int(m.group(1))].append(('lit', i, pname, _amount(lines, i), ''))
+        m = KHD_OFF.search(t)
+        if m:
+            n = int(m.group(2))
+            bases = [base[m.group(1)]] if i < ENGINES_END and base[m.group(1)] else \
+                ([600, 700] if m.group(1) == 'SW-TAB' else [630, 730])
+            for b in bases:
+                offsets[n].add(b)
+                sites[b + n].append(('off', i, pname, _amount(lines, i), f"`{m.group(1)}` + {n}"))
+            continue
+        m = KHD_LAYER.search(t)
+        if m and layer_if:
+            sub = int(m.group(2) or 0)
+            bases = [600, 700] if m.group(1) == 'SW-TAB' else [630, 730]
+            for b in bases:
+                for layer in range(layer_if[0], layer_if[1] + 1):
+                    sites[b + layer - sub].append(('layer', i, pname, f"MASTABB1 ({layer})",
+                                                   f"שכבה {layer}"))
+    echo_r = sorted(int(n[1:]) for n, cs in callees.items()
+                    if re.match(r'^R\d+$', n) and 'HACH-LHD' in cs)
+    echo_c = sorted(int(n[1:]) for n, cs in callees.items()
+                    if re.match(r'^C\d+$', n) and 'HACH-LHD-CHUL' in cs)
+
+    dic, hand = _read_dictionary()
+    # ---- check the hand table of Appendix B against the code
+    problems = []
+    for n, (kod, desc) in sorted(hand.items()):
+        if kod != 600 + n:
+            problems.append(f"n = {n}: בטבלה הקוד {kod}, אבל 600 + {n} = {600 + n}")
+        if n not in offsets:
+            problems.append(f"n = {n} ({600 + n}): בטבלה, אבל אין בקוד `SW-TAB + {n}`")
+            continue
+        amounts = ' '.join(a for k, _, _, a, _ in sites[600 + n] if k == 'off')
+        for name in re.findall(r'`([A-Z][A-Z0-9-]+)`', desc):
+            if name not in amounts and name not in ('HISHUV-HANACHA', 'HEVMAS'):
+                problems.append(f"n = {n} ({600 + n}): התיאור מזכיר `{name}`, אבל הסכום שנרשם בקוד הוא `{amounts}`")
+        for pctv in re.findall(r'(\d{1,2})%', desc.split('(')[0]):
+            if f"0.{int(pctv):02d}" not in amounts.replace('0.1 ', '0.10 ') and n not in (15, 16, 51, 57, 59):
+                problems.append(f"n = {n} ({600 + n}): התיאור אומר {pctv}%, אבל בקוד `{amounts}`")
+    for n in sorted(offsets):
+        if n not in hand:
+            problems.append(f"n = {n} ({600 + n}): נכתב בקוד, אבל חסר בטבלה")
+    for msg in problems:
+        print("  ! 91:", msg)
+
+    # ---- page
+    kinds = {'lit': 'קבוע', 'off': 'בסיס + n', 'layer': 'שכבת מס'}
+    written = sorted(sites)
+    echo_all = sorted(set(echo_r) | set(echo_c))
+    every = set(written) | set(echo_all)
+    no_meaning = [c for c in written if c not in dic and not (c % 100 in hand and c // 100 in (6, 7))]
+    never = sorted(set(dic) - every)
+    fm = ("---\ntitle: קודי פלט — מתוך הקוד\nlevel: נספח ב׳ · נוצר מהקוד\ngroup: נספחים\norder: 92\n---\n\n")
+    o = [fm, "# SHSHAZ22 — קודי פלט: מה התוכנית כותבת בפועל\n\n",
+         "> **מסמך זה נוצר אוטומטית** על ידי `tools/analyze.py` מתוך קוד המקור ומתוך [נספח ב׳](91-appendix-output-codes.md). "
+         "אין לערוך אותו ידנית. הריצו מחדש את הכלי אחרי שינוי בקוד או בנספח ב׳, ואחר כך את `build.py`.\n\n",
+         "## איך נבנה הדף\n\n",
+         "[נספח ב׳](91-appendix-output-codes.md) מתחיל מהמילון הרשמי ושואל \"מה המשמעות של קוד N\". הדף הזה מתחיל מהקוד ושואל "
+         "\"אילו קודים התוכנית יכולה לרשום ליומן, איפה, ואיזה סכום לצידם\". הכלי מוצא ארבע דרכים לכתוב ל־`KHD (NIGHD)`:\n\n",
+         "1. **קבוע** — `MOVE 836 TO KHD (NIGHD)`.\n",
+         "2. **בסיס + n** — `COMPUTE KHD (NIGHD) = SW-TAB + 18`. הבסיס הוא ה־`MOVE … TO SW-TAB` האחרון לפני השורה "
+         "(600 או 700). בשגרות שאחרי המנועים (משורה 12070) הבסיס תלוי במי שקרא, ולכן נרשמים שניהם.\n",
+         "3. **שכבת מס** — `TABMAS-LHD` רושמת את המס של כל שכבה, לפי `SW-TAB` או `SW-TAB-NEW` (630/730) ומספר השכבה.\n",
+         "4. **הד של קלט** — `HACH-LHD` רושמת את קוד הקלט עצמו (`IN-NIG-COD`), ו־`HACH-LHD-CHUL` את קוד הקלט של חו״ל. "
+         "קוד נחשב מהודהד אם ה־handler שלו (`Rnnn` / `Cnnn`, אחד לכל קוד — [813](813-rnnn-handlers.md), [814](814-teina-chul.md)) "
+         "מבצע את השגרה.\n\n",
+         "**הסכום** הוא מה שמועבר ל־`SHD (NIGHD)` באותה שורת יומן — לפני הקוד או אחריו. כשאין משמעות במילון, הוא הרמז הטוב ביותר.\n\n",
+         "**המשמעות** מועתקת מהמילון הרשמי, או מהטבלה של נספח ב׳ (מסומן *(נספח ב׳)*). כשהיא לא מתאימה לסכום — "
+         "למשל 032, שהמילון קורא לו \"רווח של מוסד כספי\" והתוכנית רושמת בו `BRIPUY` — **הסכום קובע**: "
+         "מספר קוד פלט לא תמיד נושא את המשמעות של אותו מספר בטופס ([נספח ב׳](91-appendix-output-codes.md)).\n\n",
+         "> **מגבלה:** הכלי קורא את הקוד, לא מריץ אותו. קוד ברשימה הוא קוד ש**יכול** להירשם; אם הוא נרשם בפועל תלוי בתנאים שסביב השורה. "
+         "סכום שהוא ביטוי (`AVODA-GV * (-1)`) מוצג כמו שהוא.\n\n",
+         "## סיכום\n\n",
+         "| | קודים |\n|---|---:|\n",
+         f"| נכתבים כקבוע | {len({c for c in written if any(k == 'lit' for k, *_ in sites[c])})} |\n",
+         f"| נכתבים כבסיס + n | {len({c for c in written if any(k == 'off' for k, *_ in sites[c])})} |\n",
+         f"| נכתבים כשכבת מס | {len({c for c in written if any(k == 'layer' for k, *_ in sites[c])})} |\n",
+         f"| **סך הקודים שנכתבים ישירות** | **{len(written)}** |\n",
+         f"| מהם **בלי משמעות** במילון הרשמי או בטבלה של נספח ב׳ | **{len(no_meaning)}** |\n",
+         f"| קודי קלט שמהודהדים (`R` / `C`) | {len(echo_r)} / {len(echo_c)} |\n",
+         f"| קודים במילון הרשמי | {len(dic)} |\n",
+         f"| מהם שהתוכנית לא כותבת בשום דרך | {len(never)} |\n\n",
+         "## בדיקת הטבלה בנספח ב׳\n\n",
+         "הטבלה \"קודי הנמקה מחושבים\" בנספח ב׳ נכתבה ביד. הכלי משווה כל שורה בה לקוד: שהקוד הוא 600 + n, ש־`SW-TAB + n` קיים, "
+         "שהשדות שהתיאור מזכיר הם הסכום שנרשם, ושהשיעור שבתיאור מופיע בנוסחה.\n\n"]
+    if problems:
+        o += [f"- ⚠️ {msg}\n" for msg in problems] + ["\n"]
+    else:
+        o.append(f"✅ כל {len(hand)} השורות תואמות לקוד.\n\n")
+    seven = sorted(n for n in offsets if 600 in offsets[n] and 700 not in offsets[n])
+    if seven:
+        o.append("**לא כל n נכתב בשני הבסיסים.** במעבר של בן/בת הזוג בחישוב הנפרד (בסיס 700) לא נכתבים: "
+                 + ", ".join(f"{700 + n}" for n in seven) + " — הם נכתבים רק בבסיס 600. ההסבר בנספח ב׳.\n\n")
+    o += ["## כל הקודים שנכתבים ישירות\n\n",
+          "לכל קוד: איך הוא נכתב, איפה (פסקה ושורה, ואחריהם הדף שמסביר את המקום), הסכום שלצידו, והמשמעות. "
+          "\"אין במילון\" = הקוד לא מופיע במילון הרשמי, ולכן הסכום הוא הרמז היחיד.\n\n",
+          "| קוד | איך | נכתב ב־ (ודף ההסבר) | הסכום | משמעות |\n|---|---|---|---|---|\n"]
+    for c in written:
+        ss = sites[c]
+        how = ' / '.join(dict.fromkeys(kinds[k] if k != 'off' else d for k, _, _, _, d in ss))
+        if all(k == 'layer' for k, *_ in ss):
+            how = ' / '.join(dict.fromkeys(d for *_, d in ss))
+        where = dict.fromkeys(f"`{p}` {i}" for _, i, p, _, _ in ss)
+        where = ', '.join(list(where)[:4]) + (f" ועוד {len(where) - 4}" if len(where) > 4 else '')
+        amt = ' / '.join(dict.fromkeys(f"`{a}`" for *_, a, _ in [(k, i, p, a, d) for k, i, p, a, d in ss] if a)) or '—'
+        if c in dic:
+            meaning = dic[c]
+        elif c % 100 in hand and c // 100 in (6, 7) and any(k == 'off' for k, *_ in ss):
+            meaning = hand[c % 100][1] + ' *(נספח ב׳)*' + (' — בן/בת הזוג' if c >= 700 else '')
+        else:
+            meaning = '**אין במילון**'
+        pg = dict.fromkeys(f"[{q['num']}]({q['file']})" for q in (page_of(i) for _, i, *_ in ss) if q)
+        o.append(f"| {c:03d} | {how} | {where}" + (f" · {', '.join(pg)}" if pg else '') + f" | {amt} | {meaning} |\n")
+    o += ["\n## קודי קלט שמהודהדים ליומן\n\n",
+          "הקודים האלה נרשמים ליומן בדיוק כפי שהגיעו בקלט (קוד הפלט = קוד הקלט). מסומן ב־* — קוד שאינו במילון הרשמי.\n\n",
+          f"**מטופס 1301 ({len(echo_r)}):** " + ', '.join(f"{c:03d}" + ('' if c in dic else '*') for c in echo_r) + "\n\n",
+          f"**מנתוני חו״ל ({len(echo_c)}):** " + ', '.join(f"{c:03d}" + ('' if c in dic else '*') for c in echo_c) + "\n\n",
+          "## במילון — ולא נכתבים בשום דרך\n\n",
+          "קודים שבמילון הרשמי, שהתוכנית לא כותבת לא כקבוע, לא כבסיס + n, לא כשכבה ולא כהד. ייתכן שהם שייכים לשנים אחרות "
+          "או למערכת אחרת שמשתמשת באותו מילון.\n\n"]
+    o.append((', '.join(f"{c:03d}" for c in never) if never else "אין.") + "\n\n")
+    o.append("---\n\n*נוצר מ־" + Path(src).name + " ומ־91-appendix-output-codes.md*\n")
+    (ROOT / 'content' / '92-output-codes-from-code.md').write_bytes(''.join(o).encode('utf-8'))  # LF on every OS
+    print(f"emitted 92-output-codes-from-code  (written={len(written)}, no meaning={len(no_meaning)}, "
+          f"echo R/C={len(echo_r)}/{len(echo_c)}, dictionary={len(dic)}, never written={len(never)}, "
+          f"appendix-B problems={len(problems)})")
 
 
 if __name__ == '__main__':

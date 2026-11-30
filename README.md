@@ -91,6 +91,7 @@
 
 - [נספח א׳ — מילון קודי שדות](content/90-appendix-field-codes.md)
 - [נספח ב׳ — מילון קודי פלט](content/91-appendix-output-codes.md)
+- [קודי פלט — מתוך הקוד](content/92-output-codes-from-code.md)
 
 <!-- contents:end -->
 

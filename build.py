@@ -199,12 +199,19 @@ def link_rules(docs):
     rules.append((rx_part, part))
 
     rx_app = re.compile(rf'(?<![\w־])({PREFIX})(נספח ([{HEB}])[׳\']?)(?![{HEB}])')
-    letters = 'אבגדהוזחטי'
+    # "נספח ב׳" links to the doc whose level is exactly "נספח ב׳" — not by position in the
+    # group, so a generated companion page (level "נספח ב׳ · …") never takes a letter, and
+    # "נספח ג׳" (a tax-form annex) stays plain text while there is no appendix ג׳.
+    by_letter = {}
+    for d in apps:
+        lm = re.fullmatch(rf'נספח ([{HEB}])[׳\']?', d['level'].strip())
+        if lm:
+            by_letter.setdefault(lm.group(1), d)
     def appendix(m, cur):
-        i = letters.find(m.group(3))
-        if not 0 <= i < len(apps) or apps[i] is cur:
+        tgt = by_letter.get(m.group(3))
+        if tgt is None or tgt is cur:
             return None
-        return m.group(2), apps[i]['file']
+        return m.group(2), tgt['file']
     rules.append((rx_app, appendix))
 
     aliases = CFG.get('linkAliases', {})
