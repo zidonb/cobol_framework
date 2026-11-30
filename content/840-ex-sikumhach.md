@@ -95,7 +95,7 @@ ELSE  EXEC CICS RETURN END-EXEC.
 
 ## קישורים
 
-[EZ-RIKUZHON](832-ez-rikuzhon.md) (מאיפה מגיעים) · [HEM-HACHANOT](835-hem-hachanot.md) (איך נקבע `EZ-HISHUV`) · [HISHYAHID-SHAHAR](841-hishyahid-shahar.md) (מנוע היחיד) · [חלק 5](25-separate-joint-engines.md) (נפרד ומאוחד) · [חלק 6](26-foreign-finalisation.md) (תושב חוץ וסיום) · *[מדריך שינוי](73-change-guide.md)*.
+[EZ-RIKUZHON](832-ez-rikuzhon.md) (מאיפה מגיעים) · [HEM-HACHANOT](835-hem-hachanot.md) (איך נקבע `EZ-HISHUV`) · [HISHYAHID-SHAHAR](841-hishyahid-shahar.md) (מנוע היחיד) · [חלק 5](25-separate-joint-engines.md) (נפרד ומאוחד) · [HUZHISH](850-huzhish.md) (מנוע תושב החוץ והנאמנות) · [חלק 6](26-foreign-finalisation.md) (תושב חוץ וסיום) · *[מדריך שינוי](73-change-guide.md)*.
 
 <!-- nav:start -->
 

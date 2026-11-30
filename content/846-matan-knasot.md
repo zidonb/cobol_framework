@@ -9,7 +9,7 @@ order: 846
 
 > **📍 מיקום בקוד**
 > שורות **6542–7000**, רצף אחד בנפילה: `MATAN-KNASOT` (6542) → `HAFHET` / `NEXTMAS` / `LASTMAS` (6811–6828) → `HAFHETSF` (6829) → `SIKBAS-SHA` (6854) → `GO TO HACOL` (7000).
-> מגיעים ב־`GO TO MATAN-KNASOT` מ־[845](845-hishuv-hanacha.md) (שורה 5766).
+> מגיעים ב־`GO TO MATAN-KNASOT` מ־[845](845-hishuv-hanacha.md) (שורה 5766). **גם מנוע תושב החוץ מגיע לכאן** — הוא קופץ ל־`NEXT-HISHHUZ` (5703) ועובר את 845 ואת כל הדף הזה ([850](850-huzhish.md)).
 
 ## התפקיד — מה היא עושה ולמה
 

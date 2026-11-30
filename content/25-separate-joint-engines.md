@@ -457,7 +457,7 @@ BMAS < SAVING-MASNIF
 נותרו שני מסלולים:
 
 1. מנוע תושב החוץ `HUZHISH` בשורה 11614;
-2. שלב הסיום `HACOL` → `LINK-SHNSHUMA`.
+2. שלב הסיום `HACOL` → `KTIVA` → החזרה למערכת הקוראת.
 
 אלה יתועדו ב[חלק 6](26-foreign-finalisation.md).
 

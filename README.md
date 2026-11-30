@@ -72,6 +72,10 @@
 - [HISHNIF-SHAHAR — המנוע הנפרד (שני מעברים)](content/847-hishnif-shahar.md)
 - [HISHMESH-SHAHAR — המנוע המאוחד](content/848-hishmesh-shahar.md)
 - [ההשוואה נפרד / מאוחד — איזו שומה נשמרת](content/849-hashvaa.md)
+- [HUZHISH — מנוע תושב החוץ](content/850-huzhish.md)
+- [HISHUV-ZIKCHUL — זיכוי בגין מס ששולם בחו״ל](content/851-hishuv-zikchul.md)
+- [HACOL — בסיס המקדמות והכנת הפלט](content/852-hacol.md)
+- [KTIVA — כתיבת הפלט וסוף התוכנית (ו־LINK-SHNSHUMA שלא רצה)](content/853-ktiva.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

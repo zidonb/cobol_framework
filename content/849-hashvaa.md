@@ -105,6 +105,6 @@ GO TO HACOL.
 
 ---
 
-**הקודם:** [HISHMESH-SHAHAR — המנוע המאוחד](848-hishmesh-shahar.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [HISHMESH-SHAHAR — המנוע המאוחד](848-hishmesh-shahar.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HUZHISH — מנוע תושב החוץ](850-huzhish.md)
 
 <!-- nav:end -->
