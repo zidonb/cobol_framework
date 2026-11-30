@@ -69,6 +69,9 @@
 - [ZIK… — משפחת שגרות הזיכוי במנוע היחיד](content/844-zik-family.md)
 - [HISHUV-HANACHA / HAN-GIL60 — המדרגות הנמוכות כהנחה](content/845-hishuv-hanacha.md)
 - [MATAN-KNASOT / HAFHET / SIKBAS-SHA — סיום מנוע היחיד](content/846-matan-knasot.md)
+- [HISHNIF-SHAHAR — המנוע הנפרד (שני מעברים)](content/847-hishnif-shahar.md)
+- [HISHMESH-SHAHAR — המנוע המאוחד](content/848-hishmesh-shahar.md)
+- [ההשוואה נפרד / מאוחד — איזו שומה נשמרת](content/849-hashvaa.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

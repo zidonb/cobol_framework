@@ -165,6 +165,6 @@ GO TO HACOL.
 
 ---
 
-**הקודם:** [HISHUV-HANACHA / HAN-GIL60 — המדרגות הנמוכות כהנחה](845-hishuv-hanacha.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [HISHUV-HANACHA / HAN-GIL60 — המדרגות הנמוכות כהנחה](845-hishuv-hanacha.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HISHNIF-SHAHAR — המנוע הנפרד (שני מעברים)](847-hishnif-shahar.md)
 
 <!-- nav:end -->
