@@ -8,7 +8,7 @@ order: 862
 # `GEMYAHID` / `GEMNIFW` — ניכוי גמל ופנסיה
 
 > **📍 מיקום בקוד**
-> לרשום: `GEMYAHID` (12236) → `GEMYAHID73` (12255) → `HEMGEM1` (12267) → `HEMGEM2` (12270) → `HEMGEM3` (12346) → `HEMGEM4` (12373) → `GO TO GEMYAHIDX` (12237) → `GEMYAHIDSF` (12254). ענף צדדי: `HISHUV4AHUZ` (12389). תיקון "עמית מוטב": `BGEM-TIKUN152` (12566).
+> לרשום: `GEMYAHID` (12236) → `GEMYAHID73` (12255) → `HEMGEM1` (12267) → `HEMGEM2` (12270) → `HEMGEM3` (12346) → `HEMGEM4` (12373) → `GO TO` אל `GEMYAHIDX` (12237) → `GEMYAHIDSF` (12254). ענף צדדי: `HISHUV4AHUZ` (12389). תיקון "עמית מוטב": `BGEM-TIKUN152` (12566).
 > לבן/בת הזוג: `GEMNIFW` (12544) → `GEMNIFW73` (12408) → `HEMGEMW1`…`HEMGEMW3` (12422–12543) → `GEMNIFWX` (12547) → `GEMNIFWSF` (12564); תיקון: `IGEM-TIKUN152` (12635).
 > נקראת **ראשונה** בכל מנוע: `PERFORM GEMYAHID THRU GEMYAHIDSF` (4725, 8321, 9677, 11621); `PERFORM GEMNIFW THRU GEMNIFWSF` (7016, 9784). בנוסף, `PERFORM HEMGEM2` לבד (5642 ובעותקים) ו־`PERFORM HEMGEMW1` לבד (7802) — לפני זיכוי הגמל ([863](863-chishuv-zik-bgemel.md)).
 

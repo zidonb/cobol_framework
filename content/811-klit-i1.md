@@ -115,6 +115,6 @@ IF (YYYYMM < BTARPRISHA) AND (YYYYMM > 0)  MOVE 1 TO SW-BGIL-CHOVA …          
 
 ---
 
-**הקודם:** [מילון מבני נתונים](74-data-structures.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [TEINAT-SADE — לולאת טעינת השדות](812-teinat-sade.md)
+**הקודם:** [כיסוי התיעוד](75-coverage.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [TEINAT-SADE — לולאת טעינת השדות](812-teinat-sade.md)
 
 <!-- nav:end -->

@@ -8,8 +8,8 @@ order: 867
 # `HACH-LHD-RECHUSH` / `HACH-LHD-CHUL` — רישום רכוש וחו״ל ביומן
 
 > **📍 מיקום בקוד**
-> `HACH-LHD-RECHUSH`: שורות **15156–15433**. נקראת פעם אחת — מ־`NEXT-HACHANOT-HISHUV` (14799), בסוף ההכנות.
-> `HACH-LHD-CHUL`: שורות **4127–4130** — מיד אחרי [HACH-LHD](861-hach-lhd.md). נקראת מ־63 ה־handlers של חו״ל (`C401` … `C431`, [814](814-teina-chul.md)).
+> `HACH-LHD-RECHUSH`: שורות **15156–15433**. נקראת פעם אחת — בסוף ההכנות (שורה 14799, [835](835-hem-hachanot.md) (ה)).
+> `HACH-LHD-CHUL`: שורות **4127–4130** — מיד אחרי [HACH-LHD](861-hach-lhd.md). נקראת מ־63 ה־handlers של חו״ל (משפחת `Cnnn`, [814](814-teina-chul.md)).
 
 ## התפקיד — מה היא עושה ולמה
 
