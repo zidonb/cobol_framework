@@ -102,6 +102,6 @@ END-IF.
 
 ---
 
-**הקודם:** [TEINA-CHUL — לולאת נספח חו״ל וה־handlers‏ Cnnn](814-teina-chul.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [KLITAT-REVAHON — קליטת נספח רווח הון](821-klitat-revahon.md)
+**הקודם:** [TEINA-CHUL — לולאת נספח חו״ל וה־handlers‏ Cnnn](814-teina-chul.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [AZMAI-GV — מנהל שלב רווחי ההון](820-azmai-gv.md)
 
 <!-- nav:end -->

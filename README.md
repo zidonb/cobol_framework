@@ -46,8 +46,13 @@
 - [Rnnn — משפחת ה־handlers של טופס 1301](content/813-rnnn-handlers.md)
 - [TEINA-CHUL — לולאת נספח חו״ל וה־handlers‏ Cnnn](content/814-teina-chul.md)
 - [SOF-TEINA — סיום הטעינה ורישום נתוני המקור](content/815-sof-teina.md)
+- [AZMAI-GV — מנהל שלב רווחי ההון](content/820-azmai-gv.md)
 - [KLITAT-REVAHON — קליטת נספח רווח הון](content/821-klitat-revahon.md)
 - [MISUI-HON — מיסוי רווחי הון](content/822-misui-hon.md)
+- [RIKUZ / KIZUZ-HEFSEDIM-HON — ריכוז הפסדים וקיזוזם](content/823-kizuz-hefsedim.md)
+- [REVAH-AFT-KIZUZH — הרווח אחרי הקיזוז ודירת מגורים](content/824-revah-aft-kizuzh.md)
+- [BAHUZ / IAHUZ / MAHUZ-MEMUZA — ממוצע משוקלל של הפטור משבח](content/825-ahuz-memuza.md)
+- [PRISAT-HON — פריסת רווח הון ומס לפי שנים קודמות](content/826-prisat-hon.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

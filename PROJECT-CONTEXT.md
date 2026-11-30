@@ -40,7 +40,7 @@ We are documenting **`SHSHAZ22`** — an IBM-mainframe **COBOL** program (~17,85
 - **Key anchors:** `TEINAT-SADE` (loader, 2705), `AZMAI-GV` (gains, 4155), `HACHANOT-HISHUV` (prep, 14043), `HISHYAHID-SHAHAR` (individual engine, 4718), `HISHNIF-SHAHAR` (separate, 7006), `HISHMESH-SHAHAR` (joint, 9660), `HUZHISH` (foreign, 11614), `HACOL` (finalise, 12070), `LINK-SHNSHUMA` (assessment link, 17722). Output ledger via `HACH-LHD` (4123, performed 189×). Tax engine `MASROUT` (13640); capital-gains tax `MISUI-HON` (13756).
 - **Real 2022 values in the code:** credit point = **223.00/month (2,676/yr)**; national-insurance deductible **52%** (`AHUZLEUMI`); surtax ceiling **663,240** (`TIKRAT-YESEF`, 3% above); brackets confirm 31%→247,440, 35%→514,920, 47%→663,240, 50% above; kibbutz top 47%; company/חמי״ז rate 23% (`HEVMAS`). Capital-gains rates: 10% inflationary, 20/25% real, 30/25% "shinuy", 15/20/35% foreign. Spread years hardcoded to **2019/2020/2021** tables.
 
-## 5. What has been built (26 documents + framework)
+## 5. What has been built (31 documents + framework)
 
 A Hebrew static-site documentation set, grouped (menu order is fixed by `groupOrder` in `config.json`):
 - **התחלה** — Start-here reading guide (`05`).
@@ -48,7 +48,7 @@ A Hebrew static-site documentation set, grouped (menu order is fixed by `groupOr
 - **יסודות** — COBOL primer for modern devs (`15`), worked numeric trace (`16`), Mermaid diagrams (`17`).
 - **רמה 2** — six subsystem chapters: data-loading (`21`), capital-gains (`22`), preparation (`23`), individual-engine (`24`), separate-joint-engines (`25`), foreign-finalisation (`26`).
 - **רמה 3** — call-graph (`70`), paragraph-index (`71`), field-index/impact (`72`), change-safety guide (`73`), data-structure dictionary (`74`). The 70/71/72 are **auto-generated** by `tools/analyze.py`.
-- **רמה 4 — פסקאות** — deep per-routine pages: 81x loading — `KLIT-I1` entry/header/ages (`811`), `TEINAT-SADE` loop + routing tables (`812`), the `Rnnn` handler family (`813`), `TEINA-CHUL` + `Cnnn` family (`814`), `SOF-TEINA` + `NETUNEY-MAKOR-LHD` (`815`); 82x — `KLITAT-REVAHON` (`821`), `MISUI-HON` (`822`); 86x — `HACH-LHD` (`861`).
+- **רמה 4 — פסקאות** — deep per-routine pages: 81x loading — `KLIT-I1` entry/header/ages (`811`), `TEINAT-SADE` loop + routing tables (`812`), the `Rnnn` handler family (`813`), `TEINA-CHUL` + `Cnnn` family (`814`), `SOF-TEINA` + `NETUNEY-MAKOR-LHD` (`815`); 82x capital gains — `AZMAI-GV` stage manager (`820`), `KLITAT-REVAHON` (`821`), `MISUI-HON` (`822`), loss aggregation/offset `RIKUZ`/`KIZUZ-HEFSEDIM-HON` (`823`), `REVAH-AFT-KIZUZH` + `DIRAT-MEGORIM` (`824`), the weighted-average exemption trio `B/I/MAHUZ-MEMUZA` (`825`), spreading `KLITAT-PRISA`…`SOF-HISHUV-BENAIM` (`826`); 86x — `HACH-LHD` (`861`).
 - **נספחים** — Appendix A input-code dictionary (`90`), Appendix B output-code dictionary (`91`).
 
 ### רמה 4 — the routine pages
@@ -99,20 +99,21 @@ The project is a git repository: `C:\code\cobol_framework` → `https://github.c
    `git archive --format=zip --output="..\cobol_framework_<date>.zip" HEAD`. The assistant unpacks it and works on that copy.
 2. **Plan first:** before changing anything, the assistant gives a short plain-English plan. No changes until the user agrees.
 3. **Check before handing over:** `python build.py` (twice — the second run must change nothing), VS Code link validation of all .md links (files + heading anchors), a check that every HTML link/anchor resolves, a look at the rendered pages, and a read-through of new text. For analyzer changes: run it twice, outputs identical.
-4. **Deliver a zip of ONLY the changed or new files**, paths from the project root, named `<topic>_<YYYY-MM-DD>.zip`; keep line endings (all text files are LF; `source/*.TXT` is CRLF and untouched) and encoding (UTF-8, no BOM). Rebuilt `site/` files are included. A deleted file can't travel in a zip: say so and give the `git rm <path>` command.
+4. **Deliver a zip of ONLY the changed or new source files** (not `site/` — the user rebuilds it), paths from the project root, named `<topic>_<YYYY-MM-DD>.zip`; keep line endings (all text files are LF; `source/*.TXT` is CRLF and untouched) and encoding (UTF-8, no BOM). A deleted file can't travel in a zip: say so and name the file.
 5. **With each zip:** the PowerShell unpack command (from the project root:
-   `cd C:\code\cobol_framework` then `Expand-Archive -Path .\<name>.zip -DestinationPath . -Force; Remove-Item .\<name>.zip`), what to check afterwards, and a commit message (title, short list, ending with the Co-Authored-By / Claude-Session lines).
+   `cd C:\code\cobol_framework` then `Expand-Archive -Path .\<name>.zip -DestinationPath . -Force; Remove-Item .\<name>.zip`), then `python build.py`, what to check, and a commit message (title, short list, ending with the Co-Authored-By / Claude-Session lines). **No git commands** (`add`/`commit`/`push`) — the user runs those.
 6. The user unpacks, checks, commits (and pushes). Each zip builds on the previous one, so each is committed before the next. Problems → a fixing zip.
 7. **Document as we go:** decisions and their reasons go into this file (§10), in the same zips.
 
 ## 8. Current status & next steps
 
-**Status:** the core set is complete and consistent (26 docs, links work in VS Code and HTML).
+**Status:** the core set is complete and consistent (31 docs, links work in VS Code and HTML).
 
 **Plan — finishing the documentation, in steps (agreed 2026-11-30):**
 - **Step 0 (done, 2026-11-30):** links in the .md files, menu order, deterministic analyzer, this file updated.
 - **Step 1 — 81x loading (done, 2026-11-30):** pages 811–815; chapter 21 links to them; Appendix B corrected on `NETUNEY-MAKOR-LHD`.
-- **Next: 82x capital gains** (821/822 exist; remaining: `AZMAI-GV` and its helpers), then 83x, 84x, 85x, 86x (`HACH-LHD-CHUL` goes with `HACH-LHD` in 86x).
+- **Step 2 — 82x capital gains (done, 2026-11-30):** pages 820, 823–826; 821 corrected (type 62 is not excluded from loss offset); chapter 22 corrected (same, and `M` = all appendices, not "the shared part") and linked.
+- **Next: 83x preparation** (`SIKUMHACH-SHAHAR` → `RIKUZREVAHON` → `SIKUM-REVAHON`, `HACHANOT-HISHUV`, …), then 84x, 85x, 86x (`HACH-LHD-CHUL` goes with `HACH-LHD` in 86x).
 - **Then by subsystem, one zip per subsystem (or part), ~5–8 pages each:** 81x loading → 82x capital gains → 83x preparation → 84x engines → 85x finalisation → 86x shared utilities.
 - **Coverage tiers** (446 logic paragraphs is too many for one page each):
   - *Key routines* — a full רמה 4 page (~40–60 total): engines, the separate/joint comparison, `MASROUT`, loading and finalisation steps, shared utilities.
@@ -134,6 +135,12 @@ Other optional work: fold **Appendix B** generation into `tools/analyze.py` (cod
   - Until `SOF-TEINA`, the B/I age fields mean man/woman (`IN-TAR-LEDA-G`/`-I`); `SOF-TEINA` swaps them when the registered taxpayer is a woman.
   - `ERR`/`ERCH`, `R251`/`R252` are unreachable; `BGEMEL`/`IGEMEL` lines in `NETUNEY-MAKOR-LHD` never fire; codes 135/180 are logged twice (as 135/35 and 180/80).
   - `analyze.py` span sizes include commented-out code that follows a label — "long" handlers are mostly old commented handlers.
+- **Capital-gains findings (82x, from reading the code):**
+  - The appendix table `TAVLAT-ISKOT-HON` and record `KOVEZ-NIS-REVHON-113` are part of `DFHCOMMAREA` — the caller sends them pre-filled; `BNISPACHIM` (code 054) is not checked against `OCCURS 14`.
+  - `HIPUS-HACH-LOKAVIL` still runs but its switches are no longer read (the only reader is commented out).
+  - Loss offset is per appendix and per bucket; leftover loss is dropped; action code 75 counts ×3.5.
+  - `REVAH-KOLEL-TAV` is only ever raised, never lowered; `SACH-DIRAT-MEGORIM-MESHUT` holds owner 2 (registered), and shared (0) residential appendices are not summed.
+  - Spreading: brackets are loaded only for years 1–3 (2021/2020/2019); years 4–5 would reuse 2019 brackets with 2018/2017 rates; `SM-PRISA` keeps only the last 4 digits of `TARICH-NIG-RH`. Annual update = 3 places (rate rows, bracket table, the `IF J = …` lines).
 
 ## 10. Decisions (and why)
 
@@ -149,6 +156,7 @@ Other optional work: fold **Appendix B** generation into `tools/analyze.py` (cod
 | 2026-11-30 | The build deletes `site/*.html` pages that no longer have a .md. | Old renamed pages (`routine-*.html`) were left behind. |
 | 2026-11-30 | Work moves to git + zips of changed files (§7). | Every change is reviewed and committed step by step. |
 | 2026-11-30 | Handler families get one page that explains the patterns, with counts and the special cases; the per-code table stays in Appendix A and is linked, not repeated. | 324 near-identical handlers don't deserve 324 pages; one source of truth for code→handler. |
+| 2026-11-30 | Zips carry source files only (no `site/`); the user runs `python build.py` after unpacking and commits the rebuilt `site/` too. No git commands in hand-over notes — only unpack command, checks and a commit message. | `site/` is generated; shipping it made every zip large. The user asked for this. |
 | 2026-11-30 | Findings that come only from reading the code (not from a run) are written as such on the page. | Accuracy over ambition: e.g. the foreign-code loop in 814 must be verified before anyone relies on it. |
 
 ---

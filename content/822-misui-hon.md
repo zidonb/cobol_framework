@@ -70,6 +70,6 @@ graph TD
 
 ---
 
-**הקודם:** [KLITAT-REVAHON — קליטת נספח רווח הון](821-klitat-revahon.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [KLITAT-REVAHON — קליטת נספח רווח הון](821-klitat-revahon.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [RIKUZ / KIZUZ-HEFSEDIM-HON — ריכוז הפסדים וקיזוזם](823-kizuz-hefsedim.md)
 
 <!-- nav:end -->
