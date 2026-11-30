@@ -62,6 +62,13 @@
 - [HACHANOT-YAHID / NIFRAD / MEUHAD — שלוש הכנות המסלול](content/836-hachanot-maslulim.md)
 - [HIBUR-RECHUSH / SHTILA / SIDUR-SIMUN — שגרות העברת הרכוש](content/837-hibur-rechush.md)
 - [HISHUV-PTORIM — פטורים על ריבית מפקדונות](content/838-hishuv-ptorim.md)
+- [EX-SIKUMHACH — ניתוב למנוע החישוב](content/840-ex-sikumhach.md)
+- [HISHYAHID-SHAHAR — כניסה למנוע היחיד וניכויים](content/841-hishyahid-shahar.md)
+- [BEF-B-SHA — שכבות ההכנסה וחישוב המס עליהן](content/842-bef-b-sha.md)
+- [MASROUT — מס לפי מדרגות לכל קומת הכנסה](content/843-masrout.md)
+- [ZIK… — משפחת שגרות הזיכוי במנוע היחיד](content/844-zik-family.md)
+- [HISHUV-HANACHA / HAN-GIL60 — המדרגות הנמוכות כהנחה](content/845-hishuv-hanacha.md)
+- [MATAN-KNASOT / HAFHET / SIKBAS-SHA — סיום מנוע היחיד](content/846-matan-knasot.md)
 - [HACH-LHD — שמירת שורה בשומה](content/861-hach-lhd.md)
 
 **נספחים**

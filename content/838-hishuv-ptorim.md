@@ -122,6 +122,6 @@ IF SACH-PTORIM > 0
 
 ---
 
-**הקודם:** [HIBUR-RECHUSH / SHTILA / SIDUR-SIMUN — שגרות העברת הרכוש](837-hibur-rechush.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [HACH-LHD — שמירת שורה בשומה](861-hach-lhd.md)
+**הקודם:** [HIBUR-RECHUSH / SHTILA / SIDUR-SIMUN — שגרות העברת הרכוש](837-hibur-rechush.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [EX-SIKUMHACH — ניתוב למנוע החישוב](840-ex-sikumhach.md)
 
 <!-- nav:end -->

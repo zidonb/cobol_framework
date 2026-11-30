@@ -58,6 +58,6 @@ graph TD
 
 ---
 
-**הקודם:** [HISHUV-PTORIM — פטורים על ריבית מפקדונות](838-hishuv-ptorim.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
+**הקודם:** [MATAN-KNASOT / HAFHET / SIKBAS-SHA — סיום מנוע היחיד](846-matan-knasot.md) · [תוכן העניינים](../README.md#תוכן-העניינים) · **הבא:** [נספח א׳ — מילון קודי שדות](90-appendix-field-codes.md)
 
 <!-- nav:end -->
