@@ -36,7 +36,17 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') searchDialog
 let INDEX = null;
 async function loadIndex() {
   if (INDEX) return INDEX;
-  try { INDEX = await (await fetch('search-index.json')).json(); } catch { INDEX = []; }
+  // The index is a plain script (window.SEARCH_INDEX), loaded on first search. A <script> tag
+  // works when the site is opened straight from disk (file://), where fetch() is blocked.
+  if (!window.SEARCH_INDEX) {
+    await new Promise(done => {
+      const tag = document.createElement('script');
+      tag.src = 'search-index.js';
+      tag.onload = tag.onerror = done;
+      document.head.appendChild(tag);
+    });
+  }
+  INDEX = window.SEARCH_INDEX || [];
   return INDEX;
 }
 const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');

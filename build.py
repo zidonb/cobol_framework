@@ -476,12 +476,17 @@ def main():
                 f'{dialog()}' + ("<script src=\"assets/mermaid.min.js\"></script><script>mermaid.initialize({startOnLoad:true,theme:'neutral',securityLevel:'loose',flowchart:{useMaxWidth:true,htmlLabels:true}});</script>" if has_mm else "") + f'<script src="assets/app.js"></script></body></html>')
         write_text(SITE / f'{d["slug"]}.html', page)
 
-    write_text(SITE / 'search-index.json', json.dumps(search_index, ensure_ascii=False))
+    # A script, not JSON: the browser may load it from disk (file://), so search works offline
+    # without a web server.
+    write_text(SITE / 'search-index.js',
+               'window.SEARCH_INDEX = ' + json.dumps(search_index, ensure_ascii=False) + ';\n')
     keep = {'index.html'} | {d['slug'] + '.html' for d in docs}
     for old in sorted(SITE.glob('*.html')):            # pages whose .md was renamed or removed
         if old.name not in keep:
             old.unlink()
             print(f'removed stale page site/{old.name}')
+    if (SITE / 'search-index.json').exists():           # replaced by search-index.js
+        (SITE / 'search-index.json').unlink()
     print(f'built {len(docs)} document(s):')
     for d in docs:
         print(f'  [{d["order"]:>3}] {d["group"]:<8} {d["slug"]:<28} ← {d["file"]}')
